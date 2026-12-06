@@ -32,6 +32,19 @@
   #compare table td:first-child { color:var(--mut); }
   a { color:var(--acc); }
   .empty { padding:40px; text-align:center; color:var(--mut); }
+  .health { padding:8px 20px; border-bottom:1px solid var(--line); color:var(--warn); }
+  .health.ok { display:none; }
+  .state { min-width:115px; }
+  .state-select { max-width:120px; padding:4px 6px; }
+  @media (max-width: 700px) {
+    body { font-size:13px; }
+    header,.bar { padding:10px 12px; }
+    main { padding:0 8px 28px; }
+    th,td { padding:7px 6px; }
+    .bar > * { flex:1 1 145px; }
+    .bar input,.bar select { width:100%; }
+    table { min-width:1080px; }
+  }
 </style>
 </head>
 <body>
@@ -39,8 +52,16 @@
   <h1>ID.4 / ID.5 scout</h1>
   <span class="mut" id="meta"></span>
 </header>
+<div id="health" class="health ok"></div>
 <div class="bar">
   <select id="model"><option value="">ID.4 + ID.5</option><option>ID.4</option><option>ID.5</option></select>
+  <select id="trim"><option value="">All trims</option><option>GTX</option><option>Pro Performance</option><option>Pro</option><option>Pure</option></select>
+  <select id="battery"><option value="">All batteries</option><option value="52">52 kWh</option><option value="58">58 kWh</option><option value="77">77 kWh</option></select>
+  <select id="year"><option value="">All years</option></select>
+  <select id="drive"><option value="">Any drivetrain</option><option value="true">All-wheel drive</option><option value="false">Two-wheel drive</option></select>
+  <select id="heatpump"><option value="">Any heat pump</option><option value="true">Heat pump</option><option value="false">No confirmed heat pump</option></select>
+  <select id="status"><option value="active">Not rejected</option><option value="">Any status</option><option value="saved">Saved</option><option value="contacted">Contacted</option><option value="test-drive">Test drive</option><option value="rejected">Rejected</option></select>
+  <select id="analysisstate"><option value="">Any AI state</option><option value="analyzed">Analysed</option><option value="unanalyzed">Not analysed</option></select>
   <select id="source"><option value="">All sources</option></select>
   <label>Max price <input id="maxprice" type="number" step="5000" style="width:110px"></label>
   <label><input id="onlyai" type="checkbox"> Only AI buy/consider</label>
@@ -58,7 +79,17 @@ const fmtDistance = (km) => km == null ? "Unknown" : "~" + fmt(km) + " km";
 const distanceClass = (km) => km == null ? "mut" : km <= 75 ? "near" : km <= 200 ? "medium" : "";
 let cars = [], sortKey = "discount_pct", sortDir = -1;
 const selected = new Set();
+let homeName = "Malmö";
 const key = (c) => c.source + "/" + c.source_id;
+const watchKey = (c) => "idscout:watch:" + key(c);
+const watchStatus = (c) => localStorage.getItem(watchKey(c)) || c.watch?.status || "new";
+function setWatchStatus(c, value) { localStorage.setItem(watchKey(c), value); render(); }
+function watchControl(c) {
+  const select = el("select", { class: "state-select", onclick: (e) => e.stopPropagation(), onchange: (e) => { e.stopPropagation(); setWatchStatus(c, e.target.value); } });
+  [["new", "New"], ["saved", "Saved"], ["contacted", "Contacted"], ["test-drive", "Test drive"], ["rejected", "Rejected"]]
+    .forEach(([value, label]) => select.append(el("option", { value, text: label })));
+  select.value = watchStatus(c); return select;
+}
 
 // Listing data is untrusted: always build DOM with textContent, never innerHTML.
 function el(tag, props = {}, ...kids) {
@@ -111,31 +142,45 @@ function detailRow(c) {
   const a = c.analysis;
   const grid = el("div", { class: "grid" },
     el("div", {}, el("strong", { text: "Price history" }), el("div", {}, spark(c.history)),
-      el("div", { class: "mut", text: "First seen " + (c.first_seen || "").slice(0, 10) + " · market estimate " + fmt(c.expected) + " kr" }),
+      el("div", { class: "mut", text: "First seen " + (c.first_seen || "").slice(0, 10) + " · listed " + (c.days_listed ?? "–") + " days · market estimate " + fmt(c.expected) + " kr · " + (c.market_sample_size || 0) + " unique cars" }),
+      el("div", { class: "mut", text: "Price drop " + fmt(c.drop) + " kr (" + (c.drop_pct ?? 0) + "%) · " + (c.price_changes ?? 0) + " changes" }),
+      el("div", { class: "mut", text: "Trim: " + (c.trim || "unknown") + " · battery: " + (c.battery_kwh ? c.battery_kwh + " kWh" : "unknown") + " · heat pump: " + (c.has_heat_pump == null ? "unknown" : c.has_heat_pump ? "yes" : "no") }),
       el("div", {}, el("a", { href: safeUrl(c.url), target: "_blank", rel: "noopener noreferrer", text: "Open listing" }))));
   if (a) {
     grid.append(el("div", {}, el("strong", { text: "AI summary" }), el("div", { text: a.summary || "" }),
       a.suggested_offer_sek ? el("div", { class: "mut", text: "Suggested offer: " + fmt(a.suggested_offer_sek) + " kr" }) : ""),
       listOf("Red flags", a.red_flags), listOf("Positives", a.positives), listOf("Ask the seller", a.questions_for_seller));
   } else grid.append(el("div", { class: "mut", text: "Not analysed yet (only the top candidates are)." }));
-  return el("tr", { class: "detail" }, el("td", { colspan: 11 }, grid));
+  return el("tr", { class: "detail" }, el("td", { colspan: 13 }, grid));
 }
 
 function filtered() {
-  const m = $("model").value, s = $("source").value, mp = Number($("maxprice").value) || Infinity, ai = $("onlyai").checked;
+  const m = $("model").value, trim = $("trim").value, battery = $("battery").value,
+        year = $("year").value, drive = $("drive").value, heatpump = $("heatpump").value,
+        status = $("status").value, analysisstate = $("analysisstate").value,
+        s = $("source").value, mp = Number($("maxprice").value) || Infinity, ai = $("onlyai").checked;
   return cars.filter(c => (!m || c.title.toUpperCase().replace(/\s/g, "").includes(m)) &&
-    (!s || c.source === s) && (c.price == null || c.price <= mp) &&
+    (!trim || c.trim === trim) && (!battery || String(c.battery_kwh) === battery) &&
+    (!year || String(c.year) === year) && (!drive || String(c.has_all_wheel_drive) === drive) &&
+    (!heatpump || (heatpump === "true" ? c.has_heat_pump === true : c.has_heat_pump !== true)) &&
+    (!status || (status === "active" ? watchStatus(c) !== "rejected" : watchStatus(c) === status)) &&
+    (!analysisstate || (analysisstate === "analyzed" ? !!c.analysis : !c.analysis)) &&
+    (c.price == null || c.price <= mp) &&
     (!ai || (c.analysis && ["buy", "consider"].includes(c.analysis.verdict))))
     .sort((a, b) => {
       const av = sortKey === "verdict" ? (a.analysis?.score ?? -1) : a[sortKey];
       const bv = sortKey === "verdict" ? (b.analysis?.score ?? -1) : b[sortKey];
-      return ((av ?? -1e12) - (bv ?? -1e12)) * sortDir || 0;
+      if (av == null && bv == null) return 0;
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      if (typeof av === "string") return String(av).localeCompare(String(bv)) * sortDir;
+      return (av - bv) * sortDir;
     });
 }
 
 const cols = [["discount_pct", "Value"], ["price", "Price"], ["year", "Year"],
-  ["mileage_km", "Mil"], ["drop", "Drop"], ["verdict", "AI"],
-  ["location", "Location"], ["distance_km", "From Malmö"]];
+  ["mileage_km", "Mil"], ["drop", "Drop"], ["days_listed", "Days"], ["verdict", "AI"],
+  ["location", "Location"], ["distance_km", "From " + homeName]];
 
 function render() {
   const rows = filtered(), root = $("list");
@@ -144,7 +189,7 @@ function render() {
   const head = el("tr", {}, el("th"), el("th", { text: "Car" }));
   cols.forEach(([k, label]) => head.append(el("th", { class: "num", text: label + (k === sortKey ? (sortDir > 0 ? " ▲" : " ▼") : ""),
     onclick: () => { sortDir = k === sortKey ? -sortDir : (k === "distance_km" ? 1 : -1); sortKey = k; render(); } })));
-  head.append(el("th", { text: "Source" }));
+  head.append(el("th", { text: "Source" }), el("th", { text: "Status" }));
   const t = el("table", {}, head);
   rows.forEach(c => {
     const open = el("tr", { class: "row" });
@@ -157,10 +202,12 @@ function render() {
       el("td", { class: "num", text: fmt(c.price) }), el("td", { class: "num", text: c.year ?? "–" }),
       el("td", { class: "num", text: fmtMil(c.mileage_km) }),
       el("td", { class: "num " + (c.drop > 0 ? "pos" : ""), text: c.drop ? fmt(c.drop) : "–" }),
+      el("td", { class: "num", text: c.days_listed ?? "–" }),
       el("td", { class: "num" }, verdictPill(c.analysis)),
       el("td", { text: c.location || "–" }),
-      el("td", { class: "num " + distanceClass(c.distance_km), title: "Straight-line distance from Malmö", text: fmtDistance(c.distance_km) }),
-      el("td", { text: c.source }));
+      el("td", { class: "num " + distanceClass(c.distance_km), title: "Straight-line distance from " + homeName, text: fmtDistance(c.distance_km) }),
+      el("td", { text: (c.sources || [c.source]).join(", ") }),
+      el("td", { class: "state" }, watchControl(c)));
     let detail = null;
     open.addEventListener("click", () => { if (detail) { detail.remove(); detail = null; } else { detail = detailRow(c); open.after(detail); } });
     t.append(open);
@@ -170,7 +217,7 @@ function render() {
 
 function updateCmp() {
   $("cmp").textContent = "Compare selected (" + selected.size + ")";
-  $("cmp").disabled = selected.size < 2 || selected.size > 4;
+  $("cmp").disabled = selected.size < 2 || selected.size > 10;
 }
 
 function compare() {
@@ -182,7 +229,11 @@ function compare() {
   const rowDefs = [["Price (kr)", c => fmt(c.price)], ["Market estimate", c => fmt(c.expected)],
     ["Value vs market", c => c.discount_pct == null ? "–" : c.discount_pct + "%"], ["Year", c => c.year ?? "–"],
     ["Mil", c => fmtMil(c.mileage_km)], ["Price drop (kr)", c => fmt(c.drop)], ["Location", c => c.location || "–"],
-    ["Distance from Malmö", c => fmtDistance(c.distance_km)],
+    ["Distance from home", c => fmtDistance(c.distance_km)], ["Status", c => watchStatus(c)],
+    ["Trim", c => c.trim || "Unknown"], ["Battery", c => c.battery_kwh ? c.battery_kwh + " kWh" : "Unknown"],
+    ["Heat pump", c => c.has_heat_pump == null ? "Unknown" : c.has_heat_pump ? "Yes" : "No"],
+    ["All-wheel drive", c => c.has_all_wheel_drive == null ? "Unknown" : c.has_all_wheel_drive ? "Yes" : "No"],
+    ["Days listed", c => c.days_listed ?? "–"], ["Price changes", c => c.price_changes ?? "–"],
     ["AI verdict", c => c.analysis ? c.analysis.verdict + " " + c.analysis.score + "/10" : "–"],
     ["AI summary", c => c.analysis?.summary || "–"],
     ["Red flags", c => (c.analysis?.red_flags || []).join("; ") || "–"],
@@ -193,7 +244,11 @@ function compare() {
     t.append(r);
   });
   const linkRow = el("tr", {}, el("td", { text: "Listing" }));
-  sel.forEach(c => linkRow.append(el("td", {}, el("a", { href: safeUrl(c.url), target: "_blank", rel: "noopener noreferrer", text: "Open" }))));
+  sel.forEach(c => {
+    const links = el("td");
+    (c.listing_urls || [c.url]).forEach(url => links.append(el("a", { href: safeUrl(url), target: "_blank", rel: "noopener noreferrer", text: "Open listing" }), " "));
+    linkRow.append(links);
+  });
   t.append(linkRow);
   root.append(el("h3", { text: "Comparison" }), t, el("button", { text: "Close", onclick: () => root.replaceChildren() }));
   root.scrollIntoView({ behavior: "smooth" });
@@ -201,12 +256,25 @@ function compare() {
 
 fetch("candidates.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   cars = d.cars;
-  $("meta").textContent = cars.length + " cars · updated " + d.generated.replace("T", " ").slice(0, 16) + " UTC";
-  [...new Set(cars.map(c => c.source))].forEach(s => $("source").append(el("option", { text: s })));
+  homeName = d.home_name || homeName;
+  cols[cols.length - 1][1] = "From " + homeName;
+  [...new Set(cars.map(c => c.year).filter(Boolean))].sort((a,b) => b-a).forEach(y => $("year").append(el("option", { value: String(y), text: String(y) })));
+  const warnings = (d.source_health || []).filter(s => s.status !== "ok");
+  if (warnings.length) {
+    $("health").className = "health";
+    $("health").textContent = "Source health warning: " + warnings.map(s => s.source + " (" + s.status + ")").join(", ");
+  }
+  const stale = (d.source_health || []).filter(s => s.finished_at && Date.now() - Date.parse(s.finished_at) > 36 * 60 * 60 * 1000);
+  if (stale.length) {
+    $("health").className = "health";
+    $("health").textContent = "Stale source data: " + stale.map(s => s.source).join(", ");
+  }
+  $("meta").textContent = cars.length + " unique cars · updated " + d.generated.replace("T", " ").slice(0, 16) + " UTC";
+  [...new Set(cars.flatMap(c => c.sources || [c.source]))].forEach(s => $("source").append(el("option", { text: s })));
   render();
 }).catch(() => $("list").append(el("div", { class: "empty", text: "Could not load candidates.json" })));
 
-["model", "source", "maxprice", "onlyai"].forEach(id => $(id).addEventListener("input", render));
+["model", "source", "maxprice", "onlyai", "trim", "battery", "year", "drive", "heatpump", "status", "analysisstate"].forEach(id => $(id).addEventListener("input", render));
 $("cmp").addEventListener("click", compare);
 </script>
 </body>

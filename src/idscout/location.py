@@ -104,10 +104,10 @@ def populate_cache(
     return resolved
 
 
-def cached_distances(conn: sqlite3.Connection) -> dict[str, float]:
-    """Map normalized places to their cached straight-line distance from Malmö."""
+def cached_distances(conn: sqlite3.Connection, home: tuple[float, float] = MALMO) -> dict[str, float]:
+    """Map normalized places to distance from the configured home coordinates."""
     return {
-        row["place"]: round(haversine_km(row["latitude"], row["longitude"]), 1)
+        row["place"]: round(haversine_km(row["latitude"], row["longitude"], *home), 1)
         for row in conn.execute(
             "SELECT place, latitude, longitude FROM location_cache "
             "WHERE latitude IS NOT NULL AND longitude IS NOT NULL"

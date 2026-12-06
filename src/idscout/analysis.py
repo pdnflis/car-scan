@@ -8,6 +8,7 @@ No tools are allowed: listing text is untrusted and must never be able to run co
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sqlite3
 
@@ -35,6 +36,9 @@ def build_prompt(row: dict, history: list[dict]) -> str:
     facts = {k: row.get(k) for k in
              ("title", "price", "year", "mileage_km", "location", "description", "url",
               "first_seen")}
+    for key in ("title", "location", "description"):
+        if isinstance(facts.get(key), str):
+            facts[key] = re.sub(r"[\x00-\x1f\x7f]", " ", facts[key])[:2000]
     facts["market_expected_price"] = round(row["expected"]) if row.get("expected") else None
     facts["discount_vs_market_pct"] = (
         round(row["discount_pct"], 1) if row.get("discount_pct") is not None else None)
@@ -58,11 +62,20 @@ def call_model(prompt: str, model: str = DEFAULT_MODEL) -> dict:
 
 
 def parse_json_reply(content: str) -> dict:
-    """Models sometimes wrap JSON in markdown fences or add prose; take the outer object."""
+    """Models sometimes wrap JSON in markdown fences or add prose; validate the object."""
     start, end = content.find("{"), content.rfind("}")
     if start == -1 or end <= start:
         raise ValueError(f"no JSON object in model reply: {content[:300]!r}")
-    return json.loads(content[start:end + 1])
+    result = json.loads(content[start:end + 1])
+    if result.get("verdict") not in {"buy", "consider", "skip"}:
+        raise ValueError("analysis verdict must be buy, consider, or skip")
+    score = result.get("score")
+    if not isinstance(score, (int, float)) or isinstance(score, bool) or not 0 <= score <= 10:
+        raise ValueError("analysis score must be a number from 0 to 10")
+    for field in ("red_flags", "positives", "questions_for_seller"):
+        if field in result and not isinstance(result[field], list):
+            raise ValueError(f"analysis {field} must be a list")
+    return result
 
 
 def analyze_top(conn: sqlite3.Connection, scored: list[dict], n: int,

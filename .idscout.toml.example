@@ -1,0 +1,11 @@
+[idscout]
+# Copy this file to .idscout.toml or set IDSCOUT_CONFIG to another path.
+max_price = 400000
+analysis_count = 10
+home_name = "Malmö"
+home_latitude = 55.6050
+home_longitude = 13.0038
+geocode_max_requests = 150
+
+# Optional outbound notification webhook is configured with:
+# IDSCOUT_WEBHOOK_URL=https://example.invalid/webhook

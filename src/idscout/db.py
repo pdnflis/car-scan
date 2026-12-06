@@ -5,9 +5,15 @@ from datetime import datetime, timezone
 from .models import Listing
 
 MAX_MILEAGE_KM = 80_000
+SCHEMA_VERSION = 2
 TOWBAR_RE = re.compile(r"(?:\bdrag(?:krok)?\b|\btow\s*bar\b|\btowbar\b|\bsläpvagnskrok\b)", re.I)
+NO_TOWBAR_RE = re.compile(r"(?:\butan\s+drag|\bingen\s+dragkrok|\bno\s+tow(?:\s*bar|bar|hook))", re.I)
 
 SCHEMA = """
+CREATE TABLE IF NOT EXISTS schema_meta (
+    id INTEGER PRIMARY KEY CHECK (id = 1),
+    version INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS listings (
     source TEXT NOT NULL,
     source_id TEXT NOT NULL,
@@ -33,6 +39,27 @@ CREATE TABLE IF NOT EXISTS location_cache (
     display_name TEXT,
     updated_at TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS scan_runs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    source TEXT NOT NULL,
+    started_at TEXT NOT NULL,
+    finished_at TEXT NOT NULL,
+    status TEXT NOT NULL,
+    listings_found INTEGER NOT NULL DEFAULT 0,
+    candidates_found INTEGER NOT NULL DEFAULT 0,
+    inactive_count INTEGER NOT NULL DEFAULT 0,
+    error TEXT
+);
+CREATE TABLE IF NOT EXISTS watchlist (
+    car_key TEXT PRIMARY KEY,
+    status TEXT NOT NULL CHECK (status IN ('new','saved','contacted','test-drive','rejected')),
+    note TEXT NOT NULL DEFAULT '',
+    updated_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_listings_active_price ON listings(active, price);
+CREATE INDEX IF NOT EXISTS idx_listings_location ON listings(location);
+CREATE INDEX IF NOT EXISTS idx_price_history_listing ON price_history(source, source_id, ts);
+CREATE INDEX IF NOT EXISTS idx_scan_runs_source_finished ON scan_runs(source, finished_at);
 """
 
 
@@ -41,12 +68,14 @@ def now() -> str:
 
 
 def has_towbar(listing: Listing) -> bool:
-    return bool(TOWBAR_RE.search(f"{listing.title or ''} {listing.description or ''}"))
+    text = f"{listing.title or ''} {listing.description or ''}"
+    return not NO_TOWBAR_RE.search(text) and bool(TOWBAR_RE.search(text))
 
 
-def is_candidate(listing: Listing) -> bool:
+def is_candidate(listing: Listing, max_price: int | None = None) -> bool:
     return (listing.mileage_km is not None
             and listing.mileage_km <= MAX_MILEAGE_KM
+            and (max_price is None or listing.price is None or listing.price <= max_price)
             and has_towbar(listing))
 
 
@@ -78,12 +107,41 @@ def connect(path: str) -> sqlite3.Connection:
     conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA)
+    migrate(conn)
     purge_ineligible(conn)
     return conn
 
 
-def upsert(conn: sqlite3.Connection, l: Listing) -> bool:
-    if not is_candidate(l):
+def migrate(conn: sqlite3.Connection) -> None:
+    row = conn.execute("SELECT version FROM schema_meta WHERE id=1").fetchone()
+    version = row["version"] if row else 0
+    if version < 1:
+        # Existing databases are upgraded by the idempotent CREATE TABLE/INDEX schema above.
+        version = 1
+    if version < SCHEMA_VERSION:
+        # Version 2 adds watchlist and indexes; all schema changes are additive for SQLite.
+        version = SCHEMA_VERSION
+    conn.execute("INSERT INTO schema_meta(id, version) VALUES(1, ?) "
+                 "ON CONFLICT(id) DO UPDATE SET version=excluded.version", (version,))
+    conn.commit()
+
+
+def set_watch_status(conn: sqlite3.Connection, car_key: str, status: str, note: str = "") -> None:
+    conn.execute(
+        "INSERT INTO watchlist(car_key,status,note,updated_at) VALUES(?,?,?,?) "
+        "ON CONFLICT(car_key) DO UPDATE SET status=excluded.status, note=excluded.note, "
+        "updated_at=excluded.updated_at",
+        (car_key, status, note, now()),
+    )
+    conn.commit()
+
+
+def watch_statuses(conn: sqlite3.Connection) -> dict[str, dict]:
+    return {row["car_key"]: dict(row) for row in conn.execute("SELECT * FROM watchlist")}
+
+
+def upsert(conn: sqlite3.Connection, l: Listing, max_price: int | None = None) -> bool:
+    if not is_candidate(l, max_price):
         conn.execute("DELETE FROM listings WHERE source=? AND source_id=?", (l.source, l.source_id))
         conn.execute("DELETE FROM price_history WHERE source=? AND source_id=?", (l.source, l.source_id))
         conn.execute("DELETE FROM analyses WHERE source=? AND source_id=?", (l.source, l.source_id))
@@ -126,3 +184,35 @@ def mark_inactive(conn: sqlite3.Connection, source: str, seen_ids: set[str]) -> 
             "UPDATE listings SET active=0 WHERE source=? AND source_id=?", (source, sid)
         )
     return len(gone)
+
+
+def record_scan(conn: sqlite3.Connection, source: str, started_at: str, status: str,
+                listings_found: int = 0, candidates_found: int = 0,
+                inactive_count: int = 0, error: str | None = None) -> None:
+    conn.execute(
+        "INSERT INTO scan_runs "
+        "(source, started_at, finished_at, status, listings_found, candidates_found, inactive_count, error) "
+        "VALUES (?,?,?,?,?,?,?,?)",
+        (source, started_at, now(), status, listings_found, candidates_found,
+         inactive_count, error),
+    )
+    conn.commit()
+
+
+def source_health(conn: sqlite3.Connection) -> list[dict]:
+    latest = conn.execute(
+        "SELECT r.* FROM scan_runs r WHERE r.id=("
+        "SELECT r2.id FROM scan_runs r2 WHERE r2.source=r.source "
+        "ORDER BY r2.finished_at DESC, r2.id DESC LIMIT 1) ORDER BY r.source"
+    ).fetchall()
+    return [dict(row) for row in latest]
+
+
+def suspicious_drop(conn: sqlite3.Connection, source: str, candidates_found: int) -> bool:
+    previous = conn.execute(
+        "SELECT candidates_found FROM scan_runs WHERE source=? AND status='ok' "
+        "ORDER BY finished_at DESC, id DESC LIMIT 1",
+        (source,),
+    ).fetchone()
+    return bool(previous and previous["candidates_found"] >= 5
+                and candidates_found * 2 < previous["candidates_found"])
