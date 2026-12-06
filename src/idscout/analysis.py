@@ -50,7 +50,19 @@ def call_model(prompt: str, model: str = DEFAULT_MODEL) -> dict:
         timeout=90,
     )
     r.raise_for_status()
-    return json.loads(r.json()["choices"][0]["message"]["content"])
+    try:
+        content = r.json()["choices"][0]["message"]["content"] or ""
+    except (ValueError, KeyError, IndexError, TypeError) as e:
+        raise RuntimeError(f"unexpected API response: {r.text[:300]!r}") from e
+    return parse_json_reply(content)
+
+
+def parse_json_reply(content: str) -> dict:
+    """Models sometimes wrap JSON in markdown fences or add prose; take the outer object."""
+    start, end = content.find("{"), content.rfind("}")
+    if start == -1 or end <= start:
+        raise ValueError(f"no JSON object in model reply: {content[:300]!r}")
+    return json.loads(content[start:end + 1])
 
 
 def analyze_top(conn: sqlite3.Connection, scored: list[dict], n: int,

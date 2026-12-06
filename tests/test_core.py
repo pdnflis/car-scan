@@ -96,3 +96,8 @@ def test_riddermark_next_data_parsing():
     [l] = riddermark.parse(html)
     assert (l.source_id, l.price, l.year, l.mileage_km) == ("HXH38G", 254900, 2022, 142150)
     assert l.url.endswith("/kopa-bil/volkswagen/hxh38g/") and "82 kWh" in l.description
+
+
+def test_parse_json_reply_handles_fences():
+    from idscout.analysis import parse_json_reply
+    assert parse_json_reply('```json\n{"verdict": "buy", "score": 7}\n```') == {"verdict": "buy", "score": 7}
