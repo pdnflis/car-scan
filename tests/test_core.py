@@ -170,6 +170,20 @@ def test_location_normalization_and_distance(tmp_path):
     assert 10 < car["distance_km"] < 20
 
 
+def test_fetch_source_retries_transient_failure():
+    from idscout.cli import fetch_source
+    calls = []
+
+    def flaky():
+        calls.append(1)
+        if len(calls) < 2:
+            raise RuntimeError("temporary")
+        return ["listing"]
+
+    assert fetch_source("test", flaky, attempts=2, retry_delay=0) == ["listing"]
+    assert len(calls) == 2
+
+
 def test_structured_vehicle_attributes():
     from idscout.vehicles import attributes
     row = {"title": "Volkswagen ID.5 GTX", "description": "77 kWh Värmepump 4Motion VIN WVGZZZE20PE123456", "source": "wayke", "source_id": "x"}

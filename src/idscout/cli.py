@@ -1,12 +1,32 @@
 import argparse
 import json
 import re
+import time
+from collections.abc import Callable
 from contextlib import closing
 
 from . import analysis, config, db, export, scoring
 from .sources import blocket, riddermark, wayke
 
 MODEL_RE = re.compile(r"\bid\.?\s?[45]\b", re.I)
+SOURCE_RETRIES = 3
+
+
+def fetch_source(name: str, fetch: Callable[[], list], attempts: int = SOURCE_RETRIES,
+                 retry_delay: float = 2.0) -> list:
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            listings = fetch()
+            if listings:
+                return listings
+            last_error = RuntimeError("source returned no listings")
+        except Exception as exc:
+            last_error = exc
+        if attempt < attempts:
+            print(f"{name}: attempt {attempt} failed; retrying")
+            time.sleep(attempt * retry_delay)
+    raise last_error or RuntimeError(f"{name}: fetch failed")
 
 
 def cmd_scan(args) -> None:
@@ -33,7 +53,7 @@ def _scan(conn, args) -> None:
         started_at = db.now()
         # one failing source must not stop the others
         try:
-            listings = fetch()
+            listings = fetch_source(name, fetch)
         except Exception as e:
             db.record_scan(conn, name, started_at, "failed", error=repr(e))
             print(f"{name}: failed ({e!r}), skipping")

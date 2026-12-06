@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T20:43:32+00:00",
+ "generated": "2026-12-06T20:54:11+00:00",
  "home_name": "Malmö",
  "source_health": [
   {
-   "id": 10,
+   "id": 13,
    "source": "blocket",
-   "started_at": "2026-12-06T20:41:52+00:00",
-   "finished_at": "2026-12-06T20:42:16+00:00",
+   "started_at": "2026-12-06T20:53:31+00:00",
+   "finished_at": "2026-12-06T20:53:50+00:00",
    "status": "ok",
    "listings_found": 155,
    "candidates_found": 38,
@@ -14,10 +14,10 @@
    "error": null
   },
   {
-   "id": 11,
+   "id": 14,
    "source": "riddermark",
-   "started_at": "2026-12-06T20:42:16+00:00",
-   "finished_at": "2026-12-06T20:42:17+00:00",
+   "started_at": "2026-12-06T20:53:50+00:00",
+   "finished_at": "2026-12-06T20:53:50+00:00",
    "status": "ok",
    "listings_found": 9,
    "candidates_found": 1,
@@ -25,15 +25,15 @@
    "error": null
   },
   {
-   "id": 12,
+   "id": 15,
    "source": "wayke",
-   "started_at": "2026-12-06T20:42:17+00:00",
-   "finished_at": "2026-12-06T20:42:18+00:00",
-   "status": "failed",
-   "listings_found": 0,
-   "candidates_found": 0,
+   "started_at": "2026-12-06T20:53:50+00:00",
+   "finished_at": "2026-12-06T20:54:11+00:00",
+   "status": "ok",
+   "listings_found": 456,
+   "candidates_found": 112,
    "inactive_count": 0,
-   "error": "HTTPError('HTTP Error 403: ')"
+   "error": null
   }
  ],
  "cars": [
@@ -47,7 +47,7 @@
    "mileage_km": 77430,
    "location": "Umeå",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -85,40 +85,7 @@
      "price": 264900
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2021 ID.4 Pure Performance (unknown battery size, likely 52 kWh) at 264 900 SEK, about 13.9% below the market estimate of 307 835. 77 430 km is moderate, and the first listing price shows no drop history yet. The equipment list is good: towing hook (Drag), parking heater (Pvärm), parking sensors (Psens), GPS, CarPlay and service book (SoV). It is a good-value candidate, but the battery size, software version, battery health and import status are all unknown and must be checked before buying.",
-    "red_flags": [
-     "Battery size not stated; Pure Performance is likely the 52 kWh pack, giving a shorter real-world range, especially in winter",
-     "Early 2021 build: software version (2.x vs 3.x) and charging speed unknown; early cars may have older software and slower charging",
-     "Battery warranty (8 yr/160 000 km) runs out around 2029 or at 160 000 km, which leaves roughly 82 000 km of headroom",
-     "Heat pump not mentioned in the listing",
-     "Accident history, import vs Swedish delivery and battery state of health are unknown",
-     "Discount may partly reflect the smaller battery or older software rather than a bargain"
-    ],
-    "positives": [
-     "Price 13.9% below the market estimate",
-     "Towing hook included",
-     "Parking heater (Pvärm) is useful in the cold",
-     "Parking sensors, GPS navigation and CarPlay",
-     "Service book (SoV) noted, suggesting documented service",
-     "Moderate mileage of 77 430 km for the year",
-     "Well within the 400 000 SEK budget, with room to spare"
-    ],
-    "questions_for_seller": [
-     "Is the battery 52 kWh or 77 kWh, and what is the usable capacity?",
-     "What is the battery state of health (SoH) report?",
-     "Which software version is installed, and has it been updated to 3.x?",
-     "What is the maximum DC charging speed seen in use?",
-     "Does the car have a heat pump?",
-     "Was it delivered new in Sweden or imported, and how many previous owners does it have?",
-     "Has it had any accident or bodywork repairs, and can you show the service history?",
-     "Is the parking heater original and working, and is the towing hook factory-fitted with a documented towing capacity?",
-     "Are there any outstanding recalls or open software campaigns?"
-    ],
-    "suggested_offer_sek": 250000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -130,7 +97,7 @@
    "mileage_km": 46090,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -169,35 +136,37 @@
     }
    ],
    "analysis": {
-    "verdict": "buy",
-    "score": 8,
-    "summary": "2023 ID.4 Pro Performance 77 kWh with 46,090 km at 319,000 SEK. That is about 10% (roughly 37,000 SEK) below the market estimate of 356,136 SEK and well under the 400,000 budget. It includes a tow hook and winter wheels. The listing is brief, so several value factors are unknown. Battery warranty should still run to about 2031 or 160,000 km, which leaves roughly 114,000 km of coverage. The seller is a dealer (Företag), which gives consumer-law protection.",
+    "verdict": "consider",
+    "score": 7,
+    "summary": "A 2023 ID.4 Pro Performance with the 77 kWh battery and a tow hook, priced at 319 000 SEK. That is about 10% (roughly 35 700 SEK) below the market estimate of 354 717 SEK and 31 000 SEK under budget. Mileage is moderate at 46 090 km. Winter tires are included. The seller is a dealer (Företag), so some consumer protection should apply. The listing is brand new (first seen today) and has no price history. Service history, accident history, import status, software version, heat pump and charging speed are all unknown. The discount could reflect a hidden issue such as an import, a damage history or a missing service record, so verify these before buying.",
     "red_flags": [
-     "Description is very short: heat pump, software/charging variant, and service history are unknown",
-     "'Nyskick' (like new) is an unverified claim",
-     "Import vs Swedish delivery is unknown",
-     "Accident or damage history is unknown",
-     "Price history has only one data point, so no price-drop trend is visible"
+     "Service history unknown",
+     "Accident/damage history unknown",
+     "Import vs Swedish delivery unknown",
+     "Software/charging-speed variant unknown",
+     "Heat pump presence unknown",
+     "'Nyskick' (like new) is a vague seller claim, unverified",
+     "10% under market may signal a hidden issue; there is no price-drop history to confirm that the price is firm"
     ],
     "positives": [
-     "Pro Performance 77 kWh is the desirable battery and motor combination",
-     "About 10% below market estimate",
-     "Low mileage for 2023 (46,090 km)",
-     "Tow hook included",
+     "Pro Performance trim with 77 kWh battery",
+     "Price is 10.1% below the market estimate and well within the 350 000 SEK budget",
+     "Tow hook fitted",
      "Winter wheels included",
-     "Dealer sale with statutory consumer rights",
-     "Well under 400,000 SEK budget"
+     "Mileage of 46 090 km is reasonable for a 2023 car",
+     "Battery warranty (8 yr/160 000 km) should still apply: the car is about 3 years old with under 50 000 km",
+     "Dealer seller offers consumer rights and possible warranty"
     ],
     "questions_for_seller": [
-     "Was the car delivered new in Sweden, or is it an import?",
-     "Is there a full service history, and was it done at an authorised VW workshop?",
-     "Does it have a heat pump?",
-     "Which software version is installed, and has the latest update been applied?",
-     "Has the car had any accidents, paint work or repairs?",
-     "Can you provide a battery state-of-health (SoH) report?",
-     "Are the tow hook and winter wheels factory or approved fit, and what is the wheel and tyre condition?",
-     "Which warranty does the dealer offer, and is a trade-in or financing option available?",
-     "Is the price firm, and what is included in the price (fees, registration)?"
+     "Is it a Swedish-delivered or imported car?",
+     "Is there a full service history (VW dealer service records)?",
+     "Has it had any accident, paint or bodywork repairs?",
+     "Which software version is installed and have all updates been applied?",
+     "Does it have a heat pump, and what is the maximum DC charging speed?",
+     "Can a battery state-of-health report be provided?",
+     "What dealer warranty is offered, and is the price negotiable?",
+     "Which winter tires (make, tread depth) and rims are included?",
+     "Is the car still under the 8 yr/160 000 km battery warranty and the factory warranty?"
     ],
     "suggested_offer_sek": 305000
    }
@@ -212,7 +181,7 @@
    "mileage_km": 61600,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -251,34 +220,37 @@
     }
    ],
    "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2022 ID.4 Pro Performance (204 hk) with tow hook, 61 600 km, priced at 299 000 SEK. That is about 10% below the market estimate of 332 533 SEK and well under the 400 000 SEK budget. It is sold by a company dealer (Ayvens, a leasing company), so it is likely a former lease car with service history. Battery size is not stated, but Pro Performance is normally 77 kWh. The listing gives no data on the software version, charging speed, heat pump, accident history or service records. Price history shows no drops yet because the listing is new. Good value if the unknowns check out.",
+    "verdict": "buy",
+    "score": 7.5,
+    "summary": "2022 ID.4 Pro Performance (204 hp, 77 kWh) with a tow hook. It is priced at 299,000 SEK, about 31,700 SEK (9.6%) below the market estimate and 51,000 SEK under budget. Mileage is 61,600 km, so roughly 98,400 km of the 160,000 km battery warranty remains. The 8-year limit is probably still valid, but the first registration date is unknown. It is sold by a leasing company (Ayvens), so it is probably a former lease car with service history. It was first seen today, so there is no price-drop history. Several key details are unknown, including the software version, heat pump, accident history and battery state of health.",
     "red_flags": [
-     "Battery size, software/charging variant and heat pump are not stated (unknown)",
-     "Accident and service history unknown",
-     "Import or Swedish delivery unknown",
-     "Ex-lease or company car, so usage and maintenance may vary",
-     "Battery state of health unknown"
+     "Software version (charging speed, e.g. 3.x) is unknown",
+     "Heat pump is unknown",
+     "Accident and service history are unknown",
+     "Battery state of health is unknown",
+     "Exact first registration date is unknown, so the remaining 8-year battery warranty cannot be confirmed",
+     "Import or Swedish delivery is unknown",
+     "No price history yet, so it is unclear whether the price is firm",
+     "Ex-lease cars can have heavy wear, and the number of previous users is unknown"
     ],
     "positives": [
-     "About 10% below the market estimate",
-     "Pro Performance 204 hk, normally the 77 kWh battery",
-     "Tow hook fitted",
-     "Moderate mileage of 61 600 km for a 2022 car",
-     "Battery warranty (8 yr/160 000 km) likely still valid, since the car is 2022 with under 160 000 km, but confirm the start date",
-     "Professional dealer, so a warranty or consumer rights may apply",
-     "Far below the 400 000 SEK budget"
+     "Price is 9.6% below the market estimate and well under budget",
+     "Pro Performance gives 204 hp and the 77 kWh battery",
+     "Tow hook is fitted",
+     "Mileage of 61,600 km is moderate, with about 98,400 km of battery warranty left",
+     "Sold by a company (Ayvens), which suggests a lease return with likely documented service",
+     "Leaves budget for a warranty or tyres"
     ],
     "questions_for_seller": [
-     "Is the battery 77 kWh, and what is the state of health (SoH) report?",
-     "Which software version is installed, and is it the faster-charging variant?",
+     "What are the exact first registration date and the remaining battery warranty?",
+     "What software version is installed, and has it been updated?",
      "Does it have a heat pump?",
-     "Is it a Swedish-delivered car or an import, and how many previous owners?",
-     "Is there a full service history from an authorised VW dealer?",
-     "Any accident or paint damage, and have all recall/software updates been done?",
-     "Which dealer warranty is offered, and what are the tyre condition and included charging cables?",
-     "Is the price negotiable, and can an independent inspection be done?"
+     "Is there a full service history with dealer stamps?",
+     "Has it had any accidents, repairs or paint work?",
+     "Is there a battery state-of-health report?",
+     "Was it delivered new in Sweden?",
+     "Which tyres are fitted, and are winter tyres included?",
+     "Does the sale come with a dealer warranty?"
     ],
     "suggested_offer_sek": 285000
    }
@@ -293,7 +265,7 @@
    "mileage_km": 58440,
    "location": "Kungsängen",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -331,38 +303,7 @@
      "price": 319700
     }
    ],
-   "analysis": {
-    "verdict": "buy",
-    "score": 7.5,
-    "summary": "2023 ID.4 Pro Performance (82 kWh gross, 204 hp) at 319,700 SEK, about 8.4% below the market estimate of 348,897 SEK and well under the 400,000 SEK budget. Mileage is 58,440 km, so the 8 yr/160,000 km battery warranty has roughly 100,000 km left, and the car is from 2023, so the time limit should have around 5 years left. The description mentions Komfort Plus, a towing hook (Drag) and a rear camera (B-Kam). It is a first-seen listing with no price history, so there is no price-drop signal. Heat pump, software version, charging speed, service history, accident history and import vs Swedish delivery are all unknown. The score depends on confirming those.",
-    "red_flags": [
-     "Heat pump not confirmed in the listing (unknown)",
-     "Software/charging-speed variant unknown, so the ID.4 software upgrade status is unconfirmed",
-     "Service history and accident history unknown",
-     "Import vs Swedish-delivered status unknown",
-     "Mileage is moderately high for a 2023 car",
-     "No price history yet, so negotiation room is unknown"
-    ],
-    "positives": [
-     "Price is 8.4% below the market estimate",
-     "Large 77 kWh net (82 kWh gross) battery with the 204 hp Pro Performance motor",
-     "Battery warranty still covers about 100,000 km",
-     "Towing hook (Drag) fitted",
-     "Komfort Plus package and rear camera included",
-     "Far below the 400,000 SEK budget, leaving room for a warranty or inspection"
-    ],
-    "questions_for_seller": [
-     "Is it Swedish-delivered or an import? Is the first registration date known?",
-     "Does it have a heat pump?",
-     "Which software version is installed, and have all updates been applied?",
-     "Is there a full service history, with the dates and where it was serviced?",
-     "Has the car had any accidents, paint work or damage repairs?",
-     "Is a battery state-of-health report available?",
-     "What is the maximum DC charging speed seen in use?",
-     "How many keys and which tyres are included? Is there a dealer warranty?"
-    ],
-    "suggested_offer_sek": 308000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -374,7 +315,7 @@
    "mileage_km": 67170,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -412,41 +353,7 @@
      "price": 344500
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 6.5,
-    "summary": "2023 ID.4 GTX at 344 500 SEK, 7.2% below the market estimate of 371 176 SEK and well under the 400 000 SEK budget. 67 170 km is moderate, and the battery warranty (8 yr/160 000 km) should still cover it. The GTX has dual-motor AWD and the 77 kWh battery. The listing gives almost nothing else: no service history, accident history, software version, heat pump, or import status. The description only says 'Drag/Assistans', which I read as a towing hook and driver assistance package. The price has not changed since first seen, so there is no price-drop signal.",
-    "red_flags": [
-     "Description is minimal, so service history, accident history and ownership are unknown",
-     "Battery state of health is unknown",
-     "Software/charging-speed variant is unknown (older software can mean slower charging and more bugs)",
-     "Heat pump is unknown",
-     "Import or Swedish delivery is unknown",
-     "Battery size is not stated (GTX is normally 77 kWh, but this is unverified)",
-     "Mileage of about 22 000 km per year is above average",
-     "Listing is newly seen, so there is no price-drop history"
-    ],
-    "positives": [
-     "Priced 7.2% below the market estimate",
-     "Well under the 400 000 SEK budget, leaving room for negotiation or repairs",
-     "GTX trim: dual-motor AWD, typically 77 kWh",
-     "Towing hook and assistance package apparently included",
-     "Battery warranty should still have about 5 years and 90 000 km left, if the 8 yr/160 000 km terms apply and the first-registration date matches the model year"
-    ],
-    "questions_for_seller": [
-     "Is there a full service history, and is it from an authorised VW dealer?",
-     "Has the car had any accident or bodywork repairs?",
-     "What is the battery state of health (SoH report)?",
-     "Which software version is installed, and have all updates been applied?",
-     "What is the maximum DC charging speed, and is the car 77 kWh?",
-     "Does it have a heat pump?",
-     "Was it delivered new in Sweden or imported, and how many owners has it had?",
-     "What exactly does 'Drag/Assistans' include?",
-     "What is the exact first-registration date, and is the warranty still valid?",
-     "Are there any outstanding recalls or open service campaigns?"
-    ],
-    "suggested_offer_sek": 330000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -458,7 +365,7 @@
    "mileage_km": 69500,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -496,41 +403,7 @@
      "price": 329000
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 6,
-    "summary": "2022 ID.4 GTX (299 hp, 4Motion, 77 kWh is likely but not stated) at 329 000 SEK, 7.2% below the 354 391 SEK market estimate and well under the 400 000 budget. Mileage is 69 500 km, so the 8 yr/160 000 km battery warranty has about 90 000 km left and the car is probably still within the 8 years. It comes with Assistanspaket Plus, Designpaket and a towing hook. Sold by a company (Ayvens, a leasing firm), so it is likely a former lease car with a documented service history. No price drops yet because the listing was only first seen today. Service history, accident history, battery health, software version and heat pump are unknown.",
-    "red_flags": [
-     "Battery size not stated (GTX is normally 77 kWh, but unconfirmed)",
-     "Service history and accident history unknown",
-     "Software/charging-speed variant unknown",
-     "Heat pump not mentioned",
-     "Import vs Swedish delivery unknown",
-     "Ex-lease cars can have high wear or several drivers; the number of previous owners is unknown"
-    ],
-    "positives": [
-     "Priced 7.2% below the market estimate",
-     "Well under the 400 000 SEK budget",
-     "GTX 4Motion with 299 hp, the top trim",
-     "Assistanspaket Plus, Designpaket and towing hook included",
-     "Company seller (Ayvens), so a likely documented lease history",
-     "Mileage of 69 500 km is moderate, leaving about 90 000 km of battery warranty",
-     "Typical VAT and invoice handling by a company seller"
-    ],
-    "questions_for_seller": [
-     "Is the battery 77 kWh? Can you provide a battery state-of-health report?",
-     "Which software version is installed (3.x or later) and is the car OTA-updated?",
-     "Does it have a heat pump?",
-     "Is there a full service history from an authorised VW workshop?",
-     "Has the car had any accident or bodywork damage?",
-     "Was it delivered new in Sweden, and how many owners/lessees has it had?",
-     "Are the tyres, brakes and wheels in good condition?",
-     "Is the towing hook factory-fitted, and what is the rated towing capacity?",
-     "Is there any warranty or return policy from the dealer?",
-     "Is the price negotiable and are there any extra fees?"
-    ],
-    "suggested_offer_sek": 310000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -542,7 +415,7 @@
    "mileage_km": 75000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -580,40 +453,7 @@
      "price": 339500
     }
    ],
-   "analysis": {
-    "verdict": "buy",
-    "score": 8,
-    "summary": "2023 ID.4 GTX with 77 kWh and 299 hp, priced 339 500 SEK. That is 7.2% under the market estimate of 365 679 SEK and well under the 400 000 budget. 75 000 km is moderate. If the car was first registered in 2023, the 8 yr/160 000 km battery warranty should still have about 85 000 km left and roughly 5 years or more. The listing is new, so there is no price-drop history. It includes the towing hook, comfort package and rear camera. Heat pump, software version, charging speed, import or Swedish delivery, and service and accident history are all unknown.",
-    "red_flags": [
-     "Heat pump not mentioned (unknown)",
-     "Software/charging-speed variant unknown",
-     "Import vs Swedish delivery unknown",
-     "No service or accident information in the listing",
-     "Only a single price point, so price trend is unknown",
-     "Battery state of health unknown"
-    ],
-    "positives": [
-     "Price about 7.2% below the market estimate and 60 000 SEK under budget",
-     "GTX trim with 77 kWh battery and 299 hp",
-     "Towing hook included",
-     "Comfort package and rear camera",
-     "Moderate mileage for a 2023 car",
-     "Battery warranty likely still valid for about 85 000 km, subject to the first registration date"
-    ],
-    "questions_for_seller": [
-     "Does the car have a heat pump?",
-     "What is the software version, and has it been updated to the latest?",
-     "Is it a Swedish-delivered or imported car?",
-     "Is there a full service history from an authorised dealer?",
-     "Has it had any accident or paint damage?",
-     "Can you provide a battery state-of-health report?",
-     "What is the exact first registration date, and is the battery warranty valid?",
-     "What is the towing capacity and is the hook factory-fitted?",
-     "How many previous owners, and are there open recalls or software campaigns?",
-     "What is the condition of the tyres?"
-    ],
-    "suggested_offer_sek": 325000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -625,7 +465,7 @@
    "mileage_km": 59000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -663,42 +503,7 @@
      "price": 324990
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 6,
-    "summary": "2023 ID.4 at 324 990 SEK, about 7% below the market estimate of 349 475. It has 59 000 km and is a single listing with no price drops yet. Trim, battery size (52 or 77 kWh), software version and heat pump are all unknown, so the value depends on the answers to those questions. The price is well within budget. The dealer advertises 3.95% financing, and the 'MOMS 204' note suggests VAT may be deductible, though this is unclear. Trim and battery are the key unknowns. A 2023 car with 59 000 km should still have roughly 100 000 km and about 5 years left on the 8 yr/160 000 km battery warranty, assuming the first registration was in 2023.",
-    "red_flags": [
-     "Trim (Pure/Pro/Pro Performance/GTX) and battery size (52/77 kWh) not stated",
-     "Software/charging-speed variant unknown",
-     "Heat pump not mentioned",
-     "Import vs Swedish delivery unknown",
-     "No service history or accident information",
-     "Description is mostly sales keywords and gives little detail",
-     "Unclear what 'MOMS 204' means (possibly a VAT-deductible company car, which could affect the price paid)"
-    ],
-    "positives": [
-     "About 7% below the market estimate",
-     "Well under the 400 000 SEK budget, leaving room for negotiation",
-     "Moderate mileage (59 000 km) for a 2023 car",
-     "Battery warranty should still cover about 100 000 km",
-     "Equipment mentioned: parking heater (värmare), rear camera, CarPlay",
-     "Dealer (company) seller, which likely means some warranty and a consumer-rights basis",
-     "Dealer financing offered at 3.95%"
-    ],
-    "questions_for_seller": [
-     "Which trim and battery size (52 or 77 kWh)?",
-     "Which software version, and what is the max DC charging speed?",
-     "Does it have a heat pump?",
-     "Is it a Swedish-delivered car or an import?",
-     "Is there a full service history, and has the battery state of health been checked?",
-     "Has it had any accident or bodywork damage?",
-     "What does 'MOMS 204' mean, and is the price inclusive of VAT?",
-     "Does it have a towing hook?",
-     "What is the date of first registration, and how many owners has it had?",
-     "Is the dealer warranty included, and what does it cover?"
-    ],
-    "suggested_offer_sek": 305000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -710,7 +515,7 @@
    "mileage_km": 75930,
    "location": "Kungsängen",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -748,38 +553,7 @@
      "price": 339700
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2023 ID.4 GTX with the 77 kWh battery and AWD (299 hp), listed at 339 700 SEK. That is about 7% below the 365 134 SEK market estimate and well under the 400 000 SEK budget. Mileage is 75 930 km, so the 8 yr/160 000 km battery warranty should still cover about 84 000 km. Equipment is good: Premium package, IQ.Light and rear-view camera. The listing has no price history, so no price drop can be judged. Service history, accident history, import status, software version, heat pump and charging speed are all unknown. It is worth pursuing once the seller confirms these.",
-    "red_flags": [
-     "Service history and accident history unknown",
-     "Import vs Swedish delivery unknown",
-     "Software version and charging-speed variant unknown",
-     "Heat pump not mentioned",
-     "Mileage of 75 930 km is fairly high for a 2023 car, though the warranty remains valid",
-     "Price history shows only one data point, so no price-drop signal"
-    ],
-    "positives": [
-     "77 kWh battery with AWD and 299 hp",
-     "GTX trim with Premium package, IQ.Light and rear-view camera",
-     "Tow hook (DRAG) fitted",
-     "About 7% below the market estimate",
-     "Well under the 400 000 SEK budget",
-     "Battery warranty still valid for about 84 000 km, until the 8-year limit"
-    ],
-    "questions_for_seller": [
-     "Is there a full service history, and was it serviced at an authorised VW dealer?",
-     "Has the car had any accident or bodywork damage?",
-     "Is it a Swedish-delivered car or an import?",
-     "Which software version is installed, have all updates been applied, and what is the maximum DC charging speed?",
-     "Does it have a heat pump?",
-     "Can you provide a battery state-of-health (SoH) report?",
-     "Are there any open recalls, and is the tow hook factory-fitted with a towing capacity listed?",
-     "Is there a warranty from the dealer, and are the tyres in good condition?"
-    ],
-    "suggested_offer_sek": 325000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -791,7 +565,7 @@
    "mileage_km": 77000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -829,40 +603,7 @@
      "price": 339500
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2023 ID.4 GTX, 77 kWh 4Motion (299 hp), 77 000 km, at 339 500 SEK. That is 6.9% below the market estimate of 364 507 and well under the 400 000 budget. Dragkrok and backkamera are included. A 2023 car with 77 000 km should still be inside the 8 yr/160 000 km battery warranty, but the first-registration date and the warranty status are unknown. Import vs Swedish delivery, service history, accident history, heat pump, software version and charging-speed variant are all unknown. There is no price-drop history yet, as the listing was first seen today.",
-    "red_flags": [
-     "Service history unknown",
-     "Accident/damage history unknown",
-     "Import vs Swedish delivery unknown",
-     "Software version and charging-speed variant unknown",
-     "Heat pump not mentioned",
-     "Battery state of health unknown",
-     "Mileage is fairly high for the year, about 77 000 km"
-    ],
-    "positives": [
-     "Priced 6.9% below the market estimate",
-     "Well under budget (339 500 vs 400 000 SEK)",
-     "GTX trim with 77 kWh battery and 4Motion, 299 hp",
-     "Towing hook fitted",
-     "Reversing camera",
-     "Battery warranty should still have about 83 000 km and several years left, to be confirmed"
-    ],
-    "questions_for_seller": [
-     "Is it a Swedish-delivered car or an import? Does it have a Swedish registration history?",
-     "Can you provide the first registration date and confirm that the battery warranty is intact?",
-     "Is there a full service history, with Volkswagen dealer servicing and software updates done?",
-     "Has the car had any accident, bodywork or paint repairs?",
-     "Which software version does it run, and what is the max DC charging speed?",
-     "Does it have a heat pump?",
-     "Can you provide a battery state-of-health report?",
-     "What is the tyre condition, and how many keys are included?",
-     "Is the towing hook factory-fitted, and what is its rated towing capacity?"
-    ],
-    "suggested_offer_sek": 325000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -874,7 +615,7 @@
    "mileage_km": 74910,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -935,7 +676,7 @@
    "mileage_km": 63000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -985,7 +726,7 @@
    "mileage_km": 72330,
    "location": "Vallentuna ∙ Ayvens Lagerplats (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -1035,7 +776,7 @@
    "mileage_km": 74410,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1085,7 +826,7 @@
    "mileage_km": 68790,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -1135,7 +876,7 @@
    "mileage_km": 79340,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1185,7 +926,7 @@
    "mileage_km": 35380,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -1235,7 +976,7 @@
    "mileage_km": 76630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1285,7 +1026,7 @@
    "mileage_km": 74740,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1335,7 +1076,7 @@
    "mileage_km": 74720,
    "location": "Haninge",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1385,7 +1126,7 @@
    "mileage_km": 78000,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1435,7 +1176,7 @@
    "mileage_km": 73180,
    "location": "Knivsta",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1485,7 +1226,7 @@
    "mileage_km": 51000,
    "location": "Gävle",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1546,7 +1287,7 @@
    "mileage_km": 72140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1596,7 +1337,7 @@
    "mileage_km": 58990,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1646,7 +1387,7 @@
    "mileage_km": 55540,
    "location": "Ljungsbro ∙ Ljungsbro Bilcenter AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -1696,7 +1437,7 @@
    "mileage_km": 79560,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1746,7 +1487,7 @@
    "mileage_km": 40000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1796,7 +1537,7 @@
    "mileage_km": 58410,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1846,7 +1587,7 @@
    "mileage_km": 26630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1896,7 +1637,7 @@
    "mileage_km": 46210,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -1946,7 +1687,7 @@
    "mileage_km": 59280,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -1996,7 +1737,7 @@
    "mileage_km": 69960,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2046,7 +1787,7 @@
    "mileage_km": 78300,
    "location": "Varberg",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2107,7 +1848,7 @@
    "mileage_km": 55890,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2157,7 +1898,7 @@
    "mileage_km": 36130,
    "location": "Stenungsund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2207,7 +1948,7 @@
    "mileage_km": 70870,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2257,7 +1998,7 @@
    "mileage_km": 34410,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2307,7 +2048,7 @@
    "mileage_km": 73600,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -2357,7 +2098,7 @@
    "mileage_km": 30120,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2407,7 +2148,7 @@
    "mileage_km": 61470,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2457,7 +2198,7 @@
    "mileage_km": 62150,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2507,7 +2248,7 @@
    "mileage_km": 72680,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2568,7 +2309,7 @@
    "mileage_km": 64940,
    "location": "Lidköping ∙ BegBil (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -2618,7 +2359,7 @@
    "mileage_km": 21230,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2668,7 +2409,7 @@
    "mileage_km": 29000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2718,7 +2459,7 @@
    "mileage_km": 54980,
    "location": "Hisings Backa",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2768,7 +2509,7 @@
    "mileage_km": 46140,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2818,7 +2559,7 @@
    "mileage_km": 55350,
    "location": "Järfälla",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2868,7 +2609,7 @@
    "mileage_km": 60600,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2918,7 +2659,7 @@
    "mileage_km": 37150,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -2968,7 +2709,7 @@
    "mileage_km": 67830,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3018,7 +2759,7 @@
    "mileage_km": 68930,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3068,7 +2809,7 @@
    "mileage_km": 59840,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3118,7 +2859,7 @@
    "mileage_km": 42580,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3168,7 +2909,7 @@
    "mileage_km": 56000,
    "location": "Enköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3218,7 +2959,7 @@
    "mileage_km": 56730,
    "location": "Karlskrona",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3268,7 +3009,7 @@
    "mileage_km": 56850,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3318,7 +3059,7 @@
    "mileage_km": 45000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3368,7 +3109,7 @@
    "mileage_km": 44290,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3418,7 +3159,7 @@
    "mileage_km": 12950,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3468,7 +3209,7 @@
    "mileage_km": 70800,
    "location": "Skärholmen ∙ STHLM BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -3518,7 +3259,7 @@
    "mileage_km": 65610,
    "location": "Täby",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3568,7 +3309,7 @@
    "mileage_km": 30000,
    "location": "Kalmar",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3618,7 +3359,7 @@
    "mileage_km": 70330,
    "location": "Jönköping ∙ Atteviks Bil AB - Jönköping - John Bauersgatan 1 (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -3668,7 +3409,7 @@
    "mileage_km": 70330,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3718,7 +3459,7 @@
    "mileage_km": 70840,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3768,7 +3509,7 @@
    "mileage_km": 56010,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -3818,7 +3559,7 @@
    "mileage_km": 46550,
    "location": "Växjö ∙ Motorsport Bröderna Svensson AB (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -3868,7 +3609,7 @@
    "mileage_km": 56930,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -3918,7 +3659,7 @@
    "mileage_km": 42380,
    "location": "Upplands Väsby",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3979,7 +3720,7 @@
    "mileage_km": 76410,
    "location": null,
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -4029,7 +3770,7 @@
    "mileage_km": 76410,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4079,7 +3820,7 @@
    "mileage_km": 79000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4129,7 +3870,7 @@
    "mileage_km": 45370,
    "location": "Malmö",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4190,7 +3931,7 @@
    "mileage_km": 77780,
    "location": "Ängelholm ∙ Autovibe (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -4240,7 +3981,7 @@
    "mileage_km": 57900,
    "location": "Åkersberga ∙ Aftén Bil VW Åkersberga Begagnat (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -4290,7 +4031,7 @@
    "mileage_km": 31240,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4340,7 +4081,7 @@
    "mileage_km": 56820,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4390,7 +4131,7 @@
    "mileage_km": 62260,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4440,7 +4181,7 @@
    "mileage_km": 22710,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4490,7 +4231,7 @@
    "mileage_km": 29710,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -4540,7 +4281,7 @@
    "mileage_km": 45250,
    "location": "Landskrona",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4590,7 +4331,7 @@
    "mileage_km": 75430,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4640,7 +4381,7 @@
    "mileage_km": 45270,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4690,7 +4431,7 @@
    "mileage_km": 57270,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4740,7 +4481,7 @@
    "mileage_km": 78790,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4790,7 +4531,7 @@
    "mileage_km": 37900,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4840,7 +4581,7 @@
    "mileage_km": 79560,
    "location": "Sigtuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -4890,7 +4631,7 @@
    "mileage_km": 44870,
    "location": "Luleå",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4951,7 +4692,7 @@
    "mileage_km": 72280,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5001,7 +4742,7 @@
    "mileage_km": 56770,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5051,7 +4792,7 @@
    "mileage_km": 69960,
    "location": "Värmdö",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5112,7 +4853,7 @@
    "mileage_km": 53990,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5162,7 +4903,7 @@
    "mileage_km": 78340,
    "location": "Kista",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5212,7 +4953,7 @@
    "mileage_km": 50220,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5273,7 +5014,7 @@
    "mileage_km": 70480,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5334,7 +5075,7 @@
    "mileage_km": 77260,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5384,7 +5125,7 @@
    "mileage_km": 72450,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5434,7 +5175,7 @@
    "mileage_km": 46260,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5484,7 +5225,7 @@
    "mileage_km": 51390,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5534,7 +5275,7 @@
    "mileage_km": 79070,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5584,7 +5325,7 @@
    "mileage_km": 68640,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5634,7 +5375,7 @@
    "mileage_km": 35700,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5684,7 +5425,7 @@
    "mileage_km": 58110,
    "location": "Täby",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5734,7 +5475,7 @@
    "mileage_km": 76330,
    "location": "Kista",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5795,7 +5536,7 @@
    "mileage_km": 55520,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -5845,7 +5586,7 @@
    "mileage_km": 78560,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5895,7 +5636,7 @@
    "mileage_km": 39500,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5945,7 +5686,7 @@
    "mileage_km": 70050,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -5995,7 +5736,7 @@
    "mileage_km": 73010,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6045,7 +5786,7 @@
    "mileage_km": 41840,
    "location": "Nässjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6095,7 +5836,7 @@
    "mileage_km": 59320,
    "location": "Alingsås",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6156,7 +5897,7 @@
    "mileage_km": 49000,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6206,7 +5947,7 @@
    "mileage_km": 64880,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6256,7 +5997,7 @@
    "mileage_km": 69300,
    "location": "Arlandastad",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6317,7 +6058,7 @@
    "mileage_km": 68360,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6367,7 +6108,7 @@
    "mileage_km": 76850,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6417,7 +6158,7 @@
    "mileage_km": 70870,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -6467,7 +6208,7 @@
    "mileage_km": 76380,
    "location": "Skogås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6517,7 +6258,7 @@
    "mileage_km": 70140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6567,7 +6308,7 @@
    "mileage_km": 59090,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6617,7 +6358,7 @@
    "mileage_km": 39840,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -6667,7 +6408,7 @@
    "mileage_km": 54600,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6717,7 +6458,7 @@
    "mileage_km": 79590,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6778,7 +6519,7 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:28+00:00",
-   "last_seen": "2026-12-06T20:42:17+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "riddermark"
    ],
@@ -6828,7 +6569,7 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6878,7 +6619,7 @@
    "mileage_km": 67090,
    "location": "Segeltorp",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6928,7 +6669,7 @@
    "mileage_km": 61110,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -6978,7 +6719,7 @@
    "mileage_km": 63580,
    "location": "Kungälv",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -7028,7 +6769,7 @@
    "mileage_km": 36810,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:42:16+00:00",
+   "last_seen": "2026-12-06T20:53:50+00:00",
    "sources": [
     "blocket"
    ],
@@ -7078,7 +6819,7 @@
    "mileage_km": 32710,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -7128,7 +6869,7 @@
    "mileage_km": 70500,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -7178,7 +6919,7 @@
    "mileage_km": 76820,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -7228,7 +6969,7 @@
    "mileage_km": 76220,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -7278,7 +7019,7 @@
    "mileage_km": 78000,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
@@ -7328,7 +7069,7 @@
    "mileage_km": 67200,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T20:40:05+00:00",
+   "last_seen": "2026-12-06T20:54:11+00:00",
    "sources": [
     "wayke"
    ],
