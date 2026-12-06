@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T20:54:11+00:00",
+ "generated": "2026-12-06T20:59:53+00:00",
  "home_name": "Malmö",
  "source_health": [
   {
-   "id": 13,
+   "id": 16,
    "source": "blocket",
-   "started_at": "2026-12-06T20:53:31+00:00",
-   "finished_at": "2026-12-06T20:53:50+00:00",
+   "started_at": "2026-12-06T20:58:13+00:00",
+   "finished_at": "2026-12-06T20:58:36+00:00",
    "status": "ok",
    "listings_found": 155,
    "candidates_found": 38,
@@ -14,10 +14,10 @@
    "error": null
   },
   {
-   "id": 14,
+   "id": 17,
    "source": "riddermark",
-   "started_at": "2026-12-06T20:53:50+00:00",
-   "finished_at": "2026-12-06T20:53:50+00:00",
+   "started_at": "2026-12-06T20:58:36+00:00",
+   "finished_at": "2026-12-06T20:58:37+00:00",
    "status": "ok",
    "listings_found": 9,
    "candidates_found": 1,
@@ -25,15 +25,15 @@
    "error": null
   },
   {
-   "id": 15,
+   "id": 18,
    "source": "wayke",
-   "started_at": "2026-12-06T20:53:50+00:00",
-   "finished_at": "2026-12-06T20:54:11+00:00",
-   "status": "ok",
-   "listings_found": 456,
-   "candidates_found": 112,
+   "started_at": "2026-12-06T20:58:37+00:00",
+   "finished_at": "2026-12-06T20:58:43+00:00",
+   "status": "failed",
+   "listings_found": 0,
+   "candidates_found": 0,
    "inactive_count": 0,
-   "error": null
+   "error": "HTTPError('HTTP Error 403: ')"
   }
  ],
  "cars": [
@@ -85,7 +85,41 @@
      "price": 264900
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 6,
+    "summary": "2021 ID.4 \"Pure Performance\" at 264 900 SEK is about 13.9% below the 307 835 market estimate, and the price is a first sighting with no drops yet. Mileage of 77 430 km is moderate. The listing gives few details. Battery size, trim, software version and charging speed are not stated. Pure Performance most likely means the 52 kWh battery, which is a smaller pack with a shorter range and slower DC charging than the 77 kWh Pro. That is not confirmed in the data. Extras listed are a towbar (Drag), engine/cabin pre-heater (Pvärm), parking sensors, GPS, CarPlay and service history (SoV). Heat pump, accident history and import vs Swedish delivery are unknown. The price is attractive and well under budget, but the battery size and software version must be verified before buying.",
+    "red_flags": [
+     "Battery size unknown; the Pure Performance name suggests 52 kWh, which is not confirmed",
+     "Software version and charging-speed variant unknown; early 2021 cars often have old software",
+     "Heat pump not mentioned",
+     "Accident history unknown",
+     "Import vs Swedish delivery unknown",
+     "Description is very terse, with no service details",
+     "Battery warranty (8 yr/160 000 km) likely runs out around 2029 or at 160 000 km, which is about 83 000 km away at current mileage"
+    ],
+    "positives": [
+     "Price 13.9% below market estimate",
+     "Well under the 400 000 SEK budget",
+     "Moderate mileage for the year",
+     "Towbar included",
+     "Parking sensors, GPS and CarPlay",
+     "SoV probably means a service book or service history is available",
+     "Battery warranty still valid"
+    ],
+    "questions_for_seller": [
+     "What is the usable battery size (52 or 77 kWh)?",
+     "Which software version is installed, and has it been updated to 3.x?",
+     "Is there a heat pump?",
+     "Is this a Swedish-delivered car or an import?",
+     "Can you provide the full service history and confirm that all recalls have been done?",
+     "Has the car had any accident or bodywork damage?",
+     "Can I see a battery state-of-health (SoH) report?",
+     "What is the real winter range and DC charging speed?",
+     "How many previous owners has it had?"
+    ],
+    "suggested_offer_sek": 250000
+   }
   },
   {
    "source": "blocket",
@@ -97,7 +131,7 @@
    "mileage_km": 46090,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -136,39 +170,38 @@
     }
    ],
    "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "A 2023 ID.4 Pro Performance with the 77 kWh battery and a tow hook, priced at 319 000 SEK. That is about 10% (roughly 35 700 SEK) below the market estimate of 354 717 SEK and 31 000 SEK under budget. Mileage is moderate at 46 090 km. Winter tires are included. The seller is a dealer (Företag), so some consumer protection should apply. The listing is brand new (first seen today) and has no price history. Service history, accident history, import status, software version, heat pump and charging speed are all unknown. The discount could reflect a hidden issue such as an import, a damage history or a missing service record, so verify these before buying.",
+    "verdict": "buy",
+    "score": 8,
+    "summary": "2023 ID.4 Pro Performance 77 kWh at 319 000 SEK, about 10% below the market estimate of 356 136 SEK and well under the 400 000 budget. It has a tow hook and winter tires, and 46 090 km is reasonable. The battery warranty (8 yr/160 000 km) should still run until about 2031 or later, and the km limit leaves about 114 000 km. The seller is a dealer (company). Service history, accident history, software version, heat pump and import status are unknown, so these need checking. The price has not dropped since it was first seen.",
     "red_flags": [
      "Service history unknown",
      "Accident/damage history unknown",
-     "Import vs Swedish delivery unknown",
+     "Import or Swedish delivery unknown",
      "Software/charging-speed variant unknown",
-     "Heat pump presence unknown",
-     "'Nyskick' (like new) is a vague seller claim, unverified",
-     "10% under market may signal a hidden issue; there is no price-drop history to confirm that the price is firm"
+     "Heat pump unknown",
+     "'Nyskick' (like new) is a vague seller claim with no supporting detail"
     ],
     "positives": [
-     "Pro Performance trim with 77 kWh battery",
-     "Price is 10.1% below the market estimate and well within the 350 000 SEK budget",
-     "Tow hook fitted",
-     "Winter wheels included",
-     "Mileage of 46 090 km is reasonable for a 2023 car",
-     "Battery warranty (8 yr/160 000 km) should still apply: the car is about 3 years old with under 50 000 km",
-     "Dealer seller offers consumer rights and possible warranty"
+     "Pro Performance 77 kWh: larger battery and stronger motor",
+     "About 10% below market estimate",
+     "Well under 400 000 SEK budget, leaving room for negotiation or extras",
+     "Tow hook included",
+     "Winter tires included",
+     "Moderate mileage (46 090 km), so battery warranty remains largely intact",
+     "Dealer sale, so consumer rights and warranty options likely apply"
     ],
     "questions_for_seller": [
-     "Is it a Swedish-delivered or imported car?",
-     "Is there a full service history (VW dealer service records)?",
-     "Has it had any accident, paint or bodywork repairs?",
-     "Which software version is installed and have all updates been applied?",
-     "Does it have a heat pump, and what is the maximum DC charging speed?",
-     "Can a battery state-of-health report be provided?",
-     "What dealer warranty is offered, and is the price negotiable?",
-     "Which winter tires (make, tread depth) and rims are included?",
-     "Is the car still under the 8 yr/160 000 km battery warranty and the factory warranty?"
+     "Was the car delivered new in Sweden or imported?",
+     "Can you provide the full service history and the date of the last service?",
+     "Has the car had any accidents, paint work or damage repairs?",
+     "Which software version is installed, and has it been updated (charging speed up to 135 kW)?",
+     "Does it have a heat pump?",
+     "Can you provide a battery state-of-health report?",
+     "What is the tow hook rating, and is it factory-fitted?",
+     "What dealer warranty is offered, and are the winter tires on rims?",
+     "Is the price negotiable, and are there any extra fees?"
     ],
-    "suggested_offer_sek": 305000
+    "suggested_offer_sek": 303000
    }
   },
   {
@@ -181,7 +214,7 @@
    "mileage_km": 61600,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -220,39 +253,39 @@
     }
    ],
    "analysis": {
-    "verdict": "buy",
-    "score": 7.5,
-    "summary": "2022 ID.4 Pro Performance (204 hp, 77 kWh) with a tow hook. It is priced at 299,000 SEK, about 31,700 SEK (9.6%) below the market estimate and 51,000 SEK under budget. Mileage is 61,600 km, so roughly 98,400 km of the 160,000 km battery warranty remains. The 8-year limit is probably still valid, but the first registration date is unknown. It is sold by a leasing company (Ayvens), so it is probably a former lease car with service history. It was first seen today, so there is no price-drop history. Several key details are unknown, including the software version, heat pump, accident history and battery state of health.",
+    "verdict": "consider",
+    "score": 7,
+    "summary": "2022 ID.4 Pro Performance (204 hk) at 299 000 SEK, about 10% below the market estimate of 332 533 SEK and well under the 400 000 budget. 61 600 km leaves the 8 yr/160 000 km battery warranty largely intact. The listing is from a company dealer (Ayvens, a leasing company), so it is likely an ex-lease car with documented service. A tow hook is mentioned. The data is thin: the battery size, software version and heat pump are unknown. Pro Performance is normally 77 kWh, but the listing does not say so. There is no price history, as the car was only first seen today.",
     "red_flags": [
-     "Software version (charging speed, e.g. 3.x) is unknown",
-     "Heat pump is unknown",
-     "Accident and service history are unknown",
-     "Battery state of health is unknown",
-     "Exact first registration date is unknown, so the remaining 8-year battery warranty cannot be confirmed",
-     "Import or Swedish delivery is unknown",
-     "No price history yet, so it is unclear whether the price is firm",
-     "Ex-lease cars can have heavy wear, and the number of previous users is unknown"
+     "Battery size not stated (unknown; Pro Performance is normally 77 kWh)",
+     "Software/charging-speed variant unknown",
+     "Heat pump unknown",
+     "Accident and service history unknown",
+     "Possible ex-lease or fleet use with unknown wear",
+     "Import vs Swedish delivery unknown",
+     "No price history yet"
     ],
     "positives": [
-     "Price is 9.6% below the market estimate and well under budget",
-     "Pro Performance gives 204 hp and the 77 kWh battery",
-     "Tow hook is fitted",
-     "Mileage of 61,600 km is moderate, with about 98,400 km of battery warranty left",
-     "Sold by a company (Ayvens), which suggests a lease return with likely documented service",
-     "Leaves budget for a warranty or tyres"
+     "About 10% below the market estimate",
+     "Well under the 400 000 SEK budget",
+     "Pro Performance 204 hk trim",
+     "Tow hook (Drag) fitted",
+     "Moderate mileage (61 600 km); battery warranty has about 98 000 km left and runs to roughly 2030",
+     "Company seller, which suggests documented history and possibly a warranty"
     ],
     "questions_for_seller": [
-     "What are the exact first registration date and the remaining battery warranty?",
-     "What software version is installed, and has it been updated?",
-     "Does it have a heat pump?",
-     "Is there a full service history with dealer stamps?",
-     "Has it had any accidents, repairs or paint work?",
-     "Is there a battery state-of-health report?",
-     "Was it delivered new in Sweden?",
-     "Which tyres are fitted, and are winter tyres included?",
-     "Does the sale come with a dealer warranty?"
+     "Is it the 77 kWh battery?",
+     "What is the software version, and does it support the faster charging update?",
+     "Is there a heat pump?",
+     "Is it a Swedish-delivered car with a full service history?",
+     "Has it had any accidents, damage or repairs?",
+     "Can you provide a battery state-of-health (SoH) report?",
+     "What is the date of the battery warranty start, and is there a dealer warranty?",
+     "Are there any outstanding recalls or software updates not yet applied?",
+     "How many sets of tyres are included, and what is their condition?",
+     "Is the price negotiable, and are there any extra fees?"
     ],
-    "suggested_offer_sek": 285000
+    "suggested_offer_sek": 280000
    }
   },
   {
@@ -303,7 +336,43 @@
      "price": 319700
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 7,
+    "summary": "2023 ID.4 Pro Performance with the 77 kWh battery (listed as 82 kWh, which is the gross figure) and 204 hp. It has 58,440 km and costs 319,700 SEK, which is 8.4% below the market estimate of 348,897 SEK and well under the 400,000 SEK budget. It has Komfort Plus, a towing hook and a rear camera. The listing is new, so there is no price history. Import or Swedish delivery, accident and service history, heat pump and software version are all unknown. The price is good, but it needs verification before a firm buy.",
+    "red_flags": [
+     "Import or Swedish delivery status is unknown",
+     "Service history and accident history are unknown",
+     "Software version, and so DC charging speed, is unknown",
+     "Heat pump is not stated",
+     "Battery state of health is unknown",
+     "Only one price point, so no price-drop information",
+     "The discount could reflect a hidden issue such as an accident, imported car or missing service"
+    ],
+    "positives": [
+     "8.4% below the market estimate",
+     "Well within the 400,000 SEK budget, with room for a warranty or inspection",
+     "Pro Performance trim with the 77 kWh battery and 204 hp",
+     "Komfort Plus package",
+     "Towing hook",
+     "Rear camera",
+     "Moderate mileage of 58,440 km",
+     "Battery warranty of 8 years or 160,000 km should still cover the car, since a 2023 car with about 58k km is within both limits"
+    ],
+    "questions_for_seller": [
+     "Was the car delivered new in Sweden, or is it an import?",
+     "Can you share the full service history, and has it had its recalls and software updates done?",
+     "Which software version is installed, and what is the maximum DC charging speed?",
+     "Does it have a heat pump?",
+     "Can you provide a battery state-of-health report?",
+     "Has it had any accident, bodywork or paint repair?",
+     "How many owners has it had, and was it a leasing or company car?",
+     "What is the first registration date, and is the battery warranty transferable and documented?",
+     "Which tyres are fitted, and what are their condition and the second set?",
+     "Is there room to negotiate on the price?"
+    ],
+    "suggested_offer_sek": 305000
+   }
   },
   {
    "source": "wayke",
@@ -353,7 +422,38 @@
      "price": 344500
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 7,
+    "summary": "2023 ID.4 GTX at 344,500 SEK, about 7.2% below the market estimate of 371,176. It is well under the 400,000 budget. Mileage is 67,170 km, which leaves about 93,000 km of the 160,000 km battery warranty. The year (2023) keeps the 8-year limit well ahead. The GTX is the 77 kWh, dual-motor trim, which suits value for money. The description is minimal ('Drag/Assistans'), which suggests a towing hook and driver assistance. Service history, accident history, import status, software version and heat pump are all unknown. The price history shows no drops yet, since the listing was first seen today.",
+    "red_flags": [
+     "Very sparse description",
+     "Service and accident history unknown",
+     "Import vs Swedish delivery unknown",
+     "Software and charging-speed variant unknown",
+     "Mileage is fairly high for a 2023 car (about 93,000 km of battery warranty left)"
+    ],
+    "positives": [
+     "7.2% below market estimate",
+     "GTX trim with 77 kWh battery (dual motor)",
+     "Towing hook likely ('Drag')",
+     "Driver assistance package likely ('Assistans')",
+     "Well under the 400,000 SEK budget",
+     "Battery warranty still valid on both age and distance"
+    ],
+    "questions_for_seller": [
+     "Is there a full service history, and was it serviced at an authorised VW dealer?",
+     "Has the car had any accidents or paintwork repairs?",
+     "Was it delivered new in Sweden or imported?",
+     "Which software version is installed, and have all recalls and updates been done?",
+     "Does it have a heat pump?",
+     "Can you provide a battery state-of-health report?",
+     "Is the towing hook factory-fitted, and what is the towing capacity?",
+     "Is there any remaining lease or loan on the car?",
+     "Why is the car being sold?"
+    ],
+    "suggested_offer_sek": 325000
+   }
   },
   {
    "source": "blocket",
@@ -365,7 +465,7 @@
    "mileage_km": 69500,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -403,7 +503,42 @@
      "price": 329000
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 6.5,
+    "summary": "2022 ID.4 GTX (299 hp, 4Motion, AWD) at 329 000 SEK with 69 500 km. That is about 7% below the market estimate of 354 391 SEK and well under the 400 000 budget. The seller is a company, Ayvens, which suggests a former lease car. The equipment is decent: Assistance Plus, Design package and a towing hook. Battery size (the GTX is normally 77 kWh), software version, heat pump, service history and accident history are all unknown from the listing. The 8 yr/160 000 km battery warranty should still cover roughly 5 more years and 90 000 km. Worth a look if the open questions check out. No price drop has been recorded yet, since the listing was first seen today.",
+    "red_flags": [
+     "Battery size not stated in the listing (the GTX is normally 77 kWh, but this is unconfirmed)",
+     "Software version and charging-speed variant unknown",
+     "Service history and accident history unknown",
+     "Heat pump presence unknown",
+     "Import or Swedish delivery unknown",
+     "Ex-lease or company fleet use likely, so wear and tire condition are unknown",
+     "Only a short description is given, with no detail on condition"
+    ],
+    "positives": [
+     "Priced about 7.2% below the market estimate (329 000 vs 354 391 SEK)",
+     "Well under the 400 000 SEK budget",
+     "GTX with 299 hp and 4Motion AWD",
+     "Assistance Plus and Design packages included",
+     "Towing hook included",
+     "69 500 km, with battery warranty remaining (8 yr/160 000 km)",
+     "Professional seller (Ayvens) that may offer warranty and documented service"
+    ],
+    "questions_for_seller": [
+     "Is the battery 77 kWh, and what is the battery state of health (SoH)?",
+     "Which software version is installed, and has it been updated to the latest?",
+     "Is there a full service history, and was it serviced at an authorized VW dealer?",
+     "Has the car been in any accident or had any paint or body repairs?",
+     "Does it have a heat pump?",
+     "Was it originally delivered in Sweden or imported?",
+     "Is the towing hook factory-fitted, and what is the towing capacity?",
+     "What is the condition of the tires, and are there winter tires?",
+     "Is a dealer warranty offered, and are there any open recalls?",
+     "Is the price negotiable, and are there any extra fees?"
+    ],
+    "suggested_offer_sek": 310000
+   }
   },
   {
    "source": "wayke",
@@ -453,7 +588,39 @@
      "price": 339500
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "buy",
+    "score": 7.5,
+    "summary": "2023 ID.4 GTX with 77 kWh and 299 hp is priced 339 500 SEK. That is about 7% below the market estimate of 365 679 SEK and well under the 400 000 SEK budget. It has a tow hook, a rear camera and the Komfortpaket. The 8 year/160 000 km battery warranty should still cover it, with roughly 85 000 km left and about 5-6 years left on the age limit, assuming first registration in 2023. Heat pump, software version, charging speed, service history, accident history and import status are all unknown. The listing is new, so there is no price history yet.",
+    "red_flags": [
+     "Heat pump not mentioned (unknown)",
+     "Software/charging-speed variant unknown",
+     "No service or accident information",
+     "Import vs Swedish delivery unknown",
+     "Mileage of 75 000 km is fairly high for a 2023 car (about 25 000 km/year)",
+     "Brand-new listing with no price-drop history to judge"
+    ],
+    "positives": [
+     "77 kWh battery with the GTX 299 hp dual-motor setup",
+     "7.2% below the market estimate",
+     "Tow hook",
+     "Komfortpaket and rear camera",
+     "Battery warranty should still be valid, roughly 85 000 km remaining",
+     "Well within the 400 000 SEK budget"
+    ],
+    "questions_for_seller": [
+     "Is a heat pump fitted?",
+     "Which software version is installed, and have all software updates been applied?",
+     "Is there a full service history with VW dealer records?",
+     "Has the car had any accident or paint damage?",
+     "Was it delivered new in Sweden or imported?",
+     "What is the exact first registration date, and is the battery state of health documented?",
+     "How many keys come with the car, and what tyres are fitted?",
+     "Is there any outstanding recall or warranty work?",
+     "Are the price and offered warranty negotiable?"
+    ],
+    "suggested_offer_sek": 325000
+   }
   },
   {
    "source": "blocket",
@@ -465,7 +632,7 @@
    "mileage_km": 59000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -503,7 +670,40 @@
      "price": 324990
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 6,
+    "summary": "2023 ID.4 at 324 990 SEK, 59 000 km, about 7% below the market estimate of 349 475 SEK and well under the 400 000 budget. Battery size, trim, heat pump, charging software, accident history and service history are all unknown. The listing is a dealer ad with financing at 3.95%, and the VAT-deductible note (moms 204) is unclear. The mileage is moderate. The 8 yr/160 000 km battery warranty should still cover the car for several years, but its start date and remaining cover need confirming. It is worth a closer look only if the battery is 77 kWh and the history is clean.",
+    "red_flags": [
+     "Battery size (52/77 kWh) not stated",
+     "Trim (Pure/Pro/Pro Performance/GTX) unknown",
+     "Import vs Swedish delivery unknown",
+     "Accident and service history unknown",
+     "Heat pump and towing hook not mentioned",
+     "Software/charging-speed variant unknown",
+     "Ad text is a keyword list and gives little detail",
+     "Price history has a single point, so there is no sign of a price drop"
+    ],
+    "positives": [
+     "Priced about 7% below the market estimate",
+     "Well under the 400 000 SEK budget",
+     "Moderate mileage for the year (59 000 km)",
+     "Battery warranty should still be valid",
+     "Reverse camera, heater (värmare) and CarPlay listed",
+     "Dealer sale, so consumer rights apply"
+    ],
+    "questions_for_seller": [
+     "Is it the 52 or 77 kWh battery, and which trim?",
+     "Is it a Swedish-delivered car or an import, and how many owners has it had?",
+     "Is there a full service history, and has any accident or bodywork repair been done?",
+     "Please provide a battery state-of-health report",
+     "What does 'moms 204' mean: is the price VAT-deductible, and what is the final price including all fees?",
+     "Does it have a heat pump, a towing hook and the latest software, and what are the DC charging speeds?",
+     "What are the financing terms behind the 3.95% rate, and is the price the same when paying cash?",
+     "Is the car offered with a dealer warranty, and when does the battery warranty start?"
+    ],
+    "suggested_offer_sek": 305000
+   }
   },
   {
    "source": "wayke",
@@ -553,7 +753,40 @@
      "price": 339700
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "buy",
+    "score": 7.5,
+    "summary": "2023 ID.4 GTX with the 77 kWh battery and AWD (299 hp), priced at 339 700 SEK. That is about 7% below the market estimate of 365 134 SEK and well under the 400 000 SEK budget. At 75 930 km, roughly 84 000 km of the 160 000 km battery warranty remain. The year suggests the 8-year warranty is still valid until about 2031. The equipment is good for the money: IQ.Light, towing hook (DRAG) and rear camera. The listing is brief, so service history, accident history, import status, software version and heat pump are unknown. The price has not dropped since it was first seen.",
+    "red_flags": [
+     "Service history unknown",
+     "Accident/damage history unknown",
+     "Import vs Swedish delivery unknown",
+     "Software version / charging-speed variant unknown",
+     "Heat pump not mentioned (unknown)",
+     "Mileage is fairly high for the year (~76 000 km)",
+     "Description is sparse; no price history beyond first listing"
+    ],
+    "positives": [
+     "77 kWh battery with GTX AWD, 299 hp",
+     "Priced ~7% below market estimate",
+     "Well within the 400 000 SEK budget",
+     "Battery warranty (8 yr/160 000 km) likely still active, ~84 000 km left",
+     "Equipped with IQ.Light, towing hook and rear camera",
+     "Premium equipment package mentioned"
+    ],
+    "questions_for_seller": [
+     "Is it a Swedish-delivered car or an import?",
+     "Is there a full service history, and was it serviced at an authorised VW dealer?",
+     "Has it been in any accident or had bodywork/paint repairs?",
+     "What software version is installed, and has it received the latest updates (charging speed)?",
+     "Does it have a heat pump?",
+     "What is the battery state of health (SoH) report?",
+     "Is the original VW battery warranty documented and transferable?",
+     "How many previous owners, and is there any outstanding finance?",
+     "Condition of the tyres, and are winter tyres included?"
+    ],
+    "suggested_offer_sek": 325000
+   }
   },
   {
    "source": "wayke",
@@ -603,7 +836,37 @@
      "price": 339500
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 7,
+    "summary": "2023 ID.4 GTX with the 77 kWh battery and 4Motion (299 hp). It is listed at 339 500 SEK, 6.9% below the market estimate of 364 507 SEK, and well under the 400 000 SEK budget. It has 77 000 km, which is fairly high for the year. The 8 yr/160 000 km battery warranty should still cover it, with about 83 000 km left and a start date of 2023 (exact in-service date unknown). It comes with a tow hook and a reversing camera. The listing is only just posted, so there is no price history yet. Service history, accident history, import vs Swedish delivery, software version and heat pump are all unknown. It looks like good value if the history checks out.",
+    "red_flags": [
+     "Mileage of 77 000 km is high for a 2023 car, which uses up nearly half of the km-limited battery warranty",
+     "Service history, accident history and import status are not stated",
+     "Software/charging-speed variant and heat pump are unknown",
+     "No price history yet, so it is unclear whether the price is firm or negotiable",
+     "The description is very sparse"
+    ],
+    "positives": [
+     "Discount of 6.9% against the market estimate",
+     "The 77 kWh battery gives good range",
+     "4Motion GTX with 299 hp",
+     "Tow hook included",
+     "Reversing camera included",
+     "Priced well under the 400 000 SEK budget",
+     "Battery warranty should still be valid until about 160 000 km or 8 years"
+    ],
+    "questions_for_seller": [
+     "Is it a Swedish-delivered car or an import, and how many previous owners has it had?",
+     "Can you provide the full service history and confirm that all software updates are done?",
+     "Has the car had any accident or paint damage, or any warranty claims?",
+     "What is the in-service date, and can you provide a battery state-of-health (SoH) report?",
+     "Does it have a heat pump, and what software version is installed (charging speed up to 135/175 kW)?",
+     "How is the car used for charging (mostly DC fast charging or home AC)?",
+     "Are the tyres and brakes in good condition, and is the tow hook factory-fitted with its documentation?"
+    ],
+    "suggested_offer_sek": 322000
+   }
   },
   {
    "source": "blocket",
@@ -615,7 +878,7 @@
    "mileage_km": 74910,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -676,7 +939,7 @@
    "mileage_km": 63000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -726,7 +989,7 @@
    "mileage_km": 72330,
    "location": "Vallentuna ∙ Ayvens Lagerplats (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -826,7 +1089,7 @@
    "mileage_km": 68790,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -926,7 +1189,7 @@
    "mileage_km": 35380,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -1226,7 +1489,7 @@
    "mileage_km": 51000,
    "location": "Gävle",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1387,7 +1650,7 @@
    "mileage_km": 55540,
    "location": "Ljungsbro ∙ Ljungsbro Bilcenter AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -1637,7 +1900,7 @@
    "mileage_km": 46210,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -1787,7 +2050,7 @@
    "mileage_km": 78300,
    "location": "Varberg",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2048,7 +2311,7 @@
    "mileage_km": 73600,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -2248,7 +2511,7 @@
    "mileage_km": 72680,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2309,7 +2572,7 @@
    "mileage_km": 64940,
    "location": "Lidköping ∙ BegBil (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3209,7 +3472,7 @@
    "mileage_km": 70800,
    "location": "Skärholmen ∙ STHLM BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3359,7 +3622,7 @@
    "mileage_km": 70330,
    "location": "Jönköping ∙ Atteviks Bil AB - Jönköping - John Bauersgatan 1 (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3509,7 +3772,7 @@
    "mileage_km": 56010,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3559,7 +3822,7 @@
    "mileage_km": 46550,
    "location": "Växjö ∙ Motorsport Bröderna Svensson AB (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3659,7 +3922,7 @@
    "mileage_km": 42380,
    "location": "Upplands Väsby",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3720,7 +3983,7 @@
    "mileage_km": 76410,
    "location": null,
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3870,7 +4133,7 @@
    "mileage_km": 45370,
    "location": "Malmö",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3931,7 +4194,7 @@
    "mileage_km": 77780,
    "location": "Ängelholm ∙ Autovibe (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -3981,7 +4244,7 @@
    "mileage_km": 57900,
    "location": "Åkersberga ∙ Aftén Bil VW Åkersberga Begagnat (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -4231,7 +4494,7 @@
    "mileage_km": 29710,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -4631,7 +4894,7 @@
    "mileage_km": 44870,
    "location": "Luleå",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4792,7 +5055,7 @@
    "mileage_km": 69960,
    "location": "Värmdö",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4953,7 +5216,7 @@
    "mileage_km": 50220,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5014,7 +5277,7 @@
    "mileage_km": 70480,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5475,7 +5738,7 @@
    "mileage_km": 76330,
    "location": "Kista",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5536,7 +5799,7 @@
    "mileage_km": 55520,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -5836,7 +6099,7 @@
    "mileage_km": 59320,
    "location": "Alingsås",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5997,7 +6260,7 @@
    "mileage_km": 69300,
    "location": "Arlandastad",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6158,7 +6421,7 @@
    "mileage_km": 70870,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -6358,7 +6621,7 @@
    "mileage_km": 39840,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
@@ -6458,7 +6721,7 @@
    "mileage_km": 79590,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6519,7 +6782,7 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:28+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:37+00:00",
    "sources": [
     "riddermark"
    ],
@@ -6769,7 +7032,7 @@
    "mileage_km": 36810,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:53:50+00:00",
+   "last_seen": "2026-12-06T20:58:36+00:00",
    "sources": [
     "blocket"
    ],
