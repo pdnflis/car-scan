@@ -17,6 +17,11 @@ CREATE TABLE IF NOT EXISTS price_history (
     source TEXT NOT NULL, source_id TEXT NOT NULL,
     ts TEXT NOT NULL, price INTEGER
 );
+CREATE TABLE IF NOT EXISTS analyses (
+    source TEXT NOT NULL, source_id TEXT NOT NULL,
+    input_hash TEXT NOT NULL, ts TEXT NOT NULL, model TEXT, result TEXT NOT NULL,
+    PRIMARY KEY (source, source_id)
+);
 """
 
 

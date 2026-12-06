@@ -48,3 +48,22 @@ def test_riddermark_parse():
     assert (l.source_id, l.price, l.year, l.mileage_km) == ("DDE13Z", 289900, 2023, 41200)
     links = riddermark.find_links('<a href="/bilar/volkswagen/dde13z/">x</a>')
     assert links == {"DDE13Z": "https://www.riddermarkbil.se/bilar/volkswagen/dde13z/"}
+
+
+def test_analysis_cached_until_input_changes(tmp_path):
+    from idscout import analysis
+    conn = db.connect(str(tmp_path / "t.db"))
+    for i in range(8):
+        db.upsert(conn, L(i, 300000 - i * 5000, 2021 + i % 3, 40000 + i * 7000))
+    calls = []
+
+    def fake(prompt, model):
+        calls.append(prompt)
+        return {"verdict": "consider", "score": 6}
+
+    assert analysis.analyze_top(conn, scoring.score_all(conn), 3, llm=fake) == 3
+    assert analysis.analyze_top(conn, scoring.score_all(conn), 3, llm=fake) == 0
+    top = scoring.score_all(conn)[0]
+    db.upsert(conn, L(int(top["source_id"]), top["price"] - 10000, top["year"], top["mileage_km"]))
+    assert analysis.analyze_top(conn, scoring.score_all(conn), 3, llm=fake) >= 1
+    assert "price_history" in calls[0]

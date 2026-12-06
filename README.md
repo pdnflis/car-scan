@@ -6,7 +6,8 @@ cars by discount against a year/mileage price fit.
 ```
 pip install -e '.[dev]'
 idscout scan      # fetch + store
-idscout top -n 15 # best value
+idscout top -n 15 # best value (+ AI verdicts)
+idscout analyze -n 10 # LLM analysis via GitHub Models (needs GITHUB_TOKEN)
 pytest
 ```
 

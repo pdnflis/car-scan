@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  models: read
 
 concurrency: scan
 
@@ -19,6 +20,9 @@ jobs:
           python-version: "3.12"
       - run: pip install .
       - run: mkdir -p data && idscout scan
+      - run: idscout analyze -n 10
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: idscout top -n 20 | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Persist database
         run: |

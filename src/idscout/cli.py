@@ -1,7 +1,8 @@
 import argparse
+import json
 import re
 
-from . import db, scoring
+from . import analysis, db, scoring
 from .sources import blocket, riddermark
 
 MODEL_RE = re.compile(r"\bid\.?\s?[45]\b", re.I)
@@ -35,6 +36,12 @@ def cmd_scan(args) -> None:
         print(f"{name}: {len(seen)} listings, {gone} no longer active")
 
 
+def cmd_analyze(args) -> None:
+    conn = db.connect(args.db)
+    n = analysis.analyze_top(conn, scoring.score_all(conn), args.n, args.model)
+    print(f"analysed {n} listings")
+
+
 def cmd_top(args) -> None:
     conn = db.connect(args.db)
     for s in scoring.score_all(conn)[: args.n]:
@@ -42,6 +49,13 @@ def cmd_top(args) -> None:
         disc = f"{d:+6.1f}%" if d is not None else "   n/a"
         print(f"{disc}  {s['price']:>8} kr  {s['year']}  {s['mileage_km']:>7} km  "
               f"drop {s['drop']:>6}  {s['title'][:40]}  {s['url']}")
+        a = conn.execute("SELECT result FROM analyses WHERE source=? AND source_id=?",
+                         (s["source"], s["source_id"])).fetchone()
+        if a:
+            r = json.loads(a["result"])
+            print(f"    AI: {r.get('verdict')} ({r.get('score')}/10) {r.get('summary', '')}")
+            for f in r.get("red_flags", []):
+                print(f"      ! {f}")
 
 
 def main() -> None:
@@ -54,5 +68,9 @@ def main() -> None:
     t = sub.add_parser("top")
     t.add_argument("-n", type=int, default=15)
     t.set_defaults(func=cmd_top)
+    a = sub.add_parser("analyze")
+    a.add_argument("-n", type=int, default=10)
+    a.add_argument("--model", default=analysis.DEFAULT_MODEL)
+    a.set_defaults(func=cmd_analyze)
     args = p.parse_args()
     args.func(args)
