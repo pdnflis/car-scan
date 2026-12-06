@@ -6,7 +6,7 @@ on:
 
 permissions:
   contents: write
-  models: read
+  copilot-requests: write
 
 concurrency: scan
 
@@ -18,11 +18,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g @github/copilot
       - run: pip install .
       - run: mkdir -p data && idscout scan
       - run: idscout analyze -n 10
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          # optional: PAT with "Copilot Requests" permission, for personal accounts
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
       - run: idscout top -n 20 | tee -a "$GITHUB_STEP_SUMMARY"
       - run: mkdir -p docs && idscout export
       - name: Persist database

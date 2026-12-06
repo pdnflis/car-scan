@@ -101,3 +101,18 @@ def test_riddermark_next_data_parsing():
 def test_parse_json_reply_handles_fences():
     from idscout.analysis import parse_json_reply
     assert parse_json_reply('```json\n{"verdict": "buy", "score": 7}\n```') == {"verdict": "buy", "score": 7}
+
+
+def test_analysis_stops_after_repeated_failures(tmp_path):
+    from idscout import analysis
+    conn = db.connect(str(tmp_path / "t.db"))
+    for i in range(8):
+        db.upsert(conn, L(i, 300000 - i * 5000, 2021 + i % 3, 40000 + i * 7000))
+    calls = []
+
+    def boom(prompt, model):
+        calls.append(1)
+        raise RuntimeError("down")
+
+    assert analysis.analyze_top(conn, scoring.score_all(conn), 8, llm=boom) == 0
+    assert len(calls) == analysis.MAX_CONSECUTIVE_FAILURES
