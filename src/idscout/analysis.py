@@ -21,14 +21,14 @@ The buyer wants the best value for money (budget 400 000 SEK). Judge ONLY from t
 say "unknown" instead of guessing. Consider: battery size (52/77 kWh), trim (Pure, Pro, Pro
 Performance, GTX), remaining 8 yr/160 000 km battery warranty, software/charging-speed variant,
 heat pump, towing hook, import vs Swedish delivery, accident/service hints, price vs the market
-estimate and price drops.
+estimate and price drops. Seller location and distance must not affect the verdict or score.
 Reply with JSON only: {"verdict": "buy"|"consider"|"skip", "score": 0-10, "summary": str,
 "red_flags": [str], "positives": [str], "questions_for_seller": [str], "suggested_offer_sek": int|null}"""
 
 
 def input_hash(row: dict) -> str:
     keys = ("title", "price", "year", "mileage_km", "description")
-    return hashlib.sha256(json.dumps([row.get(k) for k in keys]).encode()).hexdigest()[:16]
+    return hashlib.sha256(json.dumps([SYSTEM, [row.get(k) for k in keys]]).encode()).hexdigest()[:16]
 
 
 def build_prompt(row: dict, history: list[dict]) -> str:

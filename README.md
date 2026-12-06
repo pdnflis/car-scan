@@ -13,6 +13,9 @@ pytest
 ```
 
 Dashboard: `idscout export` writes `docs/candidates.json`; `docs/index.html` (GitHub Pages, source: main /docs) shows sortable table, comparison and AI summaries.
+The dashboard also shows each listing's location and approximate straight-line distance from Malmö.
+Coordinates are geocoded and cached in SQLite; missing locations are shown as unknown. Distance is
+presentation-only and does not affect candidate eligibility, market value, or ranking.
 
 A GitHub Actions cron runs the scan twice daily and commits `data/idscout.db`.
 The Blocket and Wayke adapters are best-effort and must be verified against the live sites.

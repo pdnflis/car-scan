@@ -1,10 +1,11 @@
 import json
 import sqlite3
 
-from . import db, scoring
+from . import db, location, scoring
 
 
 def build(conn: sqlite3.Connection) -> dict:
+    distances = location.cached_distances(conn)
     cars = []
     for s in scoring.score_all(conn):
         hist = [dict(r) for r in conn.execute(
@@ -18,6 +19,7 @@ def build(conn: sqlite3.Connection) -> dict:
             "expected": round(s["expected"]) if s["expected"] else None,
             "discount_pct": round(s["discount_pct"], 1) if s["discount_pct"] is not None else None,
             "drop": s["drop"],
+            "distance_km": location.distance_for(s["location"], distances),
             "history": hist,
             "analysis": json.loads(a["result"]) if a else None,
         })
@@ -25,6 +27,7 @@ def build(conn: sqlite3.Connection) -> dict:
 
 
 def write(conn: sqlite3.Connection, path: str) -> int:
+    location.populate_cache(conn)
     data = build(conn)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)

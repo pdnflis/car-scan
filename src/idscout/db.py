@@ -26,6 +26,13 @@ CREATE TABLE IF NOT EXISTS analyses (
     input_hash TEXT NOT NULL, ts TEXT NOT NULL, model TEXT, result TEXT NOT NULL,
     PRIMARY KEY (source, source_id)
 );
+CREATE TABLE IF NOT EXISTS location_cache (
+    place TEXT PRIMARY KEY,
+    latitude REAL,
+    longitude REAL,
+    display_name TEXT,
+    updated_at TEXT NOT NULL
+);
 """
 
 

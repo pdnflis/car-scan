@@ -24,6 +24,7 @@
   .buy { background:#12392b; color:var(--good); } .consider { background:#3c3015; color:var(--warn); }
   .skip { background:#40191a; color:var(--bad); }
   .pos { color:var(--good); } .neg { color:var(--bad); }
+  .near { color:var(--good); } .medium { color:var(--warn); }
   .detail td { white-space:normal; background:#13161c; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
   ul { margin:4px 0 0; padding-left:18px; }
@@ -53,6 +54,8 @@
 const $ = (id) => document.getElementById(id);
 const fmt = (n) => n == null ? "–" : Math.round(n).toLocaleString("sv-SE");
 const fmtMil = (km) => km == null ? "–" : (km / 10).toLocaleString("sv-SE", { maximumFractionDigits: 1 });
+const fmtDistance = (km) => km == null ? "Unknown" : "~" + fmt(km) + " km";
+const distanceClass = (km) => km == null ? "mut" : km <= 75 ? "near" : km <= 200 ? "medium" : "";
 let cars = [], sortKey = "discount_pct", sortDir = -1;
 const selected = new Set();
 const key = (c) => c.source + "/" + c.source_id;
@@ -115,7 +118,7 @@ function detailRow(c) {
       a.suggested_offer_sek ? el("div", { class: "mut", text: "Suggested offer: " + fmt(a.suggested_offer_sek) + " kr" }) : ""),
       listOf("Red flags", a.red_flags), listOf("Positives", a.positives), listOf("Ask the seller", a.questions_for_seller));
   } else grid.append(el("div", { class: "mut", text: "Not analysed yet (only the top candidates are)." }));
-  return el("tr", { class: "detail" }, el("td", { colspan: 9 }, grid));
+  return el("tr", { class: "detail" }, el("td", { colspan: 11 }, grid));
 }
 
 function filtered() {
@@ -131,7 +134,8 @@ function filtered() {
 }
 
 const cols = [["discount_pct", "Value"], ["price", "Price"], ["year", "Year"],
-  ["mileage_km", "Mil"], ["drop", "Drop"], ["verdict", "AI"]];
+  ["mileage_km", "Mil"], ["drop", "Drop"], ["verdict", "AI"],
+  ["location", "Location"], ["distance_km", "From Malmö"]];
 
 function render() {
   const rows = filtered(), root = $("list");
@@ -139,7 +143,7 @@ function render() {
   if (!rows.length) { root.append(el("div", { class: "empty", text: "No cars match. Run the scan workflow or relax the filters." })); return; }
   const head = el("tr", {}, el("th"), el("th", { text: "Car" }));
   cols.forEach(([k, label]) => head.append(el("th", { class: "num", text: label + (k === sortKey ? (sortDir > 0 ? " ▲" : " ▼") : ""),
-    onclick: () => { sortDir = k === sortKey ? -sortDir : -1; sortKey = k; render(); } })));
+    onclick: () => { sortDir = k === sortKey ? -sortDir : (k === "distance_km" ? 1 : -1); sortKey = k; render(); } })));
   head.append(el("th", { text: "Source" }));
   const t = el("table", {}, head);
   rows.forEach(c => {
@@ -152,7 +156,11 @@ function render() {
       el("td", { class: "num " + (d > 0 ? "pos" : d < 0 ? "neg" : ""), text: d == null ? "–" : (d > 0 ? "+" : "") + d + "%" }),
       el("td", { class: "num", text: fmt(c.price) }), el("td", { class: "num", text: c.year ?? "–" }),
       el("td", { class: "num", text: fmtMil(c.mileage_km) }),
-      el("td", { class: "num" }, verdictPill(c.analysis)), el("td", { text: c.source }));
+      el("td", { class: "num " + (c.drop > 0 ? "pos" : ""), text: c.drop ? fmt(c.drop) : "–" }),
+      el("td", { class: "num" }, verdictPill(c.analysis)),
+      el("td", { text: c.location || "–" }),
+      el("td", { class: "num " + distanceClass(c.distance_km), title: "Straight-line distance from Malmö", text: fmtDistance(c.distance_km) }),
+      el("td", { text: c.source }));
     let detail = null;
     open.addEventListener("click", () => { if (detail) { detail.remove(); detail = null; } else { detail = detailRow(c); open.after(detail); } });
     t.append(open);
@@ -174,6 +182,7 @@ function compare() {
   const rowDefs = [["Price (kr)", c => fmt(c.price)], ["Market estimate", c => fmt(c.expected)],
     ["Value vs market", c => c.discount_pct == null ? "–" : c.discount_pct + "%"], ["Year", c => c.year ?? "–"],
     ["Mil", c => fmtMil(c.mileage_km)], ["Price drop (kr)", c => fmt(c.drop)], ["Location", c => c.location || "–"],
+    ["Distance from Malmö", c => fmtDistance(c.distance_km)],
     ["AI verdict", c => c.analysis ? c.analysis.verdict + " " + c.analysis.score + "/10" : "–"],
     ["AI summary", c => c.analysis?.summary || "–"],
     ["Red flags", c => (c.analysis?.red_flags || []).join("; ") || "–"],

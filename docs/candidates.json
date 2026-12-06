@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:29:18+00:00",
+ "generated": "2026-12-06T19:48:29+00:00",
  "cars": [
   {
    "source": "wayke",
@@ -11,48 +11,18 @@
    "mileage_km": 77430,
    "location": "Umeå",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 326638,
    "discount_pct": 18.9,
    "drop": 0,
+   "distance_km": 999.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
      "price": 264900
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "A 2021 ID.4 Pure Performance at 264 900 SEK is 18.9% under the market estimate of 326 638 SEK and far below the 400 000 SEK budget. Mileage is 77 430 km, so the 8 yr/160 000 km battery warranty should still have about 82 000 km left, but that is unconfirmed. The price is a first sighting, so there is no price-drop history. Pure Performance probably has the 52 kWh battery (unknown from the data), which means shorter range and slower charging than the 77 kWh versions. Equipment is thin: the description lists a tow hook, parking heater, parking sensors, GPS, CarPlay and 'SoV' (probably summer/winter tyres), and does not mention a heat pump. That matters in Umeå's cold climate. Service history, accident history, software version and whether it is an import are all unknown. This is a good price if the checks below come back clean.",
-    "red_flags": [
-     "Battery size not stated; probably 52 kWh, which gives limited range and slower charging in northern Sweden's cold",
-     "Heat pump not mentioned",
-     "No information on service history, accidents or import status",
-     "Very short description",
-     "The price is 18.9% under market, so it is worth checking why (damage, import, battery or software issues)",
-     "Software version and charging-speed variant unknown"
-    ],
-    "positives": [
-     "Price 18.9% below the market estimate and well under budget",
-     "Tow hook included",
-     "Parking heater (Pvärm), useful in Umeå winters",
-     "Parking sensors, GPS and CarPlay",
-     "Mileage of about 77 000 km leaves roughly 82 000 km of battery warranty, if it applies",
-     "The listing is new, so the price has not yet been cut"
-    ],
-    "questions_for_seller": [
-     "Is the battery 52 or 77 kWh, and what is the battery state of health (SoH) report?",
-     "Does the car have a heat pump?",
-     "Is it a Swedish-delivered or imported car?",
-     "Can you provide the service history and confirm the car has no accident or repair history?",
-     "What software version is installed, and have all recalls and updates been done?",
-     "Is the battery warranty valid and transferable, and what is the first registration date?",
-     "Does the car come with summer and winter tyres, and how many keys and charging cables are included?",
-     "Does the car have any outstanding loans, leasing or a registered export history?"
-    ],
-    "suggested_offer_sek": 245000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -64,10 +34,11 @@
    "mileage_km": 61600,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 349167,
    "discount_pct": 14.4,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -120,10 +91,11 @@
    "mileage_km": 46090,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 371539,
    "discount_pct": 14.1,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -176,50 +148,18 @@
    "mileage_km": 58440,
    "location": "Kungsängen",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 365484,
    "discount_pct": 12.5,
    "drop": 0,
+   "distance_km": 515.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
      "price": 319700
     }
    ],
-   "analysis": {
-    "verdict": "buy",
-    "score": 8,
-    "summary": "2023 ID.4 Pro Performance (82 kWh gross, 204 hp) at 319 700 SEK, 12.5% below the market estimate of 365 484 SEK and well under the 400 000 budget. At 58 440 km and about 3 years old, the 8 yr/160 000 km battery warranty has roughly 100 000 km and 5 years left. It has Komfort Plus, a towing hook and a rear camera. There is no price history yet, so no drops are visible. Import status, service history, accident history, software version, heat pump and battery health are all unknown.",
-    "red_flags": [
-     "Import vs Swedish delivery: unknown",
-     "Service history and accident history: unknown",
-     "Software/charging-speed variant: unknown",
-     "Heat pump: unknown (may be part of Komfort Plus, but not stated)",
-     "Battery state of health: unknown",
-     "The price is a first sighting with no history, so the size of any price drop is unknown",
-     "The price is well below market, so check for a hidden reason such as damage, a leasing return or a lien"
-    ],
-    "positives": [
-     "12.5% below the market estimate",
-     "Price is about 80 000 SEK under budget",
-     "Pro Performance trim with the larger battery (82 kWh as listed)",
-     "58 440 km leaves about 100 000 km of battery warranty",
-     "Towing hook",
-     "Rear camera",
-     "Komfort Plus package"
-    ],
-    "questions_for_seller": [
-     "Is it a Swedish-delivered car or an import? Is there a full service history?",
-     "Has it had any accident or paint damage? Is there a lien or leasing debt?",
-     "Which software version is installed, and has it had all updates?",
-     "Does it have a heat pump?",
-     "Can you provide a battery state-of-health report?",
-     "What is the maximum DC charging speed?",
-     "Which tyres are fitted, and are there winter tyres?",
-     "Is the full tow-hook rating available, and are there two keys?"
-    ],
-    "suggested_offer_sek": 305000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -231,51 +171,18 @@
    "mileage_km": 59000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 365210,
    "discount_pct": 11.0,
    "drop": 0,
+   "distance_km": 234.9,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
      "price": 324990
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 6,
-    "summary": "2023 ID.4 at 324,990 SEK, 59,000 km, from a dealer (5S BIL AB). The price is about 11% below the market estimate of 365,210 SEK and well under the 400,000 SEK budget. The listing gives no trim, battery size (52/77 kWh), software or charging-speed variant, heat pump, towing hook, import vs Swedish delivery, or service history. Those gaps limit confidence. The dealer offers 3.95% financing and lists rear camera, heater and CarPlay. The battery warranty (8 yr/160,000 km) should still cover it, but its remaining time depends on the first registration date, which is unknown.",
-    "red_flags": [
-     "Trim and battery size unknown (could be the 52 kWh Pure, which would make the price less of a bargain)",
-     "Software/charging-speed variant unknown",
-     "Import vs Swedish delivery unknown",
-     "Accident and service history unknown",
-     "Heat pump and towing hook not mentioned",
-     "Price is a single observation, so there is no price-drop history",
-     "Description is very sparse and in capitals, which suggests a low-effort listing",
-     "'MOMS 204' suggests VAT-deductible or margin-scheme details that need clarifying"
-    ],
-    "positives": [
-     "About 11% below the market estimate",
-     "Price is well under the 400,000 SEK budget, leaving room for warranty or repairs",
-     "Moderate mileage for a 2023 car (59,000 km)",
-     "Dealer sale, so consumer rights and possibly a warranty apply",
-     "Rear camera, heater and CarPlay listed",
-     "Financing offered at 3.95%"
-    ],
-    "questions_for_seller": [
-     "Which trim and battery size is it (Pure, Pro, Pro Performance, GTX; 52 or 77 kWh)?",
-     "What is the first registration date, and how much of the 8 yr/160,000 km battery warranty remains?",
-     "Was it delivered new in Sweden or imported?",
-     "Is there a full service history, with software updates done by VW?",
-     "Any accident or paint damage, and are there inspection reports or a battery state-of-health reading?",
-     "Does it have a heat pump, and what is the DC charging speed?",
-     "Does it have a towing hook?",
-     "What does 'MOMS 204' mean for the final price, and what dealer warranty is included?",
-     "Are the 3.95% interest and any fees tied to the price?"
-    ],
-    "suggested_offer_sek": 305000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -287,51 +194,18 @@
    "mileage_km": 63000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 363249,
    "discount_pct": 10.5,
    "drop": 0,
+   "distance_km": 234.9,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
      "price": 324990
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2023 ID.4 Pro Performance (204 hp) at 324 990 SEK, about 10.5% below the market estimate of 363 249 SEK and well under the 400 000 budget. Mileage is 63 000 km, so roughly 97 000 km of the 160 000 km battery warranty remains. The 8-year warranty should still be valid if the car was first registered in 2023, but that date is unknown. The seller is a dealer (Företag), and the description mentions a tow hook and CarPlay. Battery size (the 77 kWh Pro Performance usually has it, but the listing doesn't say), heat pump, software version, import or Swedish delivery, and accident/service history are all unknown. The price has not dropped since the first sighting. The ad pushes 3.95% financing, which is sales copy and not a vehicle quality signal.",
-    "red_flags": [
-     "Battery size not stated (unknown)",
-     "Heat pump unknown",
-     "Software/charging-speed variant unknown",
-     "Import vs Swedish delivery unknown",
-     "No service or accident history given",
-     "Fairly high mileage for a 2023 car (63 000 km), possibly from heavy use or fleet use",
-     "Dealer financing push; check total cost and fees"
-    ],
-    "positives": [
-     "10.5% below the market estimate",
-     "Well under the 400 000 SEK budget",
-     "Pro Performance with 204 hp",
-     "Tow hook fitted",
-     "Apple CarPlay",
-     "Dealer sale, which brings consumer protection and possibly a warranty",
-     "About 97 000 km left on the battery warranty"
-    ],
-    "questions_for_seller": [
-     "Is the battery 77 kWh, and what is the battery state of health (SoH) report?",
-     "Is there a heat pump?",
-     "Which software version is installed, and what is the max DC charging speed?",
-     "Was the car delivered new in Sweden or imported? What is the first registration date?",
-     "Is there a full service history, and has the car had any accidents or repairs?",
-     "Was it a rental, fleet or company car?",
-     "Are there any additional dealer fees, and what is the all-in price without financing?",
-     "What dealer warranty is included?",
-     "What tyres does it have, and what is their condition?"
-    ],
-    "suggested_offer_sek": 309000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -343,51 +217,18 @@
    "mileage_km": 76630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 356567,
    "discount_pct": 9.7,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
      "price": 321990
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2023 ID.4 Pro Performance at 321,990 SEK, about 9.7% below the market estimate of 356,567 SEK and well under the 400,000 SEK budget. Mileage is 76,630 km, so the 8 yr/160,000 km battery warranty has roughly 83,000 km left. The listing has no price history yet. The description is very short (towing hook, IQ.Drive, PDC, navigation), so battery size, heat pump, software version, service history and import status are all unknown. Worth contacting the seller, but verify those before committing.",
-    "red_flags": [
-     "Battery size unknown (Pro Performance is usually 77 kWh, but the listing doesn't say)",
-     "Heat pump unknown",
-     "Software/charging-speed version unknown",
-     "Service and accident history unknown",
-     "Import or Swedish delivery unknown",
-     "Mileage is fairly high for the year, about 25,000 km per year",
-     "No price history yet, so there is no sign of a price drop",
-     "Very sparse description"
-    ],
-    "positives": [
-     "Priced about 9.7% below the market estimate",
-     "Far under the 400,000 SEK budget, leaving room for inspection or warranty",
-     "Towing hook fitted",
-     "IQ.Drive driver assistance and park distance control (PDC) included",
-     "Navigation included",
-     "Located in Stockholm, which makes viewing easy",
-     "Battery warranty still valid, with about 83,000 km left"
-    ],
-    "questions_for_seller": [
-     "Is the battery 77 kWh, and what is its state of health (SoH report)?",
-     "Is there a heat pump?",
-     "Which software version is installed, and has it been updated (charging speed)?",
-     "Is there a full service history, and has the car been in any accident or had bodywork repairs?",
-     "Is it a Swedish-delivered or imported car, and how many previous owners?",
-     "Is the towing hook factory fitted, and what is the towing capacity?",
-     "Are there any outstanding recalls, and when was the last tyre change?",
-     "Is the price negotiable, and is a warranty included?"
-    ],
-    "suggested_offer_sek": 305000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -399,50 +240,18 @@
    "mileage_km": 79560,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 325594,
    "discount_pct": 8.8,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
      "price": 296990
     }
    ],
-   "analysis": {
-    "verdict": "consider",
-    "score": 7,
-    "summary": "2021 ID.4 Pro Performance (1st Edition) at 296,990 SEK, about 8.8% below the market estimate of 325,594 and well under the 400,000 budget. The mileage of 79,560 km is moderate. The listing is new, so there is no price-drop history. Pro Performance normally means the 77 kWh battery, but the listing doesn't say so, so that is unconfirmed. The 1st Edition is an early build, so software and charging-speed version matter. Important details are missing: service history, accident history, heat pump, import or Swedish delivery, and battery state of health.",
-    "red_flags": [
-     "Early 2021 build: software version, charging speed (likely up to about 125 kW) and any software updates are unknown",
-     "Description is very sparse, so service history, accident history and ownership count are unknown",
-     "Import vs Swedish delivery is unknown",
-     "Heat pump is unknown",
-     "Battery state of health is unknown",
-     "Battery warranty (8 yr/160,000 km) is expected to run out around 2029, but the first-registration date is unknown",
-     "Towing hook is unknown (the 'Drag' mention suggests one is fitted)"
-    ],
-    "positives": [
-     "Priced about 8.8% below the market estimate and far under the 400,000 SEK budget",
-     "Pro Performance trim, which is usually the 77 kWh battery (unconfirmed)",
-     "1st Edition equipment, with navigation and a camera",
-     "Towing hook ('Drag') appears to be included",
-     "Moderate mileage of 79,560 km, which leaves roughly 80,000 km of battery warranty by distance",
-     "Stockholm location makes inspection easy"
-    ],
-    "questions_for_seller": [
-     "Is the battery 77 kWh? Can you provide a battery state-of-health report?",
-     "What is the software version, and has it been updated to the latest (3.x or later)?",
-     "Does the car have a heat pump?",
-     "Is it a Swedish-delivered car or an import? How many owners has it had?",
-     "Is there a full service history, including VW dealer service and recalls done?",
-     "Has the car had any accident or bodywork damage?",
-     "What is the exact first-registration date, and is the battery warranty valid?",
-     "Is the towing hook factory-fitted, and what is its capacity?",
-     "What is the tyre condition, and can I get a test drive and independent inspection?"
-    ],
-    "suggested_offer_sek": 280000
-   }
+   "analysis": null
   },
   {
    "source": "blocket",
@@ -454,53 +263,18 @@
    "mileage_km": 51000,
    "location": null,
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 369132,
    "discount_pct": 7.9,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
      "price": 339900
     }
    ],
-   "analysis": {
-    "verdict": "buy",
-    "score": 7.5,
-    "summary": "2023 VW ID.4 Pro Performance, 77 kWh, 204 hp, with heat pump and tow hook. It is listed at 339,900 SEK, about 7.9% below the market estimate of 369,132 SEK, and well under the 400,000 SEK budget. Mileage is 51,000 km. The 8 yr/160,000 km battery warranty should still have roughly 6+ years and 109,000 km left, but the exact in-service date is unknown. Trim, battery size and equipment are good. Delivery type (Swedish or import), service history, accident history, software version and charging speed are all unknown. This is a solid-value candidate if the history checks out.",
-    "red_flags": [
-     "Location not stated",
-     "Import or Swedish delivery unknown",
-     "Service and accident history not stated",
-     "Software version / charging-speed variant unknown",
-     "Price history is only one data point, so there is no price-drop signal",
-     "Description is very brief"
-    ],
-    "positives": [
-     "Pro Performance 77 kWh is the sought-after configuration",
-     "Heat pump included",
-     "Tow hook included",
-     "204 hp",
-     "About 7.9% below market estimate",
-     "Well within the 400,000 SEK budget",
-     "Moderate mileage for the year (51,000 km)",
-     "Battery warranty likely still valid for years"
-    ],
-    "questions_for_seller": [
-     "Was it delivered new in Sweden or imported?",
-     "Is there a full service history with VW dealer stamps?",
-     "Any accidents, repairs or paint work?",
-     "What is the software version, and has it been updated to the latest (e.g. 3.x)?",
-     "What is the maximum DC charging speed seen in practice?",
-     "What is the first registration date and battery warranty end date?",
-     "Is a battery state-of-health report available?",
-     "Is the tow hook factory-fitted, and what is the tow rating?",
-     "Where is the car located, and how many previous owners?",
-     "Any outstanding recalls or open service campaigns?",
-     "What tyres are fitted, and are winter tyres included?"
-    ],
-    "suggested_offer_sek": 325000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -512,51 +286,18 @@
    "mileage_km": 51000,
    "location": "Gävle",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 369132,
    "discount_pct": 7.9,
    "drop": 0,
+   "distance_km": 613.7,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
      "price": 339900
     }
    ],
-   "analysis": {
-    "verdict": "buy",
-    "score": 8,
-    "summary": "2023 ID.4 Pro Performance with the 77 kWh battery, heat pump and towing hook, listed at 339 900 SEK. That is 7.9% below the market estimate of 369 132 SEK and well under the 400 000 SEK budget. Mileage is moderate at 51 000 km. The remaining battery warranty is probably about 109 000 km and about 5 years, assuming first registration in 2023. The listing gives no data on service history, accidents, import status or software version, so those need checking before purchase.",
-    "red_flags": [
-     "Service history: unknown",
-     "Accident history: unknown",
-     "Import or Swedish delivery: unknown",
-     "Software version and charging speed: unknown",
-     "The listing is new, so there is no price-drop history to judge",
-     "The description is minimal, with no trim details or equipment list",
-     "Exact first-registration date: unknown, so the battery warranty length is unconfirmed"
-    ],
-    "positives": [
-     "77 kWh battery, which gives practical range",
-     "Pro Performance trim with 204 hp",
-     "Heat pump, which helps winter range and efficiency",
-     "Towing hook included",
-     "Price is 7.9% below the market estimate",
-     "Price is far below the 400 000 SEK budget",
-     "Mileage is reasonable at 51 000 km for a 2023 car"
-    ],
-    "questions_for_seller": [
-     "Is there a full service history, and was the car serviced at an authorized VW dealer?",
-     "Has the car had any accident or paint damage?",
-     "Was it delivered new in Sweden or imported?",
-     "What software version is installed, have updates been applied, and what is the maximum DC charging speed?",
-     "Can you provide a battery state-of-health report?",
-     "What is the exact first-registration date?",
-     "How many keys come with the car, and are the charging cables included?",
-     "Are there any open recalls or warranty issues?",
-     "Is the price negotiable?"
-    ],
-    "suggested_offer_sek": 325000
-   }
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -568,10 +309,11 @@
    "mileage_km": 69960,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 345068,
    "discount_pct": 7.6,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -590,10 +332,11 @@
    "mileage_km": 55540,
    "location": "Ljungsbro ∙ Ljungsbro Bilcenter AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 366906,
    "discount_pct": 7.4,
    "drop": 0,
+   "distance_km": 356.4,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -612,10 +355,11 @@
    "mileage_km": 62150,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 334129,
    "discount_pct": 7.3,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -634,10 +378,11 @@
    "mileage_km": 58410,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 365499,
    "discount_pct": 7.0,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -656,10 +401,11 @@
    "mileage_km": 59280,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 365072,
    "discount_pct": 6.9,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -678,10 +424,11 @@
    "mileage_km": 40000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 374524,
    "discount_pct": 6.7,
    "drop": 0,
+   "distance_km": 190.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -700,10 +447,11 @@
    "mileage_km": 64940,
    "location": "Lidköping ∙ BegBil (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 362298,
    "discount_pct": 6.6,
    "drop": 0,
+   "distance_km": 322.5,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -722,10 +470,11 @@
    "mileage_km": 26630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366311,
    "discount_pct": 6.4,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -744,10 +493,11 @@
    "mileage_km": 60600,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 364425,
    "discount_pct": 6.2,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -766,10 +516,11 @@
    "mileage_km": 54980,
    "location": "Hisings Backa",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 367180,
    "discount_pct": 6.1,
    "drop": 0,
+   "distance_km": 244.7,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -788,10 +539,11 @@
    "mileage_km": 55350,
    "location": "Järfälla",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366999,
    "discount_pct": 6.0,
    "drop": 0,
+   "distance_km": 512.6,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -810,10 +562,11 @@
    "mileage_km": 34410,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 377265,
    "discount_pct": 5.9,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -832,10 +585,11 @@
    "mileage_km": 46140,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 371514,
    "discount_pct": 5.8,
    "drop": 0,
+   "distance_km": 793.3,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -854,10 +608,11 @@
    "mileage_km": 58990,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 365215,
    "discount_pct": 5.8,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -876,10 +631,11 @@
    "mileage_km": 70800,
    "location": "Skärholmen ∙ STHLM BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 359425,
    "discount_pct": 5.7,
    "drop": 0,
+   "distance_km": 502.5,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -898,10 +654,11 @@
    "mileage_km": 70330,
    "location": "Jönköping ∙ Atteviks Bil AB - Jönköping - John Bauersgatan 1 (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 359655,
    "discount_pct": 5.5,
    "drop": 0,
+   "distance_km": 252.3,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -920,10 +677,11 @@
    "mileage_km": 70330,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 359655,
    "discount_pct": 5.5,
    "drop": 0,
+   "distance_km": 252.3,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -942,10 +700,11 @@
    "mileage_km": 29000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 379917,
    "discount_pct": 5.4,
    "drop": 0,
+   "distance_km": 190.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -964,10 +723,11 @@
    "mileage_km": 75000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357366,
    "discount_pct": 5.0,
    "drop": 0,
+   "distance_km": 190.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -986,10 +746,11 @@
    "mileage_km": 76410,
    "location": null,
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 356675,
    "discount_pct": 5.0,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1008,10 +769,11 @@
    "mileage_km": 76410,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 356675,
    "discount_pct": 5.0,
    "drop": 0,
+   "distance_km": 180.3,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1030,10 +792,11 @@
    "mileage_km": 75930,
    "location": "Kungsängen",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 356910,
    "discount_pct": 4.8,
    "drop": 0,
+   "distance_km": 515.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1052,10 +815,11 @@
    "mileage_km": 77780,
    "location": "Ängelholm ∙ Autovibe (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 356003,
    "discount_pct": 4.8,
    "drop": 0,
+   "distance_km": 71.5,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1074,10 +838,11 @@
    "mileage_km": 77000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 356385,
    "discount_pct": 4.7,
    "drop": 0,
+   "distance_km": 190.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1096,10 +861,11 @@
    "mileage_km": 69500,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 345294,
    "discount_pct": 4.7,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1118,10 +884,11 @@
    "mileage_km": 44290,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 372421,
    "discount_pct": 4.7,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1140,10 +907,11 @@
    "mileage_km": 67170,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 361204,
    "discount_pct": 4.6,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1162,10 +930,11 @@
    "mileage_km": 56010,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 366676,
    "discount_pct": 4.6,
    "drop": 0,
+   "distance_km": 509.2,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1184,10 +953,11 @@
    "mileage_km": 56930,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366225,
    "discount_pct": 4.5,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1206,10 +976,11 @@
    "mileage_km": 36130,
    "location": "Stenungsund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 376422,
    "discount_pct": 4.4,
    "drop": 0,
+   "distance_km": 283.4,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1228,10 +999,11 @@
    "mileage_km": 57900,
    "location": "Åkersberga ∙ Aftén Bil VW Åkersberga Begagnat (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 365749,
    "discount_pct": 4.3,
    "drop": 0,
+   "distance_km": 534.0,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1250,10 +1022,11 @@
    "mileage_km": 72330,
    "location": "Vallentuna ∙ Ayvens Lagerplats (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 358675,
    "discount_pct": 3.8,
    "drop": 0,
+   "distance_km": 540.2,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1272,10 +1045,11 @@
    "mileage_km": 62260,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 363612,
    "discount_pct": 3.8,
    "drop": 0,
+   "distance_km": 529.0,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1294,10 +1068,11 @@
    "mileage_km": 21230,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 383726,
    "discount_pct": 3.6,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1316,10 +1091,11 @@
    "mileage_km": 74410,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357655,
    "discount_pct": 3.6,
    "drop": 0,
+   "distance_km": 492.7,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1338,10 +1114,11 @@
    "mileage_km": 79070,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 325834,
    "discount_pct": 3.4,
    "drop": 0,
+   "distance_km": 217.0,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1360,10 +1137,11 @@
    "mileage_km": 78340,
    "location": "Kista",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 340960,
    "discount_pct": 3.2,
    "drop": 0,
+   "distance_km": 514.9,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1382,10 +1160,11 @@
    "mileage_km": 45250,
    "location": "Landskrona",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 371951,
    "discount_pct": 3.2,
    "drop": 0,
+   "distance_km": 31.4,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1404,10 +1183,11 @@
    "mileage_km": 68790,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 360410,
    "discount_pct": 3.2,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1426,10 +1206,11 @@
    "mileage_km": 69960,
    "location": "Gustavsberg ∙ Din Bil / Volkswagen Värmdö - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 359837,
    "discount_pct": 2.8,
    "drop": 0,
+   "distance_km": 523.9,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1448,10 +1229,11 @@
    "mileage_km": 69960,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 359837,
    "discount_pct": 2.8,
    "drop": 0,
+   "distance_km": 529.0,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1470,10 +1252,11 @@
    "mileage_km": 29710,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 379569,
    "discount_pct": 2.5,
    "drop": 0,
+   "distance_km": 509.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -1492,10 +1275,11 @@
    "mileage_km": 46550,
    "location": "Växjö ∙ Motorsport Bröderna Svensson AB (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 371313,
    "discount_pct": 2.5,
    "drop": 0,
+   "distance_km": 180.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -1514,10 +1298,11 @@
    "mileage_km": 72450,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358616,
    "discount_pct": 2.5,
    "drop": 0,
+   "distance_km": 217.0,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1536,10 +1321,11 @@
    "mileage_km": 74910,
    "location": "Eskilstuna ∙ Möller Bil Eskilstuna Skoda (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 357410,
    "discount_pct": 2.4,
    "drop": 0,
+   "distance_km": 468.1,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1558,10 +1344,11 @@
    "mileage_km": 74910,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357410,
    "discount_pct": 2.4,
    "drop": 0,
+   "distance_km": 468.1,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1580,10 +1367,11 @@
    "mileage_km": 74740,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357493,
    "discount_pct": 2.2,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1602,10 +1390,11 @@
    "mileage_km": 58110,
    "location": "Täby",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 336110,
    "discount_pct": 2.1,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1624,10 +1413,11 @@
    "mileage_km": 74720,
    "location": "Haninge",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357503,
    "discount_pct": 2.1,
    "drop": 0,
+   "distance_km": 496.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1646,10 +1436,11 @@
    "mileage_km": 53990,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 367666,
    "discount_pct": 2.1,
    "drop": 0,
+   "distance_km": 252.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1668,10 +1459,11 @@
    "mileage_km": 35380,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 376789,
    "discount_pct": 2.1,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -1690,10 +1482,11 @@
    "mileage_km": 12950,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 387786,
    "discount_pct": 2.0,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1712,10 +1505,11 @@
    "mileage_km": 76330,
    "location": "Kista ∙ Din Bil / Volkswagen Kista - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 356714,
    "discount_pct": 1.9,
    "drop": 0,
+   "distance_km": 514.9,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1734,10 +1528,11 @@
    "mileage_km": 76330,
    "location": "Kista",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 356714,
    "discount_pct": 1.9,
    "drop": 0,
+   "distance_km": 514.9,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1756,10 +1551,11 @@
    "mileage_km": 46260,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 371455,
    "discount_pct": 1.8,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1778,10 +1574,11 @@
    "mileage_km": 78300,
    "location": null,
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 355748,
    "discount_pct": 1.7,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T15:36:39+00:00",
@@ -1800,10 +1597,11 @@
    "mileage_km": 78300,
    "location": "Varberg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 355748,
    "discount_pct": 1.7,
    "drop": 0,
+   "distance_km": 173.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1822,10 +1620,11 @@
    "mileage_km": 78560,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 355620,
    "discount_pct": 1.6,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1844,10 +1643,11 @@
    "mileage_km": 79340,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 355238,
    "discount_pct": 1.5,
    "drop": 0,
+   "distance_km": 492.7,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1866,10 +1666,11 @@
    "mileage_km": 72140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358768,
    "discount_pct": 1.1,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1888,10 +1689,11 @@
    "mileage_km": 55520,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 381684,
    "discount_pct": 0.7,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -1910,10 +1712,11 @@
    "mileage_km": 76380,
    "location": "Skogås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 341921,
    "discount_pct": 0.6,
    "drop": 0,
+   "distance_km": 506.3,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -1932,10 +1735,11 @@
    "mileage_km": 78000,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 355895,
    "discount_pct": 0.3,
    "drop": 0,
+   "distance_km": 428.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1954,10 +1758,11 @@
    "mileage_km": 70870,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 359390,
    "discount_pct": -0.1,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -1976,10 +1781,11 @@
    "mileage_km": 70870,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 359390,
    "discount_pct": -0.1,
    "drop": 0,
+   "distance_km": 349.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -1998,10 +1804,11 @@
    "mileage_km": 61470,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 363999,
    "discount_pct": -0.2,
    "drop": 0,
+   "distance_km": 468.1,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2020,10 +1827,11 @@
    "mileage_km": 55890,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366734,
    "discount_pct": -0.3,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2042,10 +1850,11 @@
    "mileage_km": 72680,
    "location": "Göteborg ∙ Din Bil / Volkswagen Göteborg - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 358503,
    "discount_pct": -0.4,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2064,10 +1873,11 @@
    "mileage_km": 72680,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358503,
    "discount_pct": -0.4,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2086,10 +1896,11 @@
    "mileage_km": 41840,
    "location": "Nässjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 388390,
    "discount_pct": -0.4,
    "drop": 0,
+   "distance_km": 250.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2108,10 +1919,11 @@
    "mileage_km": 73180,
    "location": "Knivsta",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358258,
    "discount_pct": -0.5,
    "drop": 0,
+   "distance_km": 541.6,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2130,10 +1942,11 @@
    "mileage_km": 65610,
    "location": "Täby",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 361969,
    "discount_pct": -0.5,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2152,10 +1965,11 @@
    "mileage_km": 67830,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 346113,
    "discount_pct": -0.8,
    "drop": 0,
+   "distance_km": 847.2,
    "history": [
     {
      "ts": "2026-12-06T19:17:12+00:00",
@@ -2174,10 +1988,11 @@
    "mileage_km": 35700,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 376632,
    "discount_pct": -0.9,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2196,10 +2011,11 @@
    "mileage_km": 59090,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 365166,
    "discount_pct": -1.3,
    "drop": 0,
+   "distance_km": 217.0,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2218,10 +2034,11 @@
    "mileage_km": 79590,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 369884,
    "discount_pct": -1.4,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2240,10 +2057,11 @@
    "mileage_km": 79590,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 369884,
    "discount_pct": -1.4,
    "drop": 0,
+   "distance_km": 252.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2262,10 +2080,11 @@
    "mileage_km": 39500,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 374769,
    "discount_pct": -1.4,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2284,10 +2103,11 @@
    "mileage_km": 59840,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 364798,
    "discount_pct": -1.4,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2306,10 +2126,11 @@
    "mileage_km": 42580,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 373260,
    "discount_pct": -1.8,
    "drop": 0,
+   "distance_km": 529.0,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2328,10 +2149,11 @@
    "mileage_km": 70840,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 359405,
    "discount_pct": -1.8,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2350,10 +2172,11 @@
    "mileage_km": 73600,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 358052,
    "discount_pct": -1.9,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2372,10 +2195,11 @@
    "mileage_km": 45000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357305,
    "discount_pct": -2.0,
    "drop": 0,
+   "distance_km": 190.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2394,10 +2218,11 @@
    "mileage_km": 46210,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 371480,
    "discount_pct": -2.0,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2416,10 +2241,11 @@
    "mileage_km": 39840,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 389371,
    "discount_pct": -2.4,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2438,10 +2264,11 @@
    "mileage_km": 79000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 370173,
    "discount_pct": -2.5,
    "drop": 0,
+   "distance_km": 190.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2460,10 +2287,11 @@
    "mileage_km": 30000,
    "location": "Kalmar",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 379427,
    "discount_pct": -2.7,
    "drop": 0,
+   "distance_km": 239.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2482,10 +2310,11 @@
    "mileage_km": 68930,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 345573,
    "discount_pct": -2.7,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2504,10 +2333,11 @@
    "mileage_km": 30120,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 379368,
    "discount_pct": -2.8,
    "drop": 0,
+   "distance_km": 524.8,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2526,10 +2356,11 @@
    "mileage_km": 72280,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358699,
    "discount_pct": -3.1,
    "drop": 0,
+   "distance_km": 180.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2548,10 +2379,11 @@
    "mileage_km": 42380,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 358589,
    "discount_pct": -3.1,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2570,10 +2402,11 @@
    "mileage_km": 42380,
    "location": "Upplands Väsby",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358589,
    "discount_pct": -3.1,
    "drop": 0,
+   "distance_km": 524.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2592,10 +2425,11 @@
    "mileage_km": 37150,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 375922,
    "discount_pct": -3.2,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2614,10 +2448,11 @@
    "mileage_km": 56000,
    "location": "Enköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366680,
    "discount_pct": -3.4,
    "drop": 0,
+   "distance_km": 509.4,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2636,10 +2471,11 @@
    "mileage_km": 54600,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 367367,
    "discount_pct": -3.4,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2658,10 +2494,11 @@
    "mileage_km": 75430,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 357155,
    "discount_pct": -3.5,
    "drop": 0,
+   "distance_km": 428.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2680,10 +2517,11 @@
    "mileage_km": 36810,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 376088,
    "discount_pct": -3.7,
    "drop": 0,
+   "distance_km": 509.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2702,10 +2540,11 @@
    "mileage_km": 56730,
    "location": "Karlskrona",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366323,
    "discount_pct": -3.7,
    "drop": 0,
+   "distance_km": 172.6,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2724,10 +2563,11 @@
    "mileage_km": 56850,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366264,
    "discount_pct": -3.7,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2746,10 +2586,11 @@
    "mileage_km": 57270,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 351290,
    "discount_pct": -3.8,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2768,10 +2609,11 @@
    "mileage_km": 79560,
    "location": "Sigtuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 355130,
    "discount_pct": -3.8,
    "drop": 0,
+   "distance_km": 527.0,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2790,10 +2632,11 @@
    "mileage_km": 22710,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 383001,
    "discount_pct": -4.2,
    "drop": 0,
+   "distance_km": 468.1,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2812,10 +2655,11 @@
    "mileage_km": 45270,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 371941,
    "discount_pct": -4.3,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2834,10 +2678,11 @@
    "mileage_km": 44870,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 372137,
    "discount_pct": -4.8,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2856,10 +2701,11 @@
    "mileage_km": 44870,
    "location": "Luleå",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 372137,
    "discount_pct": -4.8,
    "drop": 0,
+   "distance_km": 1213.7,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2878,10 +2724,11 @@
    "mileage_km": 45370,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 371892,
    "discount_pct": -4.8,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2900,10 +2747,11 @@
    "mileage_km": 45370,
    "location": "Malmö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 371892,
    "discount_pct": -4.8,
    "drop": 0,
+   "distance_km": 0.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2922,10 +2770,11 @@
    "mileage_km": 56820,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 351510,
    "discount_pct": -4.9,
    "drop": 0,
+   "distance_km": 847.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2944,10 +2793,11 @@
    "mileage_km": 70480,
    "location": "Stockholm ∙ Carla (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 344814,
    "discount_pct": -5.0,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -2966,10 +2816,11 @@
    "mileage_km": 70480,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 344814,
    "discount_pct": -5.0,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -2988,10 +2839,11 @@
    "mileage_km": 56770,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 366303,
    "discount_pct": -5.0,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3010,10 +2862,11 @@
    "mileage_km": 78000,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 370663,
    "discount_pct": -5.2,
    "drop": 0,
+   "distance_km": 546.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3032,10 +2885,11 @@
    "mileage_km": 68640,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 360484,
    "discount_pct": -5.4,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3054,10 +2908,11 @@
    "mileage_km": 50220,
    "location": "Kista ∙ Din Bil / Volkswagen Kista - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 369514,
    "discount_pct": -5.5,
    "drop": 0,
+   "distance_km": 514.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -3076,10 +2931,11 @@
    "mileage_km": 50220,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 369514,
    "discount_pct": -5.5,
    "drop": 0,
+   "distance_km": 514.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3098,10 +2954,11 @@
    "mileage_km": 32710,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 378098,
    "discount_pct": -5.5,
    "drop": 0,
+   "distance_km": 119.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3120,10 +2977,11 @@
    "mileage_km": 31240,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 378819,
    "discount_pct": -5.5,
    "drop": 0,
+   "distance_km": 349.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3142,10 +3000,11 @@
    "mileage_km": 78790,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 340740,
    "discount_pct": -5.6,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3164,10 +3023,11 @@
    "mileage_km": 51390,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 368940,
    "discount_pct": -5.7,
    "drop": 0,
+   "distance_km": 242.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3186,10 +3046,11 @@
    "mileage_km": 68360,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 360621,
    "discount_pct": -6.2,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3208,10 +3069,11 @@
    "mileage_km": 64880,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 362327,
    "discount_pct": -6.2,
    "drop": 0,
+   "distance_km": 793.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3230,10 +3092,11 @@
    "mileage_km": 37900,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 375554,
    "discount_pct": -6.5,
    "drop": 0,
+   "distance_km": 428.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3252,10 +3115,11 @@
    "mileage_km": 70050,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 374561,
    "discount_pct": -6.8,
    "drop": 0,
+   "distance_km": 514.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3274,10 +3138,11 @@
    "mileage_km": 77260,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 341490,
    "discount_pct": -6.8,
    "drop": 0,
+   "distance_km": 483.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3296,10 +3161,11 @@
    "mileage_km": 76850,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 371227,
    "discount_pct": -7.7,
    "drop": 0,
+   "distance_km": 180.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3318,10 +3184,11 @@
    "mileage_km": 69300,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 345392,
    "discount_pct": -7.7,
    "drop": 0,
+   "distance_km": null,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -3340,10 +3207,11 @@
    "mileage_km": 69300,
    "location": "Arlandastad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 345392,
    "discount_pct": -7.7,
    "drop": 0,
+   "distance_km": 532.1,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3362,10 +3230,11 @@
    "mileage_km": 49000,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 370112,
    "discount_pct": -7.8,
    "drop": 0,
+   "distance_km": 349.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3384,10 +3253,11 @@
    "mileage_km": 73010,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 358341,
    "discount_pct": -8.6,
    "drop": 0,
+   "distance_km": 180.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3406,10 +3276,11 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:28+00:00",
-   "last_seen": "2026-12-06T19:28:16+00:00",
+   "last_seen": "2026-12-06T19:48:02+00:00",
    "expected": 348515,
    "discount_pct": -9.0,
    "drop": 0,
+   "distance_km": 492.7,
    "history": [
     {
      "ts": "2026-12-06T19:19:28+00:00",
@@ -3428,10 +3299,11 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 348515,
    "discount_pct": -9.0,
    "drop": 0,
+   "distance_km": 492.7,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3450,10 +3322,11 @@
    "mileage_km": 59320,
    "location": "Alingsås ∙ Börjessons Bil AB (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T19:28:15+00:00",
+   "last_seen": "2026-12-06T19:48:01+00:00",
    "expected": 365053,
    "discount_pct": -9.3,
    "drop": 0,
+   "distance_km": 260.1,
    "history": [
     {
      "ts": "2026-12-06T19:19:27+00:00",
@@ -3472,10 +3345,11 @@
    "mileage_km": 59320,
    "location": "Alingsås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 365053,
    "discount_pct": -9.3,
    "drop": 0,
+   "distance_km": 260.1,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3494,10 +3368,11 @@
    "mileage_km": 67090,
    "location": "Segeltorp",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 361244,
    "discount_pct": -9.3,
    "drop": 0,
+   "distance_km": 503.7,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3516,10 +3391,11 @@
    "mileage_km": 61110,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 334639,
    "discount_pct": -9.7,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3538,10 +3414,11 @@
    "mileage_km": 70140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 359748,
    "discount_pct": -10.1,
    "drop": 0,
+   "distance_km": 512.5,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3560,10 +3437,11 @@
    "mileage_km": 70500,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 359572,
    "discount_pct": -11.0,
    "drop": 0,
+   "distance_km": 847.2,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3582,10 +3460,11 @@
    "mileage_km": 76820,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 341705,
    "discount_pct": -11.2,
    "drop": 0,
+   "distance_km": 546.9,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3604,10 +3483,11 @@
    "mileage_km": 76220,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 356768,
    "discount_pct": -11.8,
    "drop": 0,
+   "distance_km": 793.3,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3626,10 +3506,11 @@
    "mileage_km": 63580,
    "location": "Kungälv",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 348196,
    "discount_pct": -12.0,
    "drop": 0,
+   "distance_km": 259.6,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",
@@ -3648,10 +3529,11 @@
    "mileage_km": 67200,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-06T19:48:28+00:00",
    "expected": 331653,
    "discount_pct": -13.0,
    "drop": 0,
+   "distance_km": 492.7,
    "history": [
     {
      "ts": "2026-12-06T19:19:48+00:00",

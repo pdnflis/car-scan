@@ -147,3 +147,24 @@ def test_analysis_stops_after_repeated_failures(tmp_path):
 
     assert analysis.analyze_top(conn, scoring.score_all(conn), 8, llm=boom) == 0
     assert len(calls) == analysis.MAX_CONSECUTIVE_FAILURES
+
+
+def test_location_normalization_and_distance(tmp_path):
+    from idscout import location
+
+    assert location.normalize("Lund ∙ Bilhandlaren (Företag)") == "Lund"
+    assert location.haversine_km(*location.MALMO) < 0.01
+
+    conn = db.connect(str(tmp_path / "t.db"))
+    db.upsert(conn, Listing("blocket", "near", "u", "ID.4", 300000, 2022, 50000,
+                            location="Lund ∙ Bilhandlaren (Företag)", description="Dragkrok"))
+
+    def fake_geocoder(place, client):
+        assert place == "Lund"
+        return 55.7047, 13.1910, "Lund, Sweden"
+
+    assert location.populate_cache(conn, fake_geocoder, delay=0) == 1
+    assert location.populate_cache(conn, fake_geocoder, delay=0) == 0
+    from idscout import export
+    [car] = export.build(conn)["cars"]
+    assert 10 < car["distance_km"] < 20
