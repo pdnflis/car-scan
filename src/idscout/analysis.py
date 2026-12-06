@@ -65,7 +65,7 @@ def analyze_top(conn: sqlite3.Connection, scored: list[dict], n: int,
         if existing and existing["input_hash"] == h:
             continue
         hist = [dict(r) for r in conn.execute(
-            "SELECT ts, price FROM price_history WHERE source=? AND source_id=? ORDER BY ts",
+            "SELECT ts, price FROM price_history WHERE source=? AND source_id=? ORDER BY ts, rowid",
             (row["source"], row["source_id"]))]
         try:
             result = (llm or call_model)(build_prompt(row, hist), model)

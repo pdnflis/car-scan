@@ -11,6 +11,8 @@ idscout analyze -n 10 # LLM analysis via GitHub Models (needs GITHUB_TOKEN)
 pytest
 ```
 
+Dashboard: `idscout export` writes `docs/candidates.json`; `docs/index.html` (GitHub Pages, source: main /docs) shows sortable table, comparison and AI summaries.
+
 A GitHub Actions cron runs the scan twice daily and commits `data/idscout.db`.
 The Blocket adapter is best-effort and must be verified against the live site.
 Next: Wayke/Bytbil adapters, battery-size/trim features, LLM analysis via GitHub Models.

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ID.4 / ID.5 scout</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --txt:#e6e8ee; --mut:#8b93a5; --acc:#4da3ff;
+          --good:#3ecf8e; --warn:#f5b942; --bad:#ef5b5b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,sans-serif; background:var(--bg); color:var(--txt); }
+  header { padding:16px 20px; border-bottom:1px solid var(--line); display:flex; gap:16px; align-items:baseline; flex-wrap:wrap; }
+  h1 { margin:0; font-size:18px; } .mut { color:var(--mut); }
+  .bar { display:flex; gap:12px; flex-wrap:wrap; padding:12px 20px; align-items:center; }
+  select,input,button { background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:6px 10px; font:inherit; }
+  button { cursor:pointer; } button:disabled { opacity:.4; cursor:default; }
+  main { padding:0 20px 40px; overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:8px; overflow:hidden; }
+  th,td { padding:8px 10px; text-align:left; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--mut); font-weight:600; cursor:pointer; user-select:none; }
+  tr.row:hover { background:#1f232c; cursor:pointer; }
+  td.num,th.num { text-align:right; }
+  .pill { padding:2px 8px; border-radius:10px; font-size:12px; font-weight:600; }
+  .buy { background:#12392b; color:var(--good); } .consider { background:#3c3015; color:var(--warn); }
+  .skip { background:#40191a; color:var(--bad); }
+  .pos { color:var(--good); } .neg { color:var(--bad); }
+  .detail td { white-space:normal; background:#13161c; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  ul { margin:4px 0 0; padding-left:18px; }
+  #compare { margin:16px 0; }
+  #compare table td:first-child { color:var(--mut); }
+  a { color:var(--acc); }
+  .empty { padding:40px; text-align:center; color:var(--mut); }
+</style>
+</head>
+<body>
+<header>
+  <h1>ID.4 / ID.5 scout</h1>
+  <span class="mut" id="meta"></span>
+</header>
+<div class="bar">
+  <select id="model"><option value="">ID.4 + ID.5</option><option>ID.4</option><option>ID.5</option></select>
+  <select id="source"><option value="">All sources</option></select>
+  <label>Max price <input id="maxprice" type="number" step="5000" style="width:110px"></label>
+  <label><input id="onlyai" type="checkbox"> Only AI buy/consider</label>
+  <button id="cmp" disabled>Compare selected (0)</button>
+</div>
+<main>
+  <div id="compare"></div>
+  <div id="list"></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => n == null ? "–" : Math.round(n).toLocaleString("sv-SE");
+let cars = [], sortKey = "discount_pct", sortDir = -1;
+const selected = new Set();
+const key = (c) => c.source + "/" + c.source_id;
+
+// Listing data is untrusted: always build DOM with textContent, never innerHTML.
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v);
+  }
+  for (const kid of kids) e.append(kid);
+  return e;
+}
+
+function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : "#"; }
+
+function spark(history) {
+  const pts = history.filter(h => h.price != null);
+  const w = 260, h = 60, ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("width", w); svg.setAttribute("height", h);
+  if (pts.length < 2) {
+    const t = document.createElementNS(ns, "text");
+    t.setAttribute("x", 0); t.setAttribute("y", 35); t.setAttribute("fill", "#8b93a5");
+    t.textContent = pts.length ? "Price unchanged: " + fmt(pts[0].price) + " kr" : "No price data";
+    svg.append(t); return svg;
+  }
+  const ps = pts.map(p => p.price), min = Math.min(...ps), max = Math.max(...ps);
+  const x = (i) => 4 + i * (w - 8) / (pts.length - 1);
+  const y = (p) => h - 6 - (max === min ? 0.5 : (p - min) / (max - min)) * (h - 14);
+  const line = document.createElementNS(ns, "polyline");
+  line.setAttribute("points", pts.map((p, i) => x(i) + "," + y(p.price)).join(" "));
+  line.setAttribute("fill", "none"); line.setAttribute("stroke", "#4da3ff"); line.setAttribute("stroke-width", 2);
+  svg.append(line);
+  return svg;
+}
+
+function verdictPill(a) {
+  if (!a) return el("span", { class: "mut", text: "–" });
+  const v = ["buy", "consider", "skip"].includes(a.verdict) ? a.verdict : "";
+  return el("span", { class: "pill " + v, text: (a.verdict || "?") + (a.score != null ? " " + a.score + "/10" : "") });
+}
+
+function listOf(title, items) {
+  const d = el("div", {}, el("strong", { text: title }));
+  const ul = el("ul");
+  (items && items.length ? items : ["–"]).forEach(i => ul.append(el("li", { text: String(i) })));
+  d.append(ul); return d;
+}
+
+function detailRow(c) {
+  const a = c.analysis;
+  const grid = el("div", { class: "grid" },
+    el("div", {}, el("strong", { text: "Price history" }), el("div", {}, spark(c.history)),
+      el("div", { class: "mut", text: "First seen " + (c.first_seen || "").slice(0, 10) + " · market estimate " + fmt(c.expected) + " kr" }),
+      el("div", {}, el("a", { href: safeUrl(c.url), target: "_blank", rel: "noopener noreferrer", text: "Open listing" }))));
+  if (a) {
+    grid.append(el("div", {}, el("strong", { text: "AI summary" }), el("div", { text: a.summary || "" }),
+      a.suggested_offer_sek ? el("div", { class: "mut", text: "Suggested offer: " + fmt(a.suggested_offer_sek) + " kr" }) : ""),
+      listOf("Red flags", a.red_flags), listOf("Positives", a.positives), listOf("Ask the seller", a.questions_for_seller));
+  } else grid.append(el("div", { class: "mut", text: "Not analysed yet (only the top candidates are)." }));
+  return el("tr", { class: "detail" }, el("td", { colspan: 9 }, grid));
+}
+
+function filtered() {
+  const m = $("model").value, s = $("source").value, mp = Number($("maxprice").value) || Infinity, ai = $("onlyai").checked;
+  return cars.filter(c => (!m || c.title.toUpperCase().replace(/\s/g, "").includes(m)) &&
+    (!s || c.source === s) && (c.price == null || c.price <= mp) &&
+    (!ai || (c.analysis && ["buy", "consider"].includes(c.analysis.verdict))))
+    .sort((a, b) => {
+      const av = sortKey === "verdict" ? (a.analysis?.score ?? -1) : a[sortKey];
+      const bv = sortKey === "verdict" ? (b.analysis?.score ?? -1) : b[sortKey];
+      return ((av ?? -1e12) - (bv ?? -1e12)) * sortDir || 0;
+    });
+}
+
+const cols = [["discount_pct", "Value"], ["price", "Price"], ["year", "Year"],
+  ["mileage_km", "Km"], ["drop", "Drop"], ["verdict", "AI"]];
+
+function render() {
+  const rows = filtered(), root = $("list");
+  root.replaceChildren();
+  if (!rows.length) { root.append(el("div", { class: "empty", text: "No cars match. Run the scan workflow or relax the filters." })); return; }
+  const head = el("tr", {}, el("th"), el("th", { text: "Car" }));
+  cols.forEach(([k, label]) => head.append(el("th", { class: "num", text: label + (k === sortKey ? (sortDir > 0 ? " ▲" : " ▼") : ""),
+    onclick: () => { sortDir = k === sortKey ? -sortDir : -1; sortKey = k; render(); } })));
+  head.append(el("th", { text: "Source" }));
+  const t = el("table", {}, head);
+  rows.forEach(c => {
+    const open = el("tr", { class: "row" });
+    const cb = el("input", { type: "checkbox", onclick: (e) => {
+      e.stopPropagation(); cb.checked ? selected.add(key(c)) : selected.delete(key(c)); updateCmp(); } });
+    cb.checked = selected.has(key(c));
+    const d = c.discount_pct;
+    open.append(el("td", {}, cb), el("td", { text: c.title }),
+      el("td", { class: "num " + (d > 0 ? "pos" : d < 0 ? "neg" : ""), text: d == null ? "–" : (d > 0 ? "+" : "") + d + "%" }),
+      el("td", { class: "num", text: fmt(c.price) }), el("td", { class: "num", text: c.year ?? "–" }),
+      el("td", { class: "num", text: fmt(c.mileage_km) }),
+      el("td", { class: "num " + (c.drop > 0 ? "pos" : ""), text: c.drop ? fmt(c.drop) : "–" }),
+      el("td", { class: "num" }, verdictPill(c.analysis)), el("td", { text: c.source }));
+    let detail = null;
+    open.addEventListener("click", () => { if (detail) { detail.remove(); detail = null; } else { detail = detailRow(c); open.after(detail); } });
+    t.append(open);
+  });
+  root.append(t);
+}
+
+function updateCmp() {
+  $("cmp").textContent = "Compare selected (" + selected.size + ")";
+  $("cmp").disabled = selected.size < 2 || selected.size > 4;
+}
+
+function compare() {
+  const sel = cars.filter(c => selected.has(key(c))), root = $("compare");
+  root.replaceChildren();
+  const t = el("table", {}), hr = el("tr", {}, el("td"));
+  sel.forEach(c => hr.append(el("th", { text: c.title })));
+  t.append(hr);
+  const rowDefs = [["Price (kr)", c => fmt(c.price)], ["Market estimate", c => fmt(c.expected)],
+    ["Value vs market", c => c.discount_pct == null ? "–" : c.discount_pct + "%"], ["Year", c => c.year ?? "–"],
+    ["Km", c => fmt(c.mileage_km)], ["Price drop (kr)", c => fmt(c.drop)], ["Location", c => c.location || "–"],
+    ["AI verdict", c => c.analysis ? c.analysis.verdict + " " + c.analysis.score + "/10" : "–"],
+    ["AI summary", c => c.analysis?.summary || "–"],
+    ["Red flags", c => (c.analysis?.red_flags || []).join("; ") || "–"],
+    ["Suggested offer", c => c.analysis?.suggested_offer_sek ? fmt(c.analysis.suggested_offer_sek) : "–"]];
+  rowDefs.forEach(([label, f]) => {
+    const r = el("tr", {}, el("td", { text: label }));
+    sel.forEach(c => r.append(el("td", { text: String(f(c)), style: "white-space:normal;vertical-align:top" })));
+    t.append(r);
+  });
+  const linkRow = el("tr", {}, el("td", { text: "Listing" }));
+  sel.forEach(c => linkRow.append(el("td", {}, el("a", { href: safeUrl(c.url), target: "_blank", rel: "noopener noreferrer", text: "Open" }))));
+  t.append(linkRow);
+  root.append(el("h3", { text: "Comparison" }), t, el("button", { text: "Close", onclick: () => root.replaceChildren() }));
+  root.scrollIntoView({ behavior: "smooth" });
+}
+
+fetch("candidates.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  cars = d.cars;
+  $("meta").textContent = cars.length + " cars · updated " + d.generated.replace("T", " ").slice(0, 16) + " UTC";
+  [...new Set(cars.map(c => c.source))].forEach(s => $("source").append(el("option", { text: s })));
+  render();
+}).catch(() => $("list").append(el("div", { class: "empty", text: "Could not load candidates.json" })));
+
+["model", "source", "maxprice", "onlyai"].forEach(id => $(id).addEventListener("input", render));
+$("cmp").addEventListener("click", compare);
+</script>
+</body>
+</html>

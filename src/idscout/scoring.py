@@ -49,7 +49,7 @@ def score_all(conn: sqlite3.Connection) -> list[dict]:
             expected = coef[0] + coef[1] * (r["year"] - 2020) + coef[2] * r["mileage_km"] / 1000
             discount = (expected - r["price"]) / expected * 100 if expected > 0 else None
         hist = conn.execute(
-            "SELECT price FROM price_history WHERE source=? AND source_id=? ORDER BY ts",
+            "SELECT price FROM price_history WHERE source=? AND source_id=? ORDER BY ts, rowid",
             (r["source"], r["source_id"]),
         ).fetchall()
         first = hist[0]["price"] if hist else r["price"]

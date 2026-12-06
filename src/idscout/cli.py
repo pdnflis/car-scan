@@ -2,7 +2,7 @@ import argparse
 import json
 import re
 
-from . import analysis, db, scoring
+from . import analysis, db, export, scoring
 from .sources import blocket, riddermark
 
 MODEL_RE = re.compile(r"\bid\.?\s?[45]\b", re.I)
@@ -42,6 +42,11 @@ def cmd_analyze(args) -> None:
     print(f"analysed {n} listings")
 
 
+def cmd_export(args) -> None:
+    conn = db.connect(args.db)
+    print(f"exported {export.write(conn, args.out)} listings to {args.out}")
+
+
 def cmd_top(args) -> None:
     conn = db.connect(args.db)
     for s in scoring.score_all(conn)[: args.n]:
@@ -72,5 +77,8 @@ def main() -> None:
     a.add_argument("-n", type=int, default=10)
     a.add_argument("--model", default=analysis.DEFAULT_MODEL)
     a.set_defaults(func=cmd_analyze)
+    e = sub.add_parser("export")
+    e.add_argument("--out", default="docs/candidates.json")
+    e.set_defaults(func=cmd_export)
     args = p.parse_args()
     args.func(args)

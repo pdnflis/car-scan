@@ -67,3 +67,14 @@ def test_analysis_cached_until_input_changes(tmp_path):
     db.upsert(conn, L(int(top["source_id"]), top["price"] - 10000, top["year"], top["mileage_km"]))
     assert analysis.analyze_top(conn, scoring.score_all(conn), 3, llm=fake) >= 1
     assert "price_history" in calls[0]
+
+
+def test_export_shape_and_same_second_drop(tmp_path):
+    from idscout import export
+    conn = db.connect(str(tmp_path / "t.db"))
+    db.upsert(conn, L(1, 300000))
+    db.upsert(conn, L(1, 280000))
+    for i in range(2, 8):
+        db.upsert(conn, L(i, 250000 + i * 1000, 2021 + i % 3, 40000 + i * 5000))
+    car = next(c for c in export.build(conn)["cars"] if c["source_id"] == "1")
+    assert car["drop"] == 20000 and len(car["history"]) == 2 and car["analysis"] is None
