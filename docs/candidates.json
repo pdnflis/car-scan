@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-06T20:59:53+00:00",
+ "generated": "2026-12-06T23:24:46+00:00",
  "home_name": "Malmö",
  "source_health": [
   {
-   "id": 16,
+   "id": 19,
    "source": "blocket",
-   "started_at": "2026-12-06T20:58:13+00:00",
-   "finished_at": "2026-12-06T20:58:36+00:00",
+   "started_at": "2026-12-06T23:24:16+00:00",
+   "finished_at": "2026-12-06T23:24:38+00:00",
    "status": "ok",
    "listings_found": 155,
    "candidates_found": 38,
@@ -14,10 +14,10 @@
    "error": null
   },
   {
-   "id": 17,
+   "id": 20,
    "source": "riddermark",
-   "started_at": "2026-12-06T20:58:36+00:00",
-   "finished_at": "2026-12-06T20:58:37+00:00",
+   "started_at": "2026-12-06T23:24:38+00:00",
+   "finished_at": "2026-12-06T23:24:39+00:00",
    "status": "ok",
    "listings_found": 9,
    "candidates_found": 1,
@@ -25,10 +25,10 @@
    "error": null
   },
   {
-   "id": 18,
+   "id": 21,
    "source": "wayke",
-   "started_at": "2026-12-06T20:58:37+00:00",
-   "finished_at": "2026-12-06T20:58:43+00:00",
+   "started_at": "2026-12-06T23:24:39+00:00",
+   "finished_at": "2026-12-06T23:24:46+00:00",
    "status": "failed",
    "listings_found": 0,
    "candidates_found": 0,
@@ -131,7 +131,7 @@
    "mileage_km": 46090,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -214,7 +214,7 @@
    "mileage_km": 61600,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -465,7 +465,7 @@
    "mileage_km": 69500,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -632,7 +632,7 @@
    "mileage_km": 59000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -878,7 +878,7 @@
    "mileage_km": 74910,
    "location": "Eskilstuna",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -939,7 +939,7 @@
    "mileage_km": 63000,
    "location": "Askim ∙ 5S BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -989,7 +989,7 @@
    "mileage_km": 72330,
    "location": "Vallentuna ∙ Ayvens Lagerplats (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -1089,7 +1089,7 @@
    "mileage_km": 68790,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -1189,7 +1189,7 @@
    "mileage_km": 35380,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -1489,7 +1489,7 @@
    "mileage_km": 51000,
    "location": "Gävle",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1650,7 +1650,7 @@
    "mileage_km": 55540,
    "location": "Ljungsbro ∙ Ljungsbro Bilcenter AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -1900,7 +1900,7 @@
    "mileage_km": 46210,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -2050,7 +2050,7 @@
    "mileage_km": 78300,
    "location": "Varberg",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2311,7 +2311,7 @@
    "mileage_km": 73600,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -2511,7 +2511,7 @@
    "mileage_km": 72680,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2572,7 +2572,7 @@
    "mileage_km": 64940,
    "location": "Lidköping ∙ BegBil (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -3472,7 +3472,7 @@
    "mileage_km": 70800,
    "location": "Skärholmen ∙ STHLM BIL AB (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -3622,7 +3622,7 @@
    "mileage_km": 70330,
    "location": "Jönköping ∙ Atteviks Bil AB - Jönköping - John Bauersgatan 1 (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -3772,7 +3772,7 @@
    "mileage_km": 56010,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -3822,7 +3822,7 @@
    "mileage_km": 46550,
    "location": "Växjö ∙ Motorsport Bröderna Svensson AB (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -3922,7 +3922,7 @@
    "mileage_km": 42380,
    "location": "Upplands Väsby",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3983,7 +3983,7 @@
    "mileage_km": 76410,
    "location": null,
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -4133,7 +4133,7 @@
    "mileage_km": 45370,
    "location": "Malmö",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4194,7 +4194,7 @@
    "mileage_km": 77780,
    "location": "Ängelholm ∙ Autovibe (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -4244,7 +4244,7 @@
    "mileage_km": 57900,
    "location": "Åkersberga ∙ Aftén Bil VW Åkersberga Begagnat (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -4494,7 +4494,7 @@
    "mileage_km": 29710,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -4894,7 +4894,7 @@
    "mileage_km": 44870,
    "location": "Luleå",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5055,7 +5055,7 @@
    "mileage_km": 69960,
    "location": "Värmdö",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5216,7 +5216,7 @@
    "mileage_km": 50220,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5277,7 +5277,7 @@
    "mileage_km": 70480,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5738,7 +5738,7 @@
    "mileage_km": 76330,
    "location": "Kista",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5799,7 +5799,7 @@
    "mileage_km": 55520,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -6099,7 +6099,7 @@
    "mileage_km": 59320,
    "location": "Alingsås",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6260,7 +6260,7 @@
    "mileage_km": 69300,
    "location": "Arlandastad",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6421,7 +6421,7 @@
    "mileage_km": 70870,
    "location": null,
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -6621,7 +6621,7 @@
    "mileage_km": 39840,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
@@ -6721,7 +6721,7 @@
    "mileage_km": 79590,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6782,7 +6782,7 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:28+00:00",
-   "last_seen": "2026-12-06T20:58:37+00:00",
+   "last_seen": "2026-12-06T23:24:39+00:00",
    "sources": [
     "riddermark"
    ],
@@ -7032,7 +7032,7 @@
    "mileage_km": 36810,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-06T20:58:36+00:00",
+   "last_seen": "2026-12-06T23:24:38+00:00",
    "sources": [
     "blocket"
    ],
