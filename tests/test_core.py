@@ -1,0 +1,38 @@
+from idscout import db, scoring
+from idscout.models import Listing
+from idscout.sources import blocket
+
+
+def L(i, price, year=2022, km=50000):
+    return Listing("blocket", str(i), f"u{i}", "VW ID.4", price, year, km)
+
+
+def test_price_history_only_on_change(tmp_path):
+    conn = db.connect(str(tmp_path / "t.db"))
+    db.upsert(conn, L(1, 300000))
+    db.upsert(conn, L(1, 300000))
+    db.upsert(conn, L(1, 290000))
+    n = conn.execute("SELECT COUNT(*) FROM price_history").fetchone()[0]
+    assert n == 2
+
+
+def test_mark_inactive(tmp_path):
+    conn = db.connect(str(tmp_path / "t.db"))
+    db.upsert(conn, L(1, 1))
+    db.upsert(conn, L(2, 1))
+    assert db.mark_inactive(conn, "blocket", {"1"}) == 1
+
+
+def test_cheap_car_ranks_first(tmp_path):
+    conn = db.connect(str(tmp_path / "t.db"))
+    for i in range(10):
+        db.upsert(conn, L(i, 300000 - i * 5000, 2021 + i % 3, 40000 + i * 7000))
+    db.upsert(conn, L(99, 200000, 2022, 50000))
+    assert scoring.score_all(conn)[0]["source_id"] == "99"
+
+
+def test_parse_embedded_json():
+    html = ('<script id="__NEXT_DATA__">{"a":[{"ad_id":"5","subject":"VW ID.4",'
+            '"price":{"value":299000},"year":2022,"mileage":31000}]}</script>')
+    [l] = blocket.parse(html)
+    assert (l.source_id, l.price, l.year, l.mileage_km) == ("5", 299000, 2022, 31000)

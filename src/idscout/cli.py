@@ -1,0 +1,44 @@
+import argparse
+import re
+
+from . import db, scoring
+from .sources import blocket
+
+MODEL_RE = re.compile(r"\bid\.?\s?[45]\b", re.I)
+
+
+def cmd_scan(args) -> None:
+    conn = db.connect(args.db)
+    seen: set[str] = set()
+    for query in ("id.4", "id.5"):
+        for l in blocket.fetch(query, args.max_price):
+            if not MODEL_RE.search(l.title):
+                continue
+            seen.add(l.source_id)
+            db.upsert(conn, l)
+    gone = db.mark_inactive(conn, "blocket", seen) if seen else 0
+    conn.commit()
+    print(f"scanned: {len(seen)} listings, {gone} no longer active")
+
+
+def cmd_top(args) -> None:
+    conn = db.connect(args.db)
+    for s in scoring.score_all(conn)[: args.n]:
+        d = s["discount_pct"]
+        disc = f"{d:+6.1f}%" if d is not None else "   n/a"
+        print(f"{disc}  {s['price']:>8} kr  {s['year']}  {s['mileage_km']:>7} km  "
+              f"drop {s['drop']:>6}  {s['title'][:40]}  {s['url']}")
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(prog="idscout")
+    p.add_argument("--db", default="data/idscout.db")
+    sub = p.add_subparsers(required=True)
+    s = sub.add_parser("scan")
+    s.add_argument("--max-price", type=int, default=350_000)
+    s.set_defaults(func=cmd_scan)
+    t = sub.add_parser("top")
+    t.add_argument("-n", type=int, default=15)
+    t.set_defaults(func=cmd_top)
+    args = p.parse_args()
+    args.func(args)
