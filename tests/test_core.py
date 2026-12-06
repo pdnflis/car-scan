@@ -1,10 +1,11 @@
 from idscout import db, scoring
 from idscout.models import Listing
-from idscout.sources import blocket, riddermark
+from idscout.sources import blocket, riddermark, wayke
 
 
 def L(i, price, year=2022, km=50000):
-    return Listing("blocket", str(i), f"u{i}", "VW ID.4", price, year, km)
+    return Listing("blocket", str(i), f"u{i}", "VW ID.4", price, year, km,
+                  description="Dragkrok")
 
 
 def test_price_history_only_on_change(tmp_path):
@@ -21,6 +22,16 @@ def test_mark_inactive(tmp_path):
     db.upsert(conn, L(1, 1))
     db.upsert(conn, L(2, 1))
     assert db.mark_inactive(conn, "blocket", {"1"}) == 1
+
+
+def test_ineligible_listings_are_not_stored(tmp_path):
+    conn = db.connect(str(tmp_path / "t.db"))
+    too_far = Listing("blocket", "far", "u", "ID.4", 250000, 2022, 80010,
+                      description="Dragkrok")
+    no_hook = Listing("blocket", "hookless", "u", "ID.4", 250000, 2022, 50000)
+    assert not db.upsert(conn, too_far)
+    assert not db.upsert(conn, no_hook)
+    assert conn.execute("SELECT COUNT(*) FROM listings").fetchone()[0] == 0
 
 
 def test_cheap_car_ranks_first(tmp_path):
@@ -96,6 +107,26 @@ def test_riddermark_next_data_parsing():
     [l] = riddermark.parse(html)
     assert (l.source_id, l.price, l.year, l.mileage_km) == ("HXH38G", 254900, 2022, 142150)
     assert l.url.endswith("/kopa-bil/volkswagen/hxh38g/") and "82 kWh" in l.description
+
+
+WAYKE_CARD = """
+<article>
+ <a href="/objekt/12345678-1234-1234-1234-123456789abc" title="Volkswagen ID.4 Pro Dragkrok Värmepump">Volkswagen ID.4 Pro</a>
+ <h2>Volkswagen ID.4 Pro</h2><div>Dragkrok Värmepump</div>
+ <dl><dt>Plats:</dt><dd>Göteborg</dd><dt>Återförsäljare:</dt><dd>Wayke Handlare</dd>
+ <dt>Mätarställning:</dt><dd>6 450 mil</dd><dt>Årsmodell:</dt><dd>2023</dd></dl>
+ <dt>Kontantpris</dt><dd>329 000 kr</dd>
+</article>
+"""
+
+
+def test_wayke_card_parsing():
+    [listing] = wayke.parse(WAYKE_CARD)
+    assert (listing.source, listing.source_id, listing.price, listing.year,
+            listing.mileage_km) == ("wayke", "12345678-1234-1234-1234-123456789abc",
+                                   329000, 2023, 64500)
+    assert listing.description == "Dragkrok Värmepump"
+    assert listing.location == "Göteborg"
 
 
 def test_parse_json_reply_handles_fences():

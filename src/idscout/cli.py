@@ -3,7 +3,7 @@ import json
 import re
 
 from . import analysis, db, export, scoring
-from .sources import blocket, riddermark
+from .sources import blocket, riddermark, wayke
 
 MODEL_RE = re.compile(r"\bid\.?\s?[45]\b", re.I)
 
@@ -23,6 +23,7 @@ def cmd_scan(args) -> None:
     sources = {
         "blocket": blocket_fetch,
         "riddermark": lambda: riddermark.fetch(args.max_price),
+        "wayke": lambda: wayke.fetch(args.max_price),
     }
     for name, fetch in sources.items():
         # one failing source must not stop the others
@@ -34,12 +35,13 @@ def cmd_scan(args) -> None:
         if not listings:
             print(f"{name}: no listings found; keeping stored data (site markup may have changed)")
             continue
-        seen = {l.source_id for l in listings}
-        for l in listings:
-            db.upsert(conn, l)
+        candidates = [listing for listing in listings if db.is_candidate(listing)]
+        seen = {listing.source_id for listing in candidates}
+        for listing in candidates:
+            db.upsert(conn, listing)
         gone = db.mark_inactive(conn, name, seen)
         conn.commit()
-        print(f"{name}: {len(seen)} listings, {gone} no longer active")
+        print(f"{name}: {len(seen)} candidates from {len(listings)} listings, {gone} no longer active")
 
 
 def cmd_analyze(args) -> None:
@@ -58,7 +60,7 @@ def cmd_top(args) -> None:
     for s in scoring.score_all(conn)[: args.n]:
         d = s["discount_pct"]
         disc = f"{d:+6.1f}%" if d is not None else "   n/a"
-        print(f"{disc}  {s['price']:>8} kr  {s['year']}  {s['mileage_km']:>7} km  "
+        print(f"{disc}  {s['price']:>8} kr  {s['year']}  {s['mileage_km'] / 10:>7.1f} mil  "
               f"drop {s['drop']:>6}  {s['title'][:40]}  {s['url']}")
         a = conn.execute("SELECT result FROM analyses WHERE source=? AND source_id=?",
                          (s["source"], s["source_id"])).fetchone()
@@ -74,7 +76,7 @@ def main() -> None:
     p.add_argument("--db", default="data/idscout.db")
     sub = p.add_subparsers(required=True)
     s = sub.add_parser("scan")
-    s.add_argument("--max-price", type=int, default=350_000)
+    s.add_argument("--max-price", type=int, default=400_000)
     s.set_defaults(func=cmd_scan)
     t = sub.add_parser("top")
     t.add_argument("-n", type=int, default=15)

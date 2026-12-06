@@ -17,7 +17,7 @@ DEFAULT_MODEL = ""  # empty = Copilot CLI default model
 MAX_CONSECUTIVE_FAILURES = 3
 
 SYSTEM = """You are an expert used-car advisor for the Swedish market, specialising in VW ID.4/ID.5.
-The buyer wants the best value for money (budget 350 000 SEK). Judge ONLY from the data given;
+The buyer wants the best value for money (budget 400 000 SEK). Judge ONLY from the data given;
 say "unknown" instead of guessing. Consider: battery size (52/77 kWh), trim (Pure, Pro, Pro
 Performance, GTX), remaining 8 yr/160 000 km battery warranty, software/charging-speed variant,
 heat pump, towing hook, import vs Swedish delivery, accident/service hints, price vs the market

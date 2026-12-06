@@ -52,6 +52,7 @@
 <script>
 const $ = (id) => document.getElementById(id);
 const fmt = (n) => n == null ? "–" : Math.round(n).toLocaleString("sv-SE");
+const fmtMil = (km) => km == null ? "–" : (km / 10).toLocaleString("sv-SE", { maximumFractionDigits: 1 });
 let cars = [], sortKey = "discount_pct", sortDir = -1;
 const selected = new Set();
 const key = (c) => c.source + "/" + c.source_id;
@@ -130,7 +131,7 @@ function filtered() {
 }
 
 const cols = [["discount_pct", "Value"], ["price", "Price"], ["year", "Year"],
-  ["mileage_km", "Km"], ["drop", "Drop"], ["verdict", "AI"]];
+  ["mileage_km", "Mil"], ["drop", "Drop"], ["verdict", "AI"]];
 
 function render() {
   const rows = filtered(), root = $("list");
@@ -150,8 +151,7 @@ function render() {
     open.append(el("td", {}, cb), el("td", { text: c.title }),
       el("td", { class: "num " + (d > 0 ? "pos" : d < 0 ? "neg" : ""), text: d == null ? "–" : (d > 0 ? "+" : "") + d + "%" }),
       el("td", { class: "num", text: fmt(c.price) }), el("td", { class: "num", text: c.year ?? "–" }),
-      el("td", { class: "num", text: fmt(c.mileage_km) }),
-      el("td", { class: "num " + (c.drop > 0 ? "pos" : ""), text: c.drop ? fmt(c.drop) : "–" }),
+      el("td", { class: "num", text: fmtMil(c.mileage_km) }),
       el("td", { class: "num" }, verdictPill(c.analysis)), el("td", { text: c.source }));
     let detail = null;
     open.addEventListener("click", () => { if (detail) { detail.remove(); detail = null; } else { detail = detailRow(c); open.after(detail); } });
@@ -173,7 +173,7 @@ function compare() {
   t.append(hr);
   const rowDefs = [["Price (kr)", c => fmt(c.price)], ["Market estimate", c => fmt(c.expected)],
     ["Value vs market", c => c.discount_pct == null ? "–" : c.discount_pct + "%"], ["Year", c => c.year ?? "–"],
-    ["Km", c => fmt(c.mileage_km)], ["Price drop (kr)", c => fmt(c.drop)], ["Location", c => c.location || "–"],
+    ["Mil", c => fmtMil(c.mileage_km)], ["Price drop (kr)", c => fmt(c.drop)], ["Location", c => c.location || "–"],
     ["AI verdict", c => c.analysis ? c.analysis.verdict + " " + c.analysis.score + "/10" : "–"],
     ["AI summary", c => c.analysis?.summary || "–"],
     ["Red flags", c => (c.analysis?.red_flags || []).join("; ") || "–"],
