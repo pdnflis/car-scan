@@ -1,6 +1,6 @@
 from idscout import db, scoring
 from idscout.models import Listing
-from idscout.sources import blocket
+from idscout.sources import blocket, riddermark
 
 
 def L(i, price, year=2022, km=50000):
@@ -31,23 +31,6 @@ def test_cheap_car_ranks_first(tmp_path):
     assert scoring.score_all(conn)[0]["source_id"] == "99"
 
 
-def test_parse_embedded_json():
-    html = ('<script id="__NEXT_DATA__">{"a":[{"ad_id":"5","subject":"VW ID.4",'
-            '"price":{"value":299000},"year":2022,"mileage":31000}]}</script>')
-    [l] = blocket.parse(html)
-    assert (l.source_id, l.price, l.year, l.mileage_km) == ("5", 299000, 2022, 31000)
-
-
-def test_riddermark_parse():
-    from idscout.sources import riddermark
-    html = ('<html><head><script type="application/ld+json">{"@type":"Car","vehicleModelDate":"2023",'
-            '"mileageFromOdometer":{"value":"41200","unitCode":"KMT"},'
-            '"offers":{"price":"289900"}}</script></head>'
-            '<body><h1>Volkswagen ID.4 GTX</h1></body></html>')
-    l = riddermark.parse_detail(html, "u", "DDE13Z")
-    assert (l.source_id, l.price, l.year, l.mileage_km) == ("DDE13Z", 289900, 2023, 41200)
-    links = riddermark.find_links('<a href="/bilar/volkswagen/dde13z/">x</a>')
-    assert links == {"DDE13Z": "https://www.riddermarkbil.se/bilar/volkswagen/dde13z/"}
 
 
 def test_analysis_cached_until_input_changes(tmp_path):
@@ -78,3 +61,38 @@ def test_export_shape_and_same_second_drop(tmp_path):
         db.upsert(conn, L(i, 250000 + i * 1000, 2021 + i % 3, 40000 + i * 5000))
     car = next(c for c in export.build(conn)["cars"] if c["source_id"] == "1")
     assert car["drop"] == 20000 and len(car["history"]) == 2 and car["analysis"] is None
+
+
+BLOCKET_CARD = (
+    '<article class="sf-search-ad mobility-search-ad-card">'
+    '<a href="https://www.blocket.se/mobility/item/28498154"></a>'
+    '<h2>Volkswagen ID.4 GTX</h2><div>GTX 77 kWh Värmepump Dragkrok</div>'
+    '<span>2022 \u2219 12\u00a0562 mil \u2219 El \u2219 474 km räckvidd</span>'
+    '<div>299\u00a0800</div><div>kr</div><div>239 840 kr</div><div>exkl. moms</div>'
+    '<div>Sundsvall \u2219 Någon Bil</div><div>Företag</div></article>'
+    '<article class="sf-search-ad mobility-search-ad-card">'
+    '<a href="https://www.blocket.se/mobility/item/1"></a><h2>Volkswagen ID.4 GTX</h2>'
+    '<span>2027 \u2219 El \u2219 521 km räckvidd</span><div>5 045</div><div>kr/månad</div>'
+    '</article>'
+)
+
+
+def test_blocket_card_parsing_skips_leasing():
+    [l] = blocket.parse(BLOCKET_CARD)
+    assert (l.source_id, l.price, l.year, l.mileage_km) == ("28498154", 299800, 2022, 125620)
+    assert l.description == "GTX 77 kWh Värmepump Dragkrok"
+    assert l.location == "Sundsvall \u2219 Någon Bil (Företag)"
+
+
+def test_riddermark_next_data_parsing():
+    import json
+    car = {"model": "ID.4", "licenseplate": "hxh38g", "title": "Volkswagen ID.4 Pro", "price": 254900,
+           "modelYear": 2022, "mileage": 14215, "isSold": False, "carName": "ID.4 Pro",
+           "location": {"name": "Järfälla"}, "batteryCapacityGross": 82}
+    other = {"model": "Golf", "licenseplate": "AAA111", "price": 1, "isSold": False}
+    sold = {**car, "licenseplate": "SOLD01", "isSold": True}
+    data = {"props": {"pageProps": {"carsJson": [car, other, sold]}}}
+    html = f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(data)}</script>'
+    [l] = riddermark.parse(html)
+    assert (l.source_id, l.price, l.year, l.mileage_km) == ("HXH38G", 254900, 2022, 142150)
+    assert l.url.endswith("/kopa-bil/volkswagen/hxh38g/") and "82 kWh" in l.description

@@ -14,7 +14,10 @@ def cmd_scan(args) -> None:
     def blocket_fetch() -> list:
         out = []
         for query in ("id.4", "id.5"):
-            out += [l for l in blocket.fetch(query, args.max_price) if MODEL_RE.search(l.title)]
+            out += [l for l in blocket.fetch(query, args.max_price)
+                    if MODEL_RE.search(l.title)
+                    # Riddermark's own ads are covered, with richer data, by its adapter
+                    and "riddermark" not in (l.location or "").lower()]
         return out
 
     sources = {
@@ -28,10 +31,13 @@ def cmd_scan(args) -> None:
         except Exception as e:
             print(f"{name}: failed ({e!r}), skipping")
             continue
+        if not listings:
+            print(f"{name}: no listings found; keeping stored data (site markup may have changed)")
+            continue
         seen = {l.source_id for l in listings}
         for l in listings:
             db.upsert(conn, l)
-        gone = db.mark_inactive(conn, name, seen) if seen else 0
+        gone = db.mark_inactive(conn, name, seen)
         conn.commit()
         print(f"{name}: {len(seen)} listings, {gone} no longer active")
 
