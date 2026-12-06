@@ -12,6 +12,9 @@ jobs:
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
           probe() { curl -sS -L -A "$UA" -H "Accept-Language: sv-SE" -o "out/$1.html" -w "$1 -> %{http_code} %{size_download} bytes %{url_effective}\n" "$2" || echo "$1 failed"; }
           probe blocket "https://www.blocket.se/annonser/hela_sverige/fordon/bilar?q=id.4&price_end=350000"
+          probe blocket_car1 "https://www.blocket.se/mobility/search/car?q=id.4&price_to=350000"
+          probe blocket_car2 "https://www.blocket.se/annonser/hela_sverige/fordon/bilar?q=id.4"
+          probe blocket_car3 "https://www.blocket.se/bilar/sok?q=id.4"
           probe riddermark_root "https://www.riddermarkbil.se/"
           probe riddermark_vw "https://www.riddermarkbil.se/bilar/volkswagen/"
           probe riddermark_stock "https://www.riddermarkbil.se/bilar/"
