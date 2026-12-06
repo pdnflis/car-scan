@@ -2,23 +2,37 @@ import argparse
 import re
 
 from . import db, scoring
-from .sources import blocket
+from .sources import blocket, riddermark
 
 MODEL_RE = re.compile(r"\bid\.?\s?[45]\b", re.I)
 
 
 def cmd_scan(args) -> None:
     conn = db.connect(args.db)
-    seen: set[str] = set()
-    for query in ("id.4", "id.5"):
-        for l in blocket.fetch(query, args.max_price):
-            if not MODEL_RE.search(l.title):
-                continue
-            seen.add(l.source_id)
+
+    def blocket_fetch() -> list:
+        out = []
+        for query in ("id.4", "id.5"):
+            out += [l for l in blocket.fetch(query, args.max_price) if MODEL_RE.search(l.title)]
+        return out
+
+    sources = {
+        "blocket": blocket_fetch,
+        "riddermark": lambda: riddermark.fetch(args.max_price),
+    }
+    for name, fetch in sources.items():
+        # one failing source must not stop the others
+        try:
+            listings = fetch()
+        except Exception as e:
+            print(f"{name}: failed ({e!r}), skipping")
+            continue
+        seen = {l.source_id for l in listings}
+        for l in listings:
             db.upsert(conn, l)
-    gone = db.mark_inactive(conn, "blocket", seen) if seen else 0
-    conn.commit()
-    print(f"scanned: {len(seen)} listings, {gone} no longer active")
+        gone = db.mark_inactive(conn, name, seen) if seen else 0
+        conn.commit()
+        print(f"{name}: {len(seen)} listings, {gone} no longer active")
 
 
 def cmd_top(args) -> None:

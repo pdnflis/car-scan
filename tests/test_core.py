@@ -36,3 +36,15 @@ def test_parse_embedded_json():
             '"price":{"value":299000},"year":2022,"mileage":31000}]}</script>')
     [l] = blocket.parse(html)
     assert (l.source_id, l.price, l.year, l.mileage_km) == ("5", 299000, 2022, 31000)
+
+
+def test_riddermark_parse():
+    from idscout.sources import riddermark
+    html = ('<html><head><script type="application/ld+json">{"@type":"Car","vehicleModelDate":"2023",'
+            '"mileageFromOdometer":{"value":"41200","unitCode":"KMT"},'
+            '"offers":{"price":"289900"}}</script></head>'
+            '<body><h1>Volkswagen ID.4 GTX</h1></body></html>')
+    l = riddermark.parse_detail(html, "u", "DDE13Z")
+    assert (l.source_id, l.price, l.year, l.mileage_km) == ("DDE13Z", 289900, 2023, 41200)
+    links = riddermark.find_links('<a href="/bilar/volkswagen/dde13z/">x</a>')
+    assert links == {"DDE13Z": "https://www.riddermarkbil.se/bilar/volkswagen/dde13z/"}
