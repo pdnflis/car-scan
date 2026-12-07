@@ -103,7 +103,12 @@ def fetch(max_price: int, pages: int = 25, delay: float = 0.75) -> list[Listing]
                     break
                 visited.add(url)
                 response = client.get(url)
-                response.raise_for_status()
+                if response.status_code >= 400:
+                    h = response.headers
+                    raise RuntimeError(
+                        f"HTTP {response.status_code} for {url}; server={h.get('server')} "
+                        f"cf-ray={h.get('cf-ray')} cf-mitigated={h.get('cf-mitigated')} "
+                        f"body={SPACES.sub(' ', response.text[:300])!r}")
                 for listing in parse(response.text):
                     if listing.price is not None and listing.price <= max_price:
                         results.setdefault(listing.source_id, listing)
