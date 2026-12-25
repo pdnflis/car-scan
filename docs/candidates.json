@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-24T22:00:17+00:00",
+ "generated": "2026-12-25T12:15:29+00:00",
  "home_name": "Malmö",
  "source_health": [
   {
-   "id": 94,
+   "id": 97,
    "source": "blocket",
-   "started_at": "2026-12-24T21:59:26+00:00",
-   "finished_at": "2026-12-24T21:59:46+00:00",
+   "started_at": "2026-12-25T12:14:33+00:00",
+   "finished_at": "2026-12-25T12:14:52+00:00",
    "status": "ok",
-   "listings_found": 168,
+   "listings_found": 169,
    "candidates_found": 43,
-   "inactive_count": 1,
+   "inactive_count": 2,
    "error": null
   },
   {
-   "id": 95,
+   "id": 98,
    "source": "riddermark",
-   "started_at": "2026-12-24T21:59:46+00:00",
-   "finished_at": "2026-12-24T21:59:47+00:00",
+   "started_at": "2026-12-25T12:14:52+00:00",
+   "finished_at": "2026-12-25T12:14:53+00:00",
    "status": "ok",
    "listings_found": 3,
    "candidates_found": 1,
@@ -25,14 +25,14 @@
    "error": null
   },
   {
-   "id": 96,
+   "id": 99,
    "source": "wayke",
-   "started_at": "2026-12-24T21:59:47+00:00",
-   "finished_at": "2026-12-24T22:00:17+00:00",
+   "started_at": "2026-12-25T12:14:53+00:00",
+   "finished_at": "2026-12-25T12:15:29+00:00",
    "status": "ok",
    "listings_found": 504,
    "candidates_found": 136,
-   "inactive_count": 0,
+   "inactive_count": 1,
    "error": null
   }
  ],
@@ -47,7 +47,7 @@
    "mileage_km": 76810,
    "location": "Hässleholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -130,7 +130,7 @@
    "mileage_km": 68120,
    "location": "Haninge",
    "first_seen": "2026-12-21T13:00:35+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -215,7 +215,7 @@
    "mileage_km": 61600,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -298,7 +298,7 @@
    "mileage_km": 70210,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -384,7 +384,7 @@
    "mileage_km": 75000,
    "location": "Kalmar",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -465,7 +465,7 @@
    "mileage_km": 76630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -559,7 +559,7 @@
    "mileage_km": 63780,
    "location": "Strängnäs",
    "first_seen": "2026-12-23T12:21:03+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -644,7 +644,7 @@
    "mileage_km": 77000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -724,7 +724,7 @@
    "mileage_km": 79130,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-08T05:41:34+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -751,7 +751,7 @@
    "market_sample_size": 158,
    "drop": 10000,
    "drop_pct": 2.9,
-   "days_listed": 16,
+   "days_listed": 17,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:20+00:00",
    "first_price": 349000,
@@ -812,7 +812,7 @@
    "mileage_km": 74980,
    "location": "Mölndal",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -895,7 +895,7 @@
    "mileage_km": 58440,
    "location": "Kungsängen",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -998,7 +998,7 @@
    "mileage_km": 44800,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-22T12:43:08+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1075,26 +1075,26 @@
   },
   {
    "source": "wayke",
-   "source_id": "73e4c8d6-b0fe-425c-9788-3e74b3dbb8b4",
-   "url": "https://www.wayke.se/objekt/73e4c8d6-b0fe-425c-9788-3e74b3dbb8b4",
+   "source_id": "82a08db8-5d2c-4cb0-9a77-ce32ac89cf24",
+   "url": "https://www.wayke.se/objekt/82a08db8-5d2c-4cb0-9a77-ce32ac89cf24",
    "title": "Volkswagen ID.5 GTX",
    "price": 349000,
    "year": 2023,
    "mileage_km": 74910,
    "location": "Eskilstuna",
-   "first_seen": "2026-12-24T12:30:00+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "first_seen": "2026-12-25T12:15:29+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/73e4c8d6-b0fe-425c-9788-3e74b3dbb8b4"
+    "https://www.wayke.se/objekt/82a08db8-5d2c-4cb0-9a77-ce32ac89cf24"
    ],
    "source_records": [
     {
      "source": "wayke",
-     "source_id": "73e4c8d6-b0fe-425c-9788-3e74b3dbb8b4",
-     "url": "https://www.wayke.se/objekt/73e4c8d6-b0fe-425c-9788-3e74b3dbb8b4"
+     "source_id": "82a08db8-5d2c-4cb0-9a77-ce32ac89cf24",
+     "url": "https://www.wayke.se/objekt/82a08db8-5d2c-4cb0-9a77-ce32ac89cf24"
     }
    ],
    "model_family": "ID.5",
@@ -1117,7 +1117,7 @@
    "distance_km": 468.1,
    "history": [
     {
-     "ts": "2026-12-24T12:30:00+00:00",
+     "ts": "2026-12-25T12:15:29+00:00",
      "price": 349000
     }
    ],
@@ -1133,7 +1133,7 @@
    "mileage_km": 76800,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-18T18:37:20+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1183,7 +1183,7 @@
    "mileage_km": 49800,
    "location": "Värnamo",
    "first_seen": "2026-12-21T12:59:53+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1244,7 +1244,7 @@
    "mileage_km": 52820,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-21T12:59:53+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1294,7 +1294,7 @@
    "mileage_km": 72140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -1352,7 +1352,7 @@
    "mileage_km": 67000,
    "location": "Bankeryd ∙ EH Bil Bankeryd AB (Företag)",
    "first_seen": "2026-12-19T20:16:26+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1435,7 +1435,7 @@
    "mileage_km": 74410,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -1516,7 +1516,7 @@
    "mileage_km": 69500,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1592,27 +1592,34 @@
    }
   },
   {
-   "source": "wayke",
-   "source_id": "78e0acca-cc3c-4db6-98e4-2a88f1f14bee",
+   "source": "blocket",
+   "source_id": "27836443",
    "url": "https://www.wayke.se/objekt/78e0acca-cc3c-4db6-98e4-2a88f1f14bee",
    "title": "Volkswagen ID.5 GTX",
    "price": 349800,
    "year": 2023,
    "mileage_km": 78000,
    "location": "Örebro",
-   "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "first_seen": "2026-12-11T21:59:33+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
+    "blocket",
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/78e0acca-cc3c-4db6-98e4-2a88f1f14bee"
+    "https://www.wayke.se/objekt/78e0acca-cc3c-4db6-98e4-2a88f1f14bee",
+    "https://www.blocket.se/mobility/item/27836443"
    ],
    "source_records": [
     {
      "source": "wayke",
      "source_id": "78e0acca-cc3c-4db6-98e4-2a88f1f14bee",
      "url": "https://www.wayke.se/objekt/78e0acca-cc3c-4db6-98e4-2a88f1f14bee"
+    },
+    {
+     "source": "blocket",
+     "source_id": "27836443",
+     "url": "https://www.blocket.se/mobility/item/27836443"
     }
    ],
    "model_family": "ID.5",
@@ -1639,7 +1646,15 @@
      "price": 354800
     },
     {
+     "ts": "2026-12-11T21:59:33+00:00",
+     "price": 354800
+    },
+    {
      "ts": "2026-12-21T23:36:20+00:00",
+     "price": 349800
+    },
+    {
+     "ts": "2026-12-25T12:14:52+00:00",
      "price": 349800
     }
    ],
@@ -1655,7 +1670,7 @@
    "mileage_km": 68790,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1705,7 +1720,7 @@
    "mileage_km": 78400,
    "location": "Kungälv",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -1755,7 +1770,7 @@
    "mileage_km": 39110,
    "location": "Kungsängen",
    "first_seen": "2026-12-19T10:47:54+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1789,7 +1804,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 5,
+   "days_listed": 6,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 339700,
@@ -1807,27 +1822,34 @@
    "analysis": null
   },
   {
-   "source": "wayke",
-   "source_id": "db2b1dc6-e9b4-4b17-85a5-492aae91d3d3",
+   "source": "blocket",
+   "source_id": "28900925",
    "url": "https://www.wayke.se/objekt/db2b1dc6-e9b4-4b17-85a5-492aae91d3d3",
    "title": "Volkswagen ID.4 GTX",
    "price": 354700,
    "year": 2023,
    "mileage_km": 61590,
    "location": "Örebro",
-   "first_seen": "2026-12-10T20:55:20+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "first_seen": "2026-12-10T20:54:50+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
+    "blocket",
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/db2b1dc6-e9b4-4b17-85a5-492aae91d3d3"
+    "https://www.wayke.se/objekt/db2b1dc6-e9b4-4b17-85a5-492aae91d3d3",
+    "https://www.blocket.se/mobility/item/28900925"
    ],
    "source_records": [
     {
      "source": "wayke",
      "source_id": "db2b1dc6-e9b4-4b17-85a5-492aae91d3d3",
      "url": "https://www.wayke.se/objekt/db2b1dc6-e9b4-4b17-85a5-492aae91d3d3"
+    },
+    {
+     "source": "blocket",
+     "source_id": "28900925",
+     "url": "https://www.blocket.se/mobility/item/28900925"
     }
    ],
    "model_family": "ID.4",
@@ -1850,6 +1872,10 @@
    "distance_km": 428.9,
    "history": [
     {
+     "ts": "2026-12-10T20:54:50+00:00",
+     "price": 354700
+    },
+    {
      "ts": "2026-12-10T20:55:20+00:00",
      "price": 354700
     }
@@ -1866,7 +1892,7 @@
    "mileage_km": 46210,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -1920,7 +1946,7 @@
    "mileage_km": 40000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -1974,7 +2000,7 @@
    "mileage_km": 68600,
    "location": "Växjö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2024,7 +2050,7 @@
    "mileage_km": 67030,
    "location": "Upplands Väsby",
    "first_seen": "2026-12-11T21:59:33+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2113,7 +2139,7 @@
    "mileage_km": 72610,
    "location": "Fristad",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2163,7 +2189,7 @@
    "mileage_km": 73370,
    "location": "Kungsängen",
    "first_seen": "2026-12-23T21:56:45+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2224,7 +2250,7 @@
    "mileage_km": 74720,
    "location": "Haninge",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2274,7 +2300,7 @@
    "mileage_km": 62260,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2332,7 +2358,7 @@
    "mileage_km": 58990,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2390,7 +2416,7 @@
    "mileage_km": 70000,
    "location": "Östersund",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2417,7 +2443,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 15,
+   "days_listed": 16,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359900,
@@ -2440,7 +2466,7 @@
    "mileage_km": 60360,
    "location": "Eskilstuna",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2490,7 +2516,7 @@
    "mileage_km": 61000,
    "location": "Uppsala",
    "first_seen": "2026-12-23T12:20:25+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2551,7 +2577,7 @@
    "mileage_km": 79580,
    "location": "Stockholm",
    "first_seen": "2026-12-23T12:20:25+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2612,7 +2638,7 @@
    "mileage_km": 67060,
    "location": "Göteborg",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2662,7 +2688,7 @@
    "mileage_km": 73180,
    "location": "Knivsta",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2712,7 +2738,7 @@
    "mileage_km": 77890,
    "location": "Värmdö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2762,7 +2788,7 @@
    "mileage_km": 24540,
    "location": "Kungälv",
    "first_seen": "2026-12-21T12:59:53+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2823,7 +2849,7 @@
    "mileage_km": 70330,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -2881,7 +2907,7 @@
    "mileage_km": 45370,
    "location": "Malmö",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2950,7 +2976,7 @@
    "mileage_km": 57000,
    "location": "Skövde",
    "first_seen": "2026-12-22T23:01:03+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2984,7 +3010,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 339000,
@@ -3011,7 +3037,7 @@
    "mileage_km": 55350,
    "location": "Järfälla",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3065,7 +3091,7 @@
    "mileage_km": 40680,
    "location": "Sundsvall",
    "first_seen": "2026-12-22T12:43:44+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3115,7 +3141,7 @@
    "mileage_km": 46000,
    "location": "Kalmar",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3165,7 +3191,7 @@
    "mileage_km": 74450,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3219,7 +3245,7 @@
    "mileage_km": 70050,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3277,7 +3303,7 @@
    "mileage_km": 53560,
    "location": "Kinna ∙ 7H Bil AB (Företag)",
    "first_seen": "2026-12-23T12:20:25+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -3327,7 +3353,7 @@
    "mileage_km": 30120,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3377,7 +3403,7 @@
    "mileage_km": 71950,
    "location": "Segeltorp",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3404,7 +3430,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 15,
+   "days_listed": 16,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359900,
@@ -3427,7 +3453,7 @@
    "mileage_km": 68720,
    "location": "Stockholm",
    "first_seen": "2026-12-23T12:20:25+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3488,7 +3514,7 @@
    "mileage_km": 58410,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3538,7 +3564,7 @@
    "mileage_km": 36130,
    "location": "Stenungsund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3588,7 +3614,7 @@
    "mileage_km": 75460,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-22T23:01:03+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -3615,7 +3641,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359000,
@@ -3638,7 +3664,7 @@
    "mileage_km": 51450,
    "location": "Växjö",
    "first_seen": "2026-12-14T22:42:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3665,7 +3691,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 9,
+   "days_listed": 10,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 364900,
@@ -3688,7 +3714,7 @@
    "mileage_km": 40090,
    "location": "Kista",
    "first_seen": "2026-12-14T22:42:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3715,7 +3741,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 9,
+   "days_listed": 10,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -3738,7 +3764,7 @@
    "mileage_km": 26630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3792,7 +3818,7 @@
    "mileage_km": 45200,
    "location": "Hörby",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3842,7 +3868,7 @@
    "mileage_km": 59800,
    "location": "Upplands Väsby ∙ Smista Bil i Upplands Väsby AB - MRF Handlare (Företag)",
    "first_seen": "2026-12-21T23:35:46+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -3869,7 +3895,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 2,
+   "days_listed": 3,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 368600,
@@ -3892,7 +3918,7 @@
    "mileage_km": 75710,
    "location": "Mantorp ∙ Fikratsson Bil AB MRF - handlare (Företag)",
    "first_seen": "2026-12-22T23:01:03+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -3919,7 +3945,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359900,
@@ -3942,7 +3968,7 @@
    "mileage_km": 21230,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -3992,7 +4018,7 @@
    "mileage_km": 53990,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4046,7 +4072,7 @@
    "mileage_km": 46140,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4096,7 +4122,7 @@
    "mileage_km": 59840,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4146,7 +4172,7 @@
    "mileage_km": 56000,
    "location": "Enköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4196,7 +4222,7 @@
    "mileage_km": 44710,
    "location": "Järfälla",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4246,7 +4272,7 @@
    "mileage_km": 79000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4296,7 +4322,7 @@
    "mileage_km": 36480,
    "location": "Göteborg",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4346,7 +4372,7 @@
    "mileage_km": 57250,
    "location": null,
    "first_seen": "2026-12-18T18:37:20+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -4396,7 +4422,7 @@
    "mileage_km": 56730,
    "location": "Karlskrona",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4446,7 +4472,7 @@
    "mileage_km": 56850,
    "location": "Göteborg",
    "first_seen": "2026-12-20T20:35:31+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4507,7 +4533,7 @@
    "mileage_km": 74800,
    "location": "Helsingborg",
    "first_seen": "2026-12-09T02:39:05+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4541,7 +4567,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 15,
+   "days_listed": 16,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 314700,
@@ -4568,7 +4594,7 @@
    "mileage_km": 68930,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4618,7 +4644,7 @@
    "mileage_km": 69960,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4668,7 +4694,7 @@
    "mileage_km": 67830,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4718,7 +4744,7 @@
    "mileage_km": 12950,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4759,34 +4785,27 @@
    "analysis": null
   },
   {
-   "source": "blocket",
-   "source_id": "29058266",
+   "source": "wayke",
+   "source_id": "a429a77d-deb6-49d4-99d6-dbea0d2c64ba",
    "url": "https://www.wayke.se/objekt/a429a77d-deb6-49d4-99d6-dbea0d2c64ba",
    "title": "Volkswagen ID.4 GTX",
    "price": 369900,
    "year": 2023,
    "mileage_km": 66800,
    "location": "Växjö",
-   "first_seen": "2026-12-18T18:37:20+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "first_seen": "2026-12-18T18:37:52+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
-    "blocket",
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/a429a77d-deb6-49d4-99d6-dbea0d2c64ba",
-    "https://www.blocket.se/mobility/item/29058266"
+    "https://www.wayke.se/objekt/a429a77d-deb6-49d4-99d6-dbea0d2c64ba"
    ],
    "source_records": [
     {
      "source": "wayke",
      "source_id": "a429a77d-deb6-49d4-99d6-dbea0d2c64ba",
      "url": "https://www.wayke.se/objekt/a429a77d-deb6-49d4-99d6-dbea0d2c64ba"
-    },
-    {
-     "source": "blocket",
-     "source_id": "29058266",
-     "url": "https://www.blocket.se/mobility/item/29058266"
     }
    ],
    "model_family": "ID.4",
@@ -4809,10 +4828,6 @@
    "distance_km": 180.3,
    "history": [
     {
-     "ts": "2026-12-18T18:37:20+00:00",
-     "price": 369900
-    },
-    {
      "ts": "2026-12-18T18:37:52+00:00",
      "price": 369900
     }
@@ -4829,7 +4844,7 @@
    "mileage_km": 50220,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4883,7 +4898,7 @@
    "mileage_km": 64630,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4937,7 +4952,7 @@
    "mileage_km": 78300,
    "location": "Varberg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -4987,7 +5002,7 @@
    "mileage_km": 70140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5045,7 +5060,7 @@
    "mileage_km": 46550,
    "location": "Växjö ∙ Motorsport Bröderna Svensson AB (Företag)",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -5095,7 +5110,7 @@
    "mileage_km": 31240,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5145,7 +5160,7 @@
    "mileage_km": 48950,
    "location": "Örebro",
    "first_seen": "2026-12-14T22:42:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5172,7 +5187,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 9,
+   "days_listed": 10,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 334000,
@@ -5195,7 +5210,7 @@
    "mileage_km": 43040,
    "location": "Haninge",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5222,7 +5237,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 15,
+   "days_listed": 16,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359000,
@@ -5245,7 +5260,7 @@
    "mileage_km": 74610,
    "location": "Sigtuna",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5272,7 +5287,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 16,
+   "days_listed": 17,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 299800,
@@ -5295,7 +5310,7 @@
    "mileage_km": 76330,
    "location": "Kista",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5353,7 +5368,7 @@
    "mileage_km": 76410,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5407,7 +5422,7 @@
    "mileage_km": 75430,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5457,7 +5472,7 @@
    "mileage_km": 59920,
    "location": "Västerås",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5484,7 +5499,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 15,
+   "days_listed": 16,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399900,
@@ -5507,7 +5522,7 @@
    "mileage_km": 78540,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5561,7 +5576,7 @@
    "mileage_km": 37900,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5611,7 +5626,7 @@
    "mileage_km": 76420,
    "location": "Kinna ∙ 7H Bil AB (Företag)",
    "first_seen": "2026-12-23T12:20:25+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -5661,7 +5676,7 @@
    "mileage_km": 56820,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5711,7 +5726,7 @@
    "mileage_km": 79090,
    "location": "TÄBY",
    "first_seen": "2026-12-11T22:00:02+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5761,7 +5776,7 @@
    "mileage_km": 62150,
    "location": "Megastore Strängnäs",
    "first_seen": "2026-12-07T09:00:01+00:00",
-   "last_seen": "2026-12-24T21:59:47+00:00",
+   "last_seen": "2026-12-25T12:14:53+00:00",
    "sources": [
     "riddermark"
    ],
@@ -5788,7 +5803,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 17,
+   "days_listed": 18,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 309700,
@@ -5811,7 +5826,7 @@
    "mileage_km": 78340,
    "location": "Kista",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5869,7 +5884,7 @@
    "mileage_km": 47980,
    "location": "Stockholm",
    "first_seen": "2026-12-11T22:00:02+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5927,7 +5942,7 @@
    "mileage_km": 79560,
    "location": "Sigtuna",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -5977,7 +5992,7 @@
    "mileage_km": 46920,
    "location": "Trelleborg",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6004,7 +6019,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 16,
+   "days_listed": 17,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359900,
@@ -6027,7 +6042,7 @@
    "mileage_km": 66000,
    "location": "Kristianstad",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6077,7 +6092,7 @@
    "mileage_km": 62150,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6127,7 +6142,7 @@
    "mileage_km": 65050,
    "location": "Växjö ∙ Atteviks Bil AB - Växjö - Söderleden 2 (Företag)",
    "first_seen": "2026-12-18T18:37:20+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -6177,7 +6192,7 @@
    "mileage_km": 65050,
    "location": "Växjö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6227,7 +6242,7 @@
    "mileage_km": 65610,
    "location": "Täby",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6277,7 +6292,7 @@
    "mileage_km": 64100,
    "location": "Växjö ∙ Motorsport Bröderna Svensson AB (Företag)",
    "first_seen": "2026-12-22T23:01:03+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -6304,7 +6319,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399900,
@@ -6327,7 +6342,7 @@
    "mileage_km": 79770,
    "location": "Strängnäs",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6377,7 +6392,7 @@
    "mileage_km": 49200,
    "location": "Borlänge",
    "first_seen": "2026-12-09T18:59:59+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6427,7 +6442,7 @@
    "mileage_km": 67090,
    "location": "Segeltorp",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6481,7 +6496,7 @@
    "mileage_km": 51500,
    "location": "Uppsala",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6531,7 +6546,7 @@
    "mileage_km": 68610,
    "location": "Skogås",
    "first_seen": "2026-12-21T23:36:20+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6558,7 +6573,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 2,
+   "days_listed": 3,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399800,
@@ -6581,7 +6596,7 @@
    "mileage_km": 51390,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6631,7 +6646,7 @@
    "mileage_km": 77260,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6685,7 +6700,7 @@
    "mileage_km": 77440,
    "location": "Jönköping",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6735,7 +6750,7 @@
    "mileage_km": 53210,
    "location": "Stockholm",
    "first_seen": "2026-12-22T23:01:03+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6769,7 +6784,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359990,
@@ -6796,7 +6811,7 @@
    "mileage_km": 46260,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6846,7 +6861,7 @@
    "mileage_km": 70970,
    "location": "Alvesta ∙ Bilförmedling i Kronoberg AB (Företag)",
    "first_seen": "2026-12-07T17:01:21+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -6900,7 +6915,7 @@
    "mileage_km": 69960,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -6950,7 +6965,7 @@
    "mileage_km": 69300,
    "location": "Arlandastad",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7027,7 +7042,7 @@
    "mileage_km": 78790,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7077,7 +7092,7 @@
    "mileage_km": 69850,
    "location": "Östersund",
    "first_seen": "2026-12-21T23:35:46+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7138,7 +7153,7 @@
    "mileage_km": 72450,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7188,7 +7203,7 @@
    "mileage_km": 35700,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7238,7 +7253,7 @@
    "mileage_km": 41840,
    "location": "Nässjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7288,7 +7303,7 @@
    "mileage_km": 42870,
    "location": "Alingsås",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7338,7 +7353,7 @@
    "mileage_km": 55420,
    "location": null,
    "first_seen": "2026-12-18T18:37:20+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -7388,7 +7403,7 @@
    "mileage_km": 66140,
    "location": "Segeltorp",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7438,7 +7453,7 @@
    "mileage_km": 76850,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7488,7 +7503,7 @@
    "mileage_km": 39500,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7538,7 +7553,7 @@
    "mileage_km": 78050,
    "location": "Jönköping",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7588,7 +7603,7 @@
    "mileage_km": 68360,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7646,7 +7661,7 @@
    "mileage_km": 73010,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7700,7 +7715,7 @@
    "mileage_km": 56070,
    "location": "Segeltorp",
    "first_seen": "2026-12-11T22:00:02+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7750,7 +7765,7 @@
    "mileage_km": 59320,
    "location": "Alingsås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7791,34 +7806,27 @@
    "analysis": null
   },
   {
-   "source": "blocket",
-   "source_id": "28157551",
+   "source": "wayke",
+   "source_id": "ed387dfa-9a3f-49d4-a2b5-87778aa45012",
    "url": "https://www.wayke.se/objekt/ed387dfa-9a3f-49d4-a2b5-87778aa45012",
    "title": "Volkswagen ID.4 GTX",
    "price": 399000,
    "year": 2023,
    "mileage_km": 49000,
    "location": "Linköping",
-   "first_seen": "2026-12-18T21:10:18+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "first_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
-    "blocket",
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/ed387dfa-9a3f-49d4-a2b5-87778aa45012",
-    "https://www.blocket.se/mobility/item/28157551"
+    "https://www.wayke.se/objekt/ed387dfa-9a3f-49d4-a2b5-87778aa45012"
    ],
    "source_records": [
     {
      "source": "wayke",
      "source_id": "ed387dfa-9a3f-49d4-a2b5-87778aa45012",
      "url": "https://www.wayke.se/objekt/ed387dfa-9a3f-49d4-a2b5-87778aa45012"
-    },
-    {
-     "source": "blocket",
-     "source_id": "28157551",
-     "url": "https://www.blocket.se/mobility/item/28157551"
     }
    ],
    "model_family": "ID.4",
@@ -7843,10 +7851,6 @@
     {
      "ts": "2026-12-06T19:19:48+00:00",
      "price": 399000
-    },
-    {
-     "ts": "2026-12-18T21:10:18+00:00",
-     "price": 399000
     }
    ],
    "analysis": null
@@ -7861,7 +7865,7 @@
    "mileage_km": 49930,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -7915,7 +7919,7 @@
    "mileage_km": 79590,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7976,7 +7980,7 @@
    "mileage_km": 63530,
    "location": "Stockholm",
    "first_seen": "2026-12-09T18:59:59+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8026,7 +8030,7 @@
    "mileage_km": 60740,
    "location": "Sala",
    "first_seen": "2026-12-07T17:01:21+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -8087,7 +8091,7 @@
    "mileage_km": 75280,
    "location": "Göteborg ∙ Din Bil / Volkswagen Göteborg - Begagnade bilar (Företag)",
    "first_seen": "2026-12-23T21:56:45+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket"
    ],
@@ -8137,7 +8141,7 @@
    "mileage_km": 75280,
    "location": "Göteborg",
    "first_seen": "2026-12-23T21:57:22+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8187,7 +8191,7 @@
    "mileage_km": 54600,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8237,7 +8241,7 @@
    "mileage_km": 79070,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8287,7 +8291,7 @@
    "mileage_km": 57050,
    "location": "Strängnäs",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8337,7 +8341,7 @@
    "mileage_km": 63430,
    "location": "Trelleborg",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8364,7 +8368,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 16,
+   "days_listed": 17,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399900,
@@ -8387,7 +8391,7 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8437,7 +8441,7 @@
    "mileage_km": 64820,
    "location": "Kista",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8464,7 +8468,7 @@
    "market_sample_size": 158,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 16,
+   "days_listed": 17,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399900,
@@ -8487,7 +8491,7 @@
    "mileage_km": 32710,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8537,7 +8541,7 @@
    "mileage_km": 70500,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8587,7 +8591,7 @@
    "mileage_km": 61110,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8645,7 +8649,7 @@
    "mileage_km": 63580,
    "location": "Kungälv",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8695,7 +8699,7 @@
    "mileage_km": 76220,
    "location": "Sundsvall",
    "first_seen": "2026-12-20T20:35:31+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -8756,7 +8760,7 @@
    "mileage_km": 78000,
    "location": "Uppsala",
    "first_seen": "2026-12-20T20:35:31+00:00",
-   "last_seen": "2026-12-24T21:59:46+00:00",
+   "last_seen": "2026-12-25T12:14:52+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -8817,7 +8821,7 @@
    "mileage_km": 76820,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
@@ -8867,7 +8871,7 @@
    "mileage_km": 67200,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2026-12-24T22:00:17+00:00",
+   "last_seen": "2026-12-25T12:15:29+00:00",
    "sources": [
     "wayke"
    ],
