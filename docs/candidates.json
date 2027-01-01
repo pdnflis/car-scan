@@ -1,34 +1,34 @@
 {
- "generated": "2027-01-01T13:42:04+00:00",
+ "generated": "2027-01-01T22:47:50+00:00",
  "home_name": "Malmö",
  "source_health": [
   {
-   "id": 139,
+   "id": 142,
    "source": "blocket",
-   "started_at": "2027-01-01T13:41:00+00:00",
-   "finished_at": "2027-01-01T13:41:21+00:00",
+   "started_at": "2027-01-01T22:45:34+00:00",
+   "finished_at": "2027-01-01T22:45:54+00:00",
    "status": "ok",
-   "listings_found": 170,
-   "candidates_found": 32,
-   "inactive_count": 0,
+   "listings_found": 173,
+   "candidates_found": 31,
+   "inactive_count": 1,
    "error": null
   },
   {
-   "id": 140,
+   "id": 143,
    "source": "riddermark",
-   "started_at": "2027-01-01T13:41:21+00:00",
-   "finished_at": "2027-01-01T13:41:22+00:00",
-   "status": "ok",
-   "listings_found": 7,
-   "candidates_found": 1,
+   "started_at": "2027-01-01T22:45:54+00:00",
+   "finished_at": "2027-01-01T22:45:56+00:00",
+   "status": "warning",
+   "listings_found": 5,
+   "candidates_found": 0,
    "inactive_count": 0,
-   "error": null
+   "error": "no qualifying candidates"
   },
   {
-   "id": 141,
+   "id": 144,
    "source": "wayke",
-   "started_at": "2027-01-01T13:41:22+00:00",
-   "finished_at": "2027-01-01T13:41:56+00:00",
+   "started_at": "2027-01-01T22:45:56+00:00",
+   "finished_at": "2027-01-01T22:46:32+00:00",
    "status": "ok",
    "listings_found": 520,
    "candidates_found": 139,
@@ -47,7 +47,7 @@
    "mileage_km": 76810,
    "location": "Hässleholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -69,12 +69,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 292547,
-   "discount_pct": 14.9,
-   "market_sample_size": 153,
+   "expected": 292812,
+   "discount_pct": 15.0,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 249000,
@@ -130,7 +130,7 @@
    "mileage_km": 52360,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-27T11:49:36+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -152,9 +152,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 348630,
+   "expected": 348425,
    "discount_pct": 9.6,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 5,
@@ -168,7 +168,36 @@
      "price": 315000
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "buy",
+    "score": 9,
+    "summary": "Strong value: a 2023 Pro Performance with 77 kWh battery, low mileage, towing hook, and a 9.6% discount versus the market estimate. Core history and technical details need confirmation.",
+    "red_flags": [
+     "Remaining battery warranty is unknown",
+     "Heat pump status is unknown",
+     "Software/charging-speed variant is unknown",
+     "Import versus Swedish delivery is unknown",
+     "Accident and service history are unknown",
+     "No prior price reductions are visible"
+    ],
+    "positives": [
+     "77 kWh battery",
+     "Pro Performance trim",
+     "52,360 km mileage",
+     "Towing hook stated",
+     "Price is 33,425 SEK below market estimate",
+     "Rear-wheel drive indicated by '2 hjul'"
+    ],
+    "questions_for_seller": [
+     "What is the original registration date and remaining battery warranty?",
+     "Does it have a heat pump?",
+     "Which software/charging-speed variant does it use?",
+     "Was it imported or sold as a Swedish-delivery car?",
+     "Can you provide full service history and accident records?",
+     "Can you confirm battery capacity and charging performance?"
+    ],
+    "suggested_offer_sek": 305000
+   }
   },
   {
    "source": "blocket",
@@ -180,7 +209,7 @@
    "mileage_km": 49570,
    "location": "Haninge ∙ Södertörns Bil AB (Företag)",
    "first_seen": "2026-12-29T13:33:20+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -202,9 +231,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 381833,
+   "expected": 381805,
    "discount_pct": 8.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -218,7 +247,36 @@
      "price": 349900
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 7,
+    "summary": "GTX with heat pump and towing hook is 8.4% below the market estimate and within budget, but battery size, warranty status, software, charging speed, delivery origin, and vehicle history are unknown.",
+    "red_flags": [
+     "Battery capacity unknown",
+     "Remaining battery warranty not documented",
+     "Charging-speed/software variant unknown",
+     "Accident and service history unknown",
+     "Import or Swedish delivery origin unknown"
+    ],
+    "positives": [
+     "2023 model year",
+     "49,570 km mileage",
+     "Heat pump fitted",
+     "Towing hook fitted",
+     "Priced 31,905 SEK below market estimate",
+     "Price is 50,100 SEK below the buyer's 400,000 SEK budget"
+    ],
+    "questions_for_seller": [
+     "What is the exact battery capacity?",
+     "What is the original registration date and remaining battery warranty?",
+     "Is the car Swedish-delivered or imported?",
+     "What software version is installed and what is the current DC charging speed?",
+     "Is the towing hook factory-fitted or aftermarket?",
+     "Are there complete service records and any accident history?",
+     "Why is it listed as MOMSBIL, and can VAT be reclaimed?"
+    ],
+    "suggested_offer_sek": 340000
+   }
   },
   {
    "source": "wayke",
@@ -230,7 +288,7 @@
    "mileage_km": 70330,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -258,12 +316,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 337727,
+   "expected": 337454,
    "discount_pct": 8.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 30000,
    "drop_pct": 8.8,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 4,
    "last_price_change": "2026-12-30T22:47:47+00:00",
    "first_price": 339900,
@@ -290,7 +348,35 @@
      "price": 309900
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "buy",
+    "score": 8,
+    "summary": "Strong value: 77 kWh Pro Performance is competitively priced at 8.2% below the stated market estimate, with a substantial recent price reduction. Battery warranty and several ownership factors still need verification.",
+    "red_flags": [
+     "Accident and service history are unknown",
+     "Heat pump is unknown",
+     "Software version and charging-speed capability are unknown",
+     "Import versus Swedish delivery is unknown",
+     "Battery State of Health is unknown"
+    ],
+    "positives": [
+     "77 kWh battery, preferred for range",
+     "Pro Performance trim with 204 hp",
+     "Towing hook, LED lights, and GPS indicated",
+     "Current price is 27,554 SEK below the stated market estimate",
+     "Price dropped 30,000 SEK over roughly three weeks"
+    ],
+    "questions_for_seller": [
+     "Can you provide a battery State of Health report?",
+     "How much of the 8-year/160,000 km battery warranty remains?",
+     "Does the car have a heat pump?",
+     "What software version is installed, and what DC charging speed does it support?",
+     "Is it Swedish-delivered or imported?",
+     "Are there any accident repairs or outstanding service needs?",
+     "Can you provide the full service history?"
+    ],
+    "suggested_offer_sek": 299000
+   }
   },
   {
    "source": "wayke",
@@ -302,7 +388,7 @@
    "mileage_km": 70210,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -324,12 +410,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 338161,
+   "expected": 338113,
    "discount_pct": 7.7,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 5000,
    "drop_pct": 1.6,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 2,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 316990,
@@ -349,37 +435,40 @@
     }
    ],
    "analysis": {
-    "verdict": "consider",
-    "score": 6.5,
-    "summary": "2023 ID.4 Pro Performance at 313 990 SEK, about 7% below the market estimate of 338 197 SEK, and well under the 400 000 SEK budget. The price has dropped twice (316 990 to 313 990). Mileage is 70 210 km, which is fairly high for the year. That leaves roughly 90 000 km of the 160 000 km battery warranty. The description lists a tow hook (Drag), PDC and navigation. Battery size, charging software version, heat pump, import or Swedish delivery, and service and accident history are all unknown, so those need checking before a buy decision.",
+    "verdict": "buy",
+    "score": 8,
+    "summary": "Strong value under budget at 311 990 SEK, about 7.7% below the stated market estimate, with a recent 5 000 SEK price drop. The 2023 Pro Performance trim is attractive, but key battery and vehicle-history details remain unknown.",
     "red_flags": [
-     "Battery size (52/77 kWh) not stated. Pro Performance is normally 77 kWh, but this is unconfirmed.",
-     "Service history, accident history and ownership history are unknown.",
-     "Heat pump and charging-speed or software variant are unknown.",
-     "Import or Swedish delivery is unknown.",
-     "Mileage of 70 210 km is fairly high for a 2023 car, so battery warranty remaining is about 90 000 km.",
-     "Description is minimal, with no equipment details beyond Drag, PDC and Nav."
+     "Battery capacity unknown; do not assume 77 kWh",
+     "Heat pump status unknown",
+     "Charging-speed variant and software status unknown",
+     "Import versus Swedish delivery unknown",
+     "Accident history unknown",
+     "Service history unknown",
+     "Remaining battery warranty requires confirmation against registration date and mileage"
     ],
     "positives": [
-     "Priced about 7.2% below the market estimate.",
-     "Price has been cut twice, which suggests the seller is flexible.",
-     "Well within the 400 000 SEK budget.",
-     "Tow hook is fitted.",
-     "Navigation and parking sensors (PDC) are fitted.",
-     "Still within the 8 yr/160 000 km battery warranty."
+     "About 26 123 SEK below the stated market estimate",
+     "Price dropped three times, from 316 990 to 311 990 SEK",
+     "Within budget",
+     "2023 model year",
+     "Mileage is 70 210 km",
+     "Pro Performance trim",
+     "Towing hook indicated",
+     "PDC, adaptive cruise, navigation indicated"
     ],
     "questions_for_seller": [
-     "Is the battery 77 kWh? Can you provide a battery state-of-health report?",
-     "Is there a full service history, and was it serviced at an authorised VW dealer?",
-     "Has the car had any accidents or paint and body repairs?",
-     "Is it a Swedish-delivered or imported car, and how many owners has it had?",
-     "Does it have a heat pump, and which software version and max DC charging speed does it have?",
-     "Have all open software updates and recalls been done?",
-     "Is the tow hook factory-fitted, and what is the towing capacity?",
-     "Which tyres does it have, and how much tread remains?",
-     "Is there a warranty or dealer guarantee?"
+     "What is the battery capacity: 52 kWh or 77 kWh?",
+     "Does the car have a heat pump?",
+     "What DC charging speed and charging software version does it have?",
+     "Is it Swedish-delivered or imported?",
+     "Can you provide the registration date and proof of remaining 8-year/160 000 km battery warranty?",
+     "Are there any accident repairs or insurance claims?",
+     "Can you provide the complete service history and recent battery-health report?",
+     "Is the towing hook original and is any towing equipment included?",
+     "Is the price final or is 305 000 SEK acceptable?"
     ],
-    "suggested_offer_sek": 300000
+    "suggested_offer_sek": 305000
    }
   },
   {
@@ -392,7 +481,7 @@
    "mileage_km": 76630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -414,12 +503,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 334266,
-   "discount_pct": 7.3,
-   "market_sample_size": 153,
+   "expected": 334193,
+   "discount_pct": 7.2,
+   "market_sample_size": 152,
    "drop": 12000,
    "drop_pct": 3.7,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 4,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 321990,
@@ -448,34 +537,29 @@
    ],
    "analysis": {
     "verdict": "consider",
-    "score": 6.5,
-    "summary": "2023 ID.4 Pro Performance at 311 990 SEK, about 6.6% below the market estimate of 333 939 SEK. The price has dropped steadily from 321 990 (about 10 000 SEK in total), which suggests the seller is motivated. The mileage of 76 630 km is moderate. At 2023 age, the 8 yr/160 000 km battery warranty should still apply and about 83 000 km of it remains, but this is not confirmed. The price is well under budget. The listing gives no battery size, service history, accident history, software version or import status, so it is a decent-value candidate that needs verification.",
+    "score": 7,
+    "summary": "Priset 309 990 kr ligger cirka 24 200 kr under marknadsestimatet, och annonsen anger Pro Performance samt drag. Miltalet är 76 630 km. Flera viktiga uppgifter saknas, så kontrollera dem innan köp.",
     "red_flags": [
-     "Battery size (52/77 kWh) not stated. Pro Performance is normally 77 kWh, but this is unconfirmed.",
-     "Description is minimal, with no service history, accident history or number of owners.",
-     "Import vs Swedish delivery is unknown.",
-     "Software version and charging-speed variant are unknown.",
-     "Heat pump is not mentioned and is unknown.",
-     "Mileage is fairly high for a 2023 car, which is about 25 000 km per year if it is a full year of use. The registration date is unknown."
+     "Batteristorlek och återstående batterigaranti: unknown; första registreringsdatum saknas.",
+     "Programvaru- och laddningsvariant: unknown.",
+     "Värmepump: unknown.",
+     "Svensksåld eller importerad: unknown.",
+     "Olycks- och servicehistorik: unknown.",
+     "Priset har sänkts från 321 990 kr till 309 990 kr."
     ],
     "positives": [
-     "Priced 6.6% below the market estimate.",
-     "Four consecutive price cuts, with a total drop of 10 000 SEK.",
-     "Well within the 400 000 SEK budget, leaving room for any repairs or upgrades.",
-     "Towing hook (Drag) is listed.",
-     "IQ.Drive driver-assistance package, parking sensors (PDC) and navigation are included.",
-     "The battery warranty should still have about 83 000 km and probably a couple of years left."
+     "24 203 kr under angivet marknadsestimat.",
+     "Pro Performance enligt annonstiteln.",
+     "Drag anges i beskrivningen.",
+     "Budgeten på 400 000 kr räcker gott."
     ],
     "questions_for_seller": [
-     "Is the battery 77 kWh net? Can you provide a battery state-of-health (SoH) report?",
-     "What is the first registration date and the exact warranty end date?",
-     "Is there a full service history from an authorised VW workshop? Have all software updates been done?",
-     "Has the car been in any accident or had bodywork repairs? How many owners has it had?",
-     "Is it a Swedish-delivered car or an import?",
-     "Does it have a heat pump, and which software version does it run (charging speed up to 135 kW)?",
-     "Does the towing hook come with the original factory wiring, and what is the towing capacity?",
-     "Are tyres, brakes and winter wheels in good condition?",
-     "What is the lowest price you would accept, and is there a warranty or dealer guarantee?"
+     "Är bilen svensksåld eller importerad, och vilket är första registreringsdatumet?",
+     "Vilken batteristorlek och laddnings-/programvaruvariant har bilen?",
+     "Hur mycket batterigaranti återstår i tid och körsträcka?",
+     "Har bilen värmepump?",
+     "Vilken typ av dragkrok sitter på bilen, och är den godkänd för släp?",
+     "Finns komplett servicehistorik och dokumentation om olyckor eller reparationer?"
     ],
     "suggested_offer_sek": 300000
    }
@@ -490,7 +574,7 @@
    "mileage_km": 75000,
    "location": "Kalmar",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -512,12 +596,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 366042,
-   "discount_pct": 7.3,
-   "market_sample_size": 153,
+   "expected": 365695,
+   "discount_pct": 7.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 339500,
@@ -571,7 +655,7 @@
    "mileage_km": 72140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -593,12 +677,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 368139,
+   "expected": 368026,
    "discount_pct": 6.8,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 12000,
    "drop_pct": 3.4,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 3,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 354990,
@@ -621,7 +705,37 @@
      "price": 342990
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "consider",
+    "score": 7,
+    "summary": "Strong value: the GTX trim is priced 6.8% below the stated market estimate and has received successive discounts. Battery size, exact charging/software capability, warranty balance, heat pump, and history details are unknown, so the uncertainty prevents a firm buy verdict.",
+    "red_flags": [
+     "Battery size and software/charging-speed variant are unknown",
+     "Heat pump is not confirmed",
+     "Towing hook condition and factory fit are unknown",
+     "Accident history and service record are unknown",
+     "Remaining battery warranty is not specified",
+     "Swedish-delivered versus imported status is unknown"
+    ],
+    "positives": [
+     "GTX trim, with dual-motor/4M designation likely adding performance and all-wheel-drive capability",
+     "343k SEK is 25,036 SEK below the stated market estimate",
+     "Price has dropped by 12,000 SEK across four observed reductions",
+     "Features include camera, navigation, adaptive cruise, and IQ.Drive",
+     "Mileage of 72,140 km is below the 160,000 km battery-warranty threshold",
+     "2023 model year provides more remaining battery-warranty term than older vehicles, though exact coverage remains unknown"
+    ],
+    "questions_for_seller": [
+     "What is the battery capacity: 52 kWh or 77 kWh?",
+     "What are the model's software version and maximum DC charging speed?",
+     "Is a heat pump fitted?",
+     "Is the tow hook factory-fitted and in working condition?",
+     "Can you confirm the remaining battery warranty by date and odometer?",
+     "Is the car Swedish-delivered or imported?",
+     "Can you provide full service records and any accident or damage history?"
+    ],
+    "suggested_offer_sek": 335000
+   }
   },
   {
    "source": "blocket",
@@ -633,7 +747,7 @@
    "mileage_km": 78000,
    "location": "Örebro",
    "first_seen": "2026-12-11T21:59:33+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -662,12 +776,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 370509,
-   "discount_pct": 6.7,
-   "market_sample_size": 153,
+   "expected": 370225,
+   "discount_pct": 6.6,
+   "market_sample_size": 152,
    "drop": 9000,
    "drop_pct": 2.5,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 2,
    "last_price_change": "2026-12-30T12:51:40+00:00",
    "first_price": 354800,
@@ -698,7 +812,39 @@
      "price": 345800
     }
    ],
-   "analysis": null
+   "analysis": {
+    "verdict": "buy",
+    "score": 8,
+    "summary": "Strong 77 kWh GTX value: 2023, 299 hp, 4Motion and towing, at 345800 SEK, 24,425 SEK below market estimate, with 9,000 SEK of recent price drops.",
+    "red_flags": [
+     "Accident history unknown",
+     "Battery health and remaining warranty unknown",
+     "Software and charging-speed variant unknown",
+     "Heat pump status unknown",
+     "Import or Swedish-delivery status unknown",
+     "Service history unknown"
+    ],
+    "positives": [
+     "77 kWh battery",
+     "GTX trim with 4Motion",
+     "299 hp",
+     "Towing hook",
+     "Navigation",
+     "Priced 6.6% below market estimate",
+     "Price dropped three times",
+     "Within the 400,000 SEK budget"
+    ],
+    "questions_for_seller": [
+     "What battery health or usable capacity remains?",
+     "What is the exact remaining 8-year/160,000 km battery warranty date and mileage?",
+     "Is there a heat pump?",
+     "What software version is installed and what maximum DC charging speed does the car achieve?",
+     "Was the car Swedish-delivered or imported?",
+     "Does it have any accident history?",
+     "Can you provide a complete service history and recent charger diagnostic results?"
+    ],
+    "suggested_offer_sek": 335000
+   }
   },
   {
    "source": "wayke",
@@ -710,7 +856,7 @@
    "mileage_km": 79000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -732,12 +878,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 363615,
-   "discount_pct": 6.6,
-   "market_sample_size": 153,
+   "expected": 363253,
+   "discount_pct": 6.5,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 339500,
@@ -750,35 +896,82 @@
    ],
    "analysis": {
     "verdict": "consider",
-    "score": 7,
-    "summary": "2023 ID.4 GTX with the 77 kWh battery and 4Motion (299 hp). It is listed at 339 500 SEK, 6.9% below the market estimate of 364 507 SEK, and well under the 400 000 SEK budget. It has 77 000 km, which is fairly high for the year. The 8 yr/160 000 km battery warranty should still cover it, with about 83 000 km left and a start date of 2023 (exact in-service date unknown). It comes with a tow hook and a reversing camera. The listing is only just posted, so there is no price history yet. Service history, accident history, import vs Swedish delivery, software version and heat pump are all unknown. It looks like good value if the history checks out.",
+    "score": 8,
+    "summary": "Strong value: a 77 kWh AWD GTX at 339 500 SEK, 6.5% below the stated market estimate and within budget. Key trim, battery, towing and price facts are favorable, but several ownership and condition details are unknown.",
     "red_flags": [
-     "Mileage of 77 000 km is high for a 2023 car, which uses up nearly half of the km-limited battery warranty",
-     "Service history, accident history and import status are not stated",
-     "Software/charging-speed variant and heat pump are unknown",
-     "No price history yet, so it is unclear whether the price is firm or negotiable",
-     "The description is very sparse"
+     "Remaining battery warranty is unknown because the in-service date is not provided.",
+     "Accident history and service history are unknown.",
+     "Heat pump, charging-speed/software variant and import versus Swedish delivery status are unknown.",
+     "No price drop history is available beyond the single listed observation.",
+     "No battery health report is provided."
     ],
     "positives": [
-     "Discount of 6.9% against the market estimate",
-     "The 77 kWh battery gives good range",
-     "4Motion GTX with 299 hp",
-     "Tow hook included",
-     "Reversing camera included",
-     "Priced well under the 400 000 SEK budget",
-     "Battery warranty should still be valid until about 160 000 km or 8 years"
+     "77 kWh battery.",
+     "GTX trim with 299 hp and 4Motion AWD.",
+     "Towing hook and reversing camera are confirmed.",
+     "Price is 23 753 SEK below the stated market estimate.",
+     "At 79 000 km, 81 000 km remain before the 160 000 km battery-warranty mileage limit, if that limit applies."
     ],
     "questions_for_seller": [
-     "Is it a Swedish-delivered car or an import, and how many previous owners has it had?",
-     "Can you provide the full service history and confirm that all software updates are done?",
-     "Has the car had any accident or paint damage, or any warranty claims?",
-     "What is the in-service date, and can you provide a battery state-of-health (SoH) report?",
-     "Does it have a heat pump, and what software version is installed (charging speed up to 135/175 kW)?",
-     "How is the car used for charging (mostly DC fast charging or home AC)?",
-     "Are the tyres and brakes in good condition, and is the tow hook factory-fitted with its documentation?"
+     "What is the original in-service/registration date, and is the 8-year/160 000 km battery warranty still active?",
+     "Can you provide a battery health/SOH report and recent charging diagnostics?",
+     "Is a heat pump fitted, and what charging-speed/software variant does the car have?",
+     "Is the car Swedish-delivered or imported?",
+     "Please provide full service records and confirm accident/damage history.",
+     "What was the original date of registration and is the towing hook factory-fitted?"
     ],
-    "suggested_offer_sek": 322000
+    "suggested_offer_sek": 325000
    }
+  },
+  {
+   "source": "blocket",
+   "source_id": "29201386",
+   "url": "https://www.blocket.se/mobility/item/29201386",
+   "title": "Volkswagen ID.4",
+   "price": 308000,
+   "year": 2022,
+   "mileage_km": 50440,
+   "location": "Strängnäs ∙ Hyrdon (Företag)",
+   "first_seen": "2026-12-26T20:55:09+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
+   "sources": [
+    "blocket"
+   ],
+   "listing_urls": [
+    "https://www.blocket.se/mobility/item/29201386"
+   ],
+   "source_records": [
+    {
+     "source": "blocket",
+     "source_id": "29201386",
+     "url": "https://www.blocket.se/mobility/item/29201386"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": null,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": false,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 329546,
+   "discount_pct": 6.5,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 6,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 308000,
+   "distance_km": 483.2,
+   "history": [
+    {
+     "ts": "2026-12-26T20:55:09+00:00",
+     "price": 308000
+    }
+   ],
+   "analysis": null
   },
   {
    "source": "wayke",
@@ -790,7 +983,7 @@
    "mileage_km": 63780,
    "location": "Strängnäs",
    "first_seen": "2026-12-23T12:21:03+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -812,9 +1005,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 342063,
+   "expected": 342038,
    "discount_pct": 6.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 9,
@@ -866,77 +1059,27 @@
    }
   },
   {
-   "source": "blocket",
-   "source_id": "29201386",
-   "url": "https://www.blocket.se/mobility/item/29201386",
-   "title": "Volkswagen ID.4",
-   "price": 308000,
-   "year": 2022,
-   "mileage_km": 50440,
-   "location": "Strängnäs ∙ Hyrdon (Företag)",
-   "first_seen": "2026-12-26T20:55:09+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
-   "sources": [
-    "blocket"
-   ],
-   "listing_urls": [
-    "https://www.blocket.se/mobility/item/29201386"
-   ],
-   "source_records": [
-    {
-     "source": "blocket",
-     "source_id": "29201386",
-     "url": "https://www.blocket.se/mobility/item/29201386"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 329352,
-   "discount_pct": 6.5,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 5,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 308000,
-   "distance_km": 483.2,
-   "history": [
-    {
-     "ts": "2026-12-26T20:55:09+00:00",
-     "price": 308000
-    }
-   ],
-   "analysis": null
-  },
-  {
    "source": "wayke",
-   "source_id": "e6362993-9eb2-4792-9e68-312bb786b495",
-   "url": "https://www.wayke.se/objekt/e6362993-9eb2-4792-9e68-312bb786b495",
+   "source_id": "8ec98b5a-96c6-41cb-b6af-a404c58ff35c",
+   "url": "https://www.wayke.se/objekt/8ec98b5a-96c6-41cb-b6af-a404c58ff35c",
    "title": "Volkswagen ID.5 GTX",
    "price": 349000,
    "year": 2023,
    "mileage_km": 74910,
    "location": "Eskilstuna",
-   "first_seen": "2027-01-01T13:41:56+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "first_seen": "2027-01-01T22:46:32+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/e6362993-9eb2-4792-9e68-312bb786b495"
+    "https://www.wayke.se/objekt/8ec98b5a-96c6-41cb-b6af-a404c58ff35c"
    ],
    "source_records": [
     {
      "source": "wayke",
-     "source_id": "e6362993-9eb2-4792-9e68-312bb786b495",
-     "url": "https://www.wayke.se/objekt/e6362993-9eb2-4792-9e68-312bb786b495"
+     "source_id": "8ec98b5a-96c6-41cb-b6af-a404c58ff35c",
+     "url": "https://www.wayke.se/objekt/8ec98b5a-96c6-41cb-b6af-a404c58ff35c"
     }
    ],
    "model_family": "ID.5",
@@ -947,9 +1090,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 372746,
+   "expected": 372696,
    "discount_pct": 6.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 0,
@@ -959,58 +1102,8 @@
    "distance_km": 468.1,
    "history": [
     {
-     "ts": "2027-01-01T13:41:56+00:00",
+     "ts": "2027-01-01T22:46:32+00:00",
      "price": 349000
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
-   "source_id": "c4766fad-4f0e-4d9f-808d-328f9e003760",
-   "url": "https://www.wayke.se/objekt/c4766fad-4f0e-4d9f-808d-328f9e003760",
-   "title": "Volkswagen ID.4 GTX",
-   "price": 357900,
-   "year": 2023,
-   "mileage_km": 49800,
-   "location": "Värnamo",
-   "first_seen": "2026-12-21T13:00:35+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/c4766fad-4f0e-4d9f-808d-328f9e003760"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "c4766fad-4f0e-4d9f-808d-328f9e003760",
-     "url": "https://www.wayke.se/objekt/c4766fad-4f0e-4d9f-808d-328f9e003760"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "GTX",
-   "battery_kwh": 77,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": true,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 381332,
-   "discount_pct": 6.1,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 11,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 357900,
-   "distance_km": null,
-   "history": [
-    {
-     "ts": "2026-12-21T13:00:35+00:00",
-     "price": 357900
     }
    ],
    "analysis": null
@@ -1025,7 +1118,7 @@
    "mileage_km": 75280,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-29T13:33:20+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -1047,9 +1140,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 314280,
-   "discount_pct": 6.1,
-   "market_sample_size": 153,
+   "expected": 314382,
+   "discount_pct": 6.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -1067,6 +1160,56 @@
   },
   {
    "source": "wayke",
+   "source_id": "c4766fad-4f0e-4d9f-808d-328f9e003760",
+   "url": "https://www.wayke.se/objekt/c4766fad-4f0e-4d9f-808d-328f9e003760",
+   "title": "Volkswagen ID.4 GTX",
+   "price": 357900,
+   "year": 2023,
+   "mileage_km": 49800,
+   "location": "Värnamo",
+   "first_seen": "2026-12-21T13:00:35+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/c4766fad-4f0e-4d9f-808d-328f9e003760"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "c4766fad-4f0e-4d9f-808d-328f9e003760",
+     "url": "https://www.wayke.se/objekt/c4766fad-4f0e-4d9f-808d-328f9e003760"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "GTX",
+   "battery_kwh": 77,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": true,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 381080,
+   "discount_pct": 6.1,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 11,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 357900,
+   "distance_km": null,
+   "history": [
+    {
+     "ts": "2026-12-21T13:00:35+00:00",
+     "price": 357900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "c605937f-7c36-492f-b99a-39851680ebb2",
    "url": "https://www.wayke.se/objekt/c605937f-7c36-492f-b99a-39851680ebb2",
    "title": "Volkswagen ID.4 Pro Performance",
@@ -1075,7 +1218,7 @@
    "mileage_km": 74980,
    "location": "Mölndal",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1097,12 +1240,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 335267,
+   "expected": 335201,
    "discount_pct": 6.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 314900,
@@ -1158,7 +1301,7 @@
    "mileage_km": 53480,
    "location": "Strängnäs ∙ Hyrdon (Företag)",
    "first_seen": "2026-12-26T20:55:09+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -1180,12 +1323,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 327507,
+   "expected": 327691,
    "discount_pct": 6.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 5,
+   "days_listed": 6,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 308000,
@@ -1208,7 +1351,7 @@
    "mileage_km": 74410,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1230,12 +1373,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 366400,
-   "discount_pct": 5.9,
-   "market_sample_size": 153,
+   "expected": 366055,
+   "discount_pct": 5.8,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 344800,
@@ -1289,7 +1432,7 @@
    "mileage_km": 58440,
    "location": "Kungsängen",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1311,12 +1454,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 344941,
-   "discount_pct": 5.9,
-   "market_sample_size": 153,
+   "expected": 344713,
+   "discount_pct": 5.8,
+   "market_sample_size": 152,
    "drop": -5000,
    "drop_pct": -1.6,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-10T20:55:20+00:00",
    "first_price": 319700,
@@ -1376,7 +1519,7 @@
    "mileage_km": 68600,
    "location": "Växjö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1398,12 +1541,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 391092,
+   "expected": 390823,
    "discount_pct": 5.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369900,
@@ -1426,7 +1569,7 @@
    "mileage_km": 78400,
    "location": "Kungälv",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1448,12 +1591,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 363979,
-   "discount_pct": 5.3,
-   "market_sample_size": 153,
+   "expected": 363619,
+   "discount_pct": 5.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 344800,
@@ -1476,7 +1619,7 @@
    "mileage_km": 61590,
    "location": "Örebro",
    "first_seen": "2026-12-10T20:55:20+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1498,12 +1641,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 374178,
-   "discount_pct": 5.2,
-   "market_sample_size": 153,
+   "expected": 373882,
+   "discount_pct": 5.1,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 21,
+   "days_listed": 22,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 354700,
@@ -1512,6 +1655,60 @@
     {
      "ts": "2026-12-10T20:55:20+00:00",
      "price": 354700
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
+   "source_id": "4c0eec0b-f750-4493-ad97-5041d50ab0cd",
+   "url": "https://www.wayke.se/objekt/4c0eec0b-f750-4493-ad97-5041d50ab0cd",
+   "title": "Volkswagen ID.4 Pro Performance",
+   "price": 339500,
+   "year": 2023,
+   "mileage_km": 40000,
+   "location": "Lessebo",
+   "first_seen": "2026-12-06T19:17:12+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/4c0eec0b-f750-4493-ad97-5041d50ab0cd"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "4c0eec0b-f750-4493-ad97-5041d50ab0cd",
+     "url": "https://www.wayke.se/objekt/4c0eec0b-f750-4493-ad97-5041d50ab0cd"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": null,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": false,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 356556,
+   "discount_pct": 4.8,
+   "market_sample_size": 152,
+   "drop": 10000,
+   "drop_pct": 2.9,
+   "days_listed": 26,
+   "price_changes": 1,
+   "last_price_change": "2026-12-14T22:42:52+00:00",
+   "first_price": 349500,
+   "distance_km": 190.5,
+   "history": [
+    {
+     "ts": "2026-12-06T19:17:12+00:00",
+     "price": 349500
+    },
+    {
+     "ts": "2026-12-14T22:42:52+00:00",
+     "price": 339500
     }
    ],
    "analysis": null
@@ -1526,7 +1723,7 @@
    "mileage_km": 72610,
    "location": "Fristad",
    "first_seen": "2026-12-30T12:51:40+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1555,12 +1752,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 367492,
-   "discount_pct": 4.8,
-   "market_sample_size": 153,
+   "expected": 367154,
+   "discount_pct": 4.7,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349900,
@@ -1579,60 +1776,6 @@
   },
   {
    "source": "wayke",
-   "source_id": "4c0eec0b-f750-4493-ad97-5041d50ab0cd",
-   "url": "https://www.wayke.se/objekt/4c0eec0b-f750-4493-ad97-5041d50ab0cd",
-   "title": "Volkswagen ID.4 Pro Performance",
-   "price": 339500,
-   "year": 2023,
-   "mileage_km": 40000,
-   "location": "Lessebo",
-   "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/4c0eec0b-f750-4493-ad97-5041d50ab0cd"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "4c0eec0b-f750-4493-ad97-5041d50ab0cd",
-     "url": "https://www.wayke.se/objekt/4c0eec0b-f750-4493-ad97-5041d50ab0cd"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 356491,
-   "discount_pct": 4.8,
-   "market_sample_size": 153,
-   "drop": 10000,
-   "drop_pct": 2.9,
-   "days_listed": 25,
-   "price_changes": 1,
-   "last_price_change": "2026-12-14T22:42:52+00:00",
-   "first_price": 349500,
-   "distance_km": 190.5,
-   "history": [
-    {
-     "ts": "2026-12-06T19:17:12+00:00",
-     "price": 349500
-    },
-    {
-     "ts": "2026-12-14T22:42:52+00:00",
-     "price": 339500
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
    "source_id": "614e05c9-edb5-4852-9e8b-83e3a006917b",
    "url": "https://www.wayke.se/objekt/614e05c9-edb5-4852-9e8b-83e3a006917b",
    "title": "Volkswagen ID.5 Pro Performance",
@@ -1641,7 +1784,7 @@
    "mileage_km": 58990,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1663,12 +1806,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 351256,
+   "expected": 351324,
    "discount_pct": 4.6,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 9000,
    "drop_pct": 2.6,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 3,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 343990,
@@ -1703,7 +1846,7 @@
    "mileage_km": 67030,
    "location": "Upplands Väsby",
    "first_seen": "2026-12-11T21:59:33+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -1732,12 +1875,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 340091,
+   "expected": 340054,
    "discount_pct": 4.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 20,
+   "days_listed": 21,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 324700,
@@ -1792,7 +1935,7 @@
    "mileage_km": 74720,
    "location": "Haninge",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1814,12 +1957,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 366212,
-   "discount_pct": 4.5,
-   "market_sample_size": 153,
+   "expected": 365866,
+   "discount_pct": 4.4,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349900,
@@ -1842,7 +1985,7 @@
    "mileage_km": 70000,
    "location": "Östersund",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1864,9 +2007,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 375725,
+   "expected": 375694,
    "discount_pct": 4.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 23,
@@ -1892,7 +2035,7 @@
    "mileage_km": 73370,
    "location": "Kungsängen",
    "first_seen": "2026-12-23T21:57:22+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1914,12 +2057,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 342531,
+   "expected": 342545,
    "discount_pct": 4.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 8,
+   "days_listed": 9,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 328800,
@@ -1942,7 +2085,7 @@
    "mileage_km": 60360,
    "location": "Eskilstuna",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -1964,12 +2107,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 374925,
-   "discount_pct": 4.0,
-   "market_sample_size": 153,
+   "expected": 374633,
+   "discount_pct": 3.9,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359900,
@@ -1992,7 +2135,7 @@
    "mileage_km": 61000,
    "location": "Uppsala",
    "first_seen": "2026-12-23T12:21:03+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2014,9 +2157,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 374536,
-   "discount_pct": 3.9,
-   "market_sample_size": 153,
+   "expected": 374242,
+   "discount_pct": 3.8,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 9,
@@ -2042,7 +2185,7 @@
    "mileage_km": 62260,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2064,12 +2207,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 342985,
+   "expected": 342966,
    "discount_pct": 3.8,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 20000,
    "drop_pct": 5.7,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 2,
    "last_price_change": "2026-12-18T18:37:52+00:00",
    "first_price": 349900,
@@ -2100,7 +2243,7 @@
    "mileage_km": 73180,
    "location": "Knivsta",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2122,12 +2265,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 373795,
+   "expected": 373753,
    "discount_pct": 3.7,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359900,
@@ -2150,7 +2293,7 @@
    "mileage_km": 24540,
    "location": "Kungälv",
    "first_seen": "2026-12-21T13:00:35+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2172,9 +2315,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 402946,
+   "expected": 402862,
    "discount_pct": 3.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 11,
@@ -2200,7 +2343,7 @@
    "mileage_km": 79580,
    "location": "Stockholm",
    "first_seen": "2026-12-23T12:21:03+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2222,9 +2365,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 332476,
-   "discount_pct": 3.2,
-   "market_sample_size": 153,
+   "expected": 332392,
+   "discount_pct": 3.1,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 9,
@@ -2250,7 +2393,7 @@
    "mileage_km": 74800,
    "location": "Helsingborg",
    "first_seen": "2026-12-09T02:39:05+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2279,9 +2422,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 314571,
+   "expected": 314675,
    "discount_pct": 3.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 9800,
    "drop_pct": 3.1,
    "days_listed": 23,
@@ -2319,7 +2462,7 @@
    "mileage_km": 51670,
    "location": "Upplands Väsby ∙ Ayvens Väsby (Företag)",
    "first_seen": "2026-12-11T21:59:33+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -2341,12 +2484,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 380559,
+   "expected": 380523,
    "discount_pct": 3.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 20,
+   "days_listed": 21,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369000,
@@ -2369,7 +2512,7 @@
    "mileage_km": 67060,
    "location": "Göteborg",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2391,12 +2534,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 319268,
+   "expected": 319400,
    "discount_pct": 3.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 309800,
@@ -2419,7 +2562,7 @@
    "mileage_km": 45370,
    "location": "Malmö",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -2448,12 +2591,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 390307,
+   "expected": 390146,
    "discount_pct": 2.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 10900,
    "drop_pct": 2.8,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:52+00:00",
    "first_price": 389800,
@@ -2488,7 +2631,7 @@
    "mileage_km": 51580,
    "location": "Örebro ∙ Bilhallen i Örebro AB (Företag)",
    "first_seen": "2026-12-29T01:06:24+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -2510,9 +2653,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 359447,
+   "expected": 359357,
    "discount_pct": 2.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -2538,7 +2681,7 @@
    "mileage_km": 52690,
    "location": "TÄBY",
    "first_seen": "2026-12-29T22:44:15+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2560,12 +2703,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 400745,
+   "expected": 400536,
    "discount_pct": 2.8,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 2,
+   "days_listed": 3,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389500,
@@ -2588,7 +2731,7 @@
    "mileage_km": 70050,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2610,12 +2753,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 390212,
+   "expected": 389938,
    "discount_pct": 2.6,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 20000,
    "drop_pct": 5.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 2,
    "last_price_change": "2026-12-14T22:42:52+00:00",
    "first_price": 399900,
@@ -2646,7 +2789,7 @@
    "mileage_km": 30120,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2668,12 +2811,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 399922,
+   "expected": 400041,
    "discount_pct": 2.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -2696,7 +2839,7 @@
    "mileage_km": 77890,
    "location": "Värmdö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2718,12 +2861,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 312696,
+   "expected": 312788,
    "discount_pct": 2.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 304900,
@@ -2746,7 +2889,7 @@
    "mileage_km": 69960,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2768,12 +2911,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 317508,
+   "expected": 317629,
    "discount_pct": 2.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 9000,
    "drop_pct": 2.8,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 318990,
@@ -2800,7 +2943,7 @@
    "mileage_km": 46000,
    "location": "Kalmar",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2822,12 +2965,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 362833,
+   "expected": 362764,
    "discount_pct": 2.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 354500,
@@ -2850,7 +2993,7 @@
    "mileage_km": 71950,
    "location": "Segeltorp",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2872,9 +3015,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 367892,
-   "discount_pct": 2.2,
-   "market_sample_size": 153,
+   "expected": 367557,
+   "discount_pct": 2.1,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 23,
@@ -2892,50 +3035,54 @@
   },
   {
    "source": "wayke",
-   "source_id": "23a96097-c3e9-477e-9b28-c8fb3717cdbc",
-   "url": "https://www.wayke.se/objekt/23a96097-c3e9-477e-9b28-c8fb3717cdbc",
-   "title": "Volkswagen ID.4 GTX",
-   "price": 361990,
-   "year": 2023,
-   "mileage_km": 68720,
-   "location": "Stockholm",
-   "first_seen": "2026-12-23T21:57:22+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "source_id": "01a2374c-798d-72b4-ad01-8062509f17f5",
+   "url": "https://www.wayke.se/objekt/01a2374c-798d-72b4-ad01-8062509f17f5",
+   "title": "Volkswagen ID.4 Pro Performance",
+   "price": 309800,
+   "year": 2022,
+   "mileage_km": 72030,
+   "location": "Norrköping",
+   "first_seen": "2026-12-29T22:44:15+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/23a96097-c3e9-477e-9b28-c8fb3717cdbc"
+    "https://www.wayke.se/objekt/01a2374c-798d-72b4-ad01-8062509f17f5"
    ],
    "source_records": [
     {
      "source": "wayke",
-     "source_id": "23a96097-c3e9-477e-9b28-c8fb3717cdbc",
-     "url": "https://www.wayke.se/objekt/23a96097-c3e9-477e-9b28-c8fb3717cdbc"
+     "source_id": "01a2374c-798d-72b4-ad01-8062509f17f5",
+     "url": "https://www.wayke.se/objekt/01a2374c-798d-72b4-ad01-8062509f17f5"
     }
    ],
    "model_family": "ID.4",
-   "trim": "GTX",
-   "battery_kwh": 77,
+   "trim": "Pro Performance",
+   "battery_kwh": null,
    "has_heat_pump": null,
-   "has_all_wheel_drive": true,
+   "has_all_wheel_drive": false,
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 369852,
+   "expected": 316366,
    "discount_pct": 2.1,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 8,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 361990,
-   "distance_km": 512.5,
+   "market_sample_size": 152,
+   "drop": 15000,
+   "drop_pct": 4.6,
+   "days_listed": 3,
+   "price_changes": 1,
+   "last_price_change": "2026-12-30T12:52:17+00:00",
+   "first_price": 324800,
+   "distance_km": 383.7,
    "history": [
     {
-     "ts": "2026-12-23T21:57:22+00:00",
-     "price": 361990
+     "ts": "2026-12-29T22:44:15+00:00",
+     "price": 324800
+    },
+    {
+     "ts": "2026-12-30T12:52:17+00:00",
+     "price": 309800
     }
    ],
    "analysis": null
@@ -2950,7 +3097,7 @@
    "mileage_km": 57000,
    "location": "Skövde",
    "first_seen": "2026-12-22T23:01:40+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -2972,9 +3119,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 346176,
+   "expected": 346177,
    "discount_pct": 2.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 9,
@@ -3000,7 +3147,7 @@
    "mileage_km": 55350,
    "location": "Järfälla",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3022,12 +3169,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 347178,
+   "expected": 347185,
    "discount_pct": 2.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 4900,
    "drop_pct": 1.4,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-10T20:55:20+00:00",
    "first_price": 344900,
@@ -3046,104 +3193,50 @@
   },
   {
    "source": "wayke",
-   "source_id": "01a2374c-798d-72b4-ad01-8062509f17f5",
-   "url": "https://www.wayke.se/objekt/01a2374c-798d-72b4-ad01-8062509f17f5",
-   "title": "Volkswagen ID.4 Pro Performance",
-   "price": 309800,
-   "year": 2022,
-   "mileage_km": 72030,
-   "location": "Norrköping",
-   "first_seen": "2026-12-29T22:44:15+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/01a2374c-798d-72b4-ad01-8062509f17f5"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "01a2374c-798d-72b4-ad01-8062509f17f5",
-     "url": "https://www.wayke.se/objekt/01a2374c-798d-72b4-ad01-8062509f17f5"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 316252,
-   "discount_pct": 2.0,
-   "market_sample_size": 153,
-   "drop": 15000,
-   "drop_pct": 4.6,
-   "days_listed": 2,
-   "price_changes": 1,
-   "last_price_change": "2026-12-30T12:52:17+00:00",
-   "first_price": 324800,
-   "distance_km": 383.7,
-   "history": [
-    {
-     "ts": "2026-12-29T22:44:15+00:00",
-     "price": 324800
-    },
-    {
-     "ts": "2026-12-30T12:52:17+00:00",
-     "price": 309800
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
-   "source_id": "a585e31c-1830-4e66-b2ab-660ded1f0e0a",
-   "url": "https://www.wayke.se/objekt/a585e31c-1830-4e66-b2ab-660ded1f0e0a",
+   "source_id": "23a96097-c3e9-477e-9b28-c8fb3717cdbc",
+   "url": "https://www.wayke.se/objekt/23a96097-c3e9-477e-9b28-c8fb3717cdbc",
    "title": "Volkswagen ID.4 GTX",
-   "price": 379900,
+   "price": 361990,
    "year": 2023,
-   "mileage_km": 40090,
-   "location": "Kista",
-   "first_seen": "2026-12-14T22:42:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "mileage_km": 68720,
+   "location": "Stockholm",
+   "first_seen": "2026-12-23T21:57:22+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
    "listing_urls": [
-    "https://www.wayke.se/objekt/a585e31c-1830-4e66-b2ab-660ded1f0e0a"
+    "https://www.wayke.se/objekt/23a96097-c3e9-477e-9b28-c8fb3717cdbc"
    ],
    "source_records": [
     {
      "source": "wayke",
-     "source_id": "a585e31c-1830-4e66-b2ab-660ded1f0e0a",
-     "url": "https://www.wayke.se/objekt/a585e31c-1830-4e66-b2ab-660ded1f0e0a"
+     "source_id": "23a96097-c3e9-477e-9b28-c8fb3717cdbc",
+     "url": "https://www.wayke.se/objekt/23a96097-c3e9-477e-9b28-c8fb3717cdbc"
     }
    ],
    "model_family": "ID.4",
    "trim": "GTX",
-   "battery_kwh": null,
+   "battery_kwh": 77,
    "has_heat_pump": null,
    "has_all_wheel_drive": true,
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 387585,
+   "expected": 369529,
    "discount_pct": 2.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 17,
+   "days_listed": 9,
    "price_changes": 0,
    "last_price_change": null,
-   "first_price": 379900,
-   "distance_km": 514.9,
+   "first_price": 361990,
+   "distance_km": 512.5,
    "history": [
     {
-     "ts": "2026-12-14T22:42:52+00:00",
-     "price": 379900
+     "ts": "2026-12-23T21:57:22+00:00",
+     "price": 361990
     }
    ],
    "analysis": null
@@ -3158,7 +3251,7 @@
    "mileage_km": 73890,
    "location": "Kareby",
    "first_seen": "2026-12-31T22:40:29+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3187,12 +3280,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 315123,
+   "expected": 315230,
    "discount_pct": 2.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 308900,
@@ -3205,6 +3298,56 @@
     {
      "ts": "2026-12-31T22:40:29+00:00",
      "price": 308900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
+   "source_id": "a585e31c-1830-4e66-b2ab-660ded1f0e0a",
+   "url": "https://www.wayke.se/objekt/a585e31c-1830-4e66-b2ab-660ded1f0e0a",
+   "title": "Volkswagen ID.4 GTX",
+   "price": 379900,
+   "year": 2023,
+   "mileage_km": 40090,
+   "location": "Kista",
+   "first_seen": "2026-12-14T22:42:52+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/a585e31c-1830-4e66-b2ab-660ded1f0e0a"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "a585e31c-1830-4e66-b2ab-660ded1f0e0a",
+     "url": "https://www.wayke.se/objekt/a585e31c-1830-4e66-b2ab-660ded1f0e0a"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "GTX",
+   "battery_kwh": null,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": true,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 387593,
+   "discount_pct": 2.0,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 18,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 379900,
+   "distance_km": 514.9,
+   "history": [
+    {
+     "ts": "2026-12-14T22:42:52+00:00",
+     "price": 379900
     }
    ],
    "analysis": null
@@ -3241,12 +3384,12 @@
    "vin": "WVGZZZE2ZPE022305",
    "registration": "SRD04B",
    "watch": null,
-   "expected": 346816,
-   "discount_pct": 2.0,
-   "market_sample_size": 153,
+   "expected": 346600,
+   "discount_pct": 1.9,
+   "market_sample_size": 152,
    "drop": 4900,
    "drop_pct": 1.4,
-   "days_listed": 24,
+   "days_listed": 25,
    "price_changes": 1,
    "last_price_change": "2026-12-11T21:59:33+00:00",
    "first_price": 344900,
@@ -3273,7 +3416,7 @@
    "mileage_km": 74450,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3295,12 +3438,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 293979,
-   "discount_pct": 1.7,
-   "market_sample_size": 153,
+   "expected": 294252,
+   "discount_pct": 1.8,
+   "market_sample_size": 152,
    "drop": 6000,
    "drop_pct": 2.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 2,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 294990,
@@ -3331,7 +3474,7 @@
    "mileage_km": 26630,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3353,12 +3496,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 343799,
-   "discount_pct": 1.7,
-   "market_sample_size": 153,
+   "expected": 344082,
+   "discount_pct": 1.8,
+   "market_sample_size": 152,
    "drop": 5000,
    "drop_pct": 1.5,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 2,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 342990,
@@ -3389,7 +3532,7 @@
    "mileage_km": 59840,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3411,12 +3554,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 375602,
+   "expected": 375535,
    "discount_pct": 1.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369900,
@@ -3431,56 +3574,6 @@
   },
   {
    "source": "wayke",
-   "source_id": "7f2b24f7-45f5-442d-850f-02368af2d2a2",
-   "url": "https://www.wayke.se/objekt/7f2b24f7-45f5-442d-850f-02368af2d2a2",
-   "title": "Volkswagen ID.4 Pro Performance",
-   "price": 364900,
-   "year": 2024,
-   "mileage_km": 51450,
-   "location": "Växjö",
-   "first_seen": "2026-12-14T22:42:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/7f2b24f7-45f5-442d-850f-02368af2d2a2"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "7f2b24f7-45f5-442d-850f-02368af2d2a2",
-     "url": "https://www.wayke.se/objekt/7f2b24f7-45f5-442d-850f-02368af2d2a2"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 370349,
-   "discount_pct": 1.5,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 17,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 364900,
-   "distance_km": 180.3,
-   "history": [
-    {
-     "ts": "2026-12-14T22:42:52+00:00",
-     "price": 364900
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
    "source_id": "871f0a65-a912-469e-9454-2ac9e57ee6b5",
    "url": "https://www.wayke.se/objekt/871f0a65-a912-469e-9454-2ac9e57ee6b5",
    "title": "Volkswagen ID.5 Pro Performance",
@@ -3489,7 +3582,7 @@
    "mileage_km": 36130,
    "location": "Stenungsund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3511,12 +3604,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 365127,
+   "expected": 365280,
    "discount_pct": 1.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359800,
@@ -3531,6 +3624,56 @@
   },
   {
    "source": "wayke",
+   "source_id": "7f2b24f7-45f5-442d-850f-02368af2d2a2",
+   "url": "https://www.wayke.se/objekt/7f2b24f7-45f5-442d-850f-02368af2d2a2",
+   "title": "Volkswagen ID.4 Pro Performance",
+   "price": 364900,
+   "year": 2024,
+   "mileage_km": 51450,
+   "location": "Växjö",
+   "first_seen": "2026-12-14T22:42:52+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/7f2b24f7-45f5-442d-850f-02368af2d2a2"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "7f2b24f7-45f5-442d-850f-02368af2d2a2",
+     "url": "https://www.wayke.se/objekt/7f2b24f7-45f5-442d-850f-02368af2d2a2"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": null,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": false,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 370202,
+   "discount_pct": 1.4,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 18,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 364900,
+   "distance_km": 180.3,
+   "history": [
+    {
+     "ts": "2026-12-14T22:42:52+00:00",
+     "price": 364900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "304a5576-564f-4646-9b12-44d3f033afe9",
    "url": "https://www.wayke.se/objekt/304a5576-564f-4646-9b12-44d3f033afe9",
    "title": "Volkswagen ID.4 Pro Performance",
@@ -3539,7 +3682,7 @@
    "mileage_km": 45200,
    "location": "Hörby",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3561,12 +3704,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 374141,
-   "discount_pct": 1.4,
-   "market_sample_size": 153,
+   "expected": 374017,
+   "discount_pct": 1.3,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369000,
@@ -3589,7 +3732,7 @@
    "mileage_km": 79000,
    "location": "Lessebo",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3611,12 +3754,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 384782,
-   "discount_pct": 1.4,
-   "market_sample_size": 153,
+   "expected": 384474,
+   "discount_pct": 1.3,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379500,
@@ -3639,7 +3782,7 @@
    "mileage_km": 36480,
    "location": "Göteborg",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3661,12 +3804,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 389776,
+   "expected": 389797,
    "discount_pct": 1.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 384800,
@@ -3689,7 +3832,7 @@
    "mileage_km": 56000,
    "location": "Enköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3711,12 +3854,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 383857,
-   "discount_pct": 1.3,
-   "market_sample_size": 153,
+   "expected": 383656,
+   "discount_pct": 1.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379000,
@@ -3725,56 +3868,6 @@
     {
      "ts": "2026-12-06T19:19:48+00:00",
      "price": 379000
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
-   "source_id": "328be32d-8a35-4fd6-a88d-ae01234acec0",
-   "url": "https://www.wayke.se/objekt/328be32d-8a35-4fd6-a88d-ae01234acec0",
-   "title": "Volkswagen ID.4 GTX",
-   "price": 379700,
-   "year": 2023,
-   "mileage_km": 44710,
-   "location": "Järfälla",
-   "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/328be32d-8a35-4fd6-a88d-ae01234acec0"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "328be32d-8a35-4fd6-a88d-ae01234acec0",
-     "url": "https://www.wayke.se/objekt/328be32d-8a35-4fd6-a88d-ae01234acec0"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "GTX",
-   "battery_kwh": 77,
-   "has_heat_pump": true,
-   "has_all_wheel_drive": true,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 384420,
-   "discount_pct": 1.2,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 13,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 379700,
-   "distance_km": 512.6,
-   "history": [
-    {
-     "ts": "2026-12-18T18:37:52+00:00",
-     "price": 379700
     }
    ],
    "analysis": null
@@ -3789,7 +3882,7 @@
    "mileage_km": 21230,
    "location": "TÄBY",
    "first_seen": "2026-12-29T01:06:24+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3818,12 +3911,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 374167,
-   "discount_pct": 1.1,
-   "market_sample_size": 153,
+   "expected": 374376,
+   "discount_pct": 1.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369900,
@@ -3841,6 +3934,56 @@
    "analysis": null
   },
   {
+   "source": "wayke",
+   "source_id": "328be32d-8a35-4fd6-a88d-ae01234acec0",
+   "url": "https://www.wayke.se/objekt/328be32d-8a35-4fd6-a88d-ae01234acec0",
+   "title": "Volkswagen ID.4 GTX",
+   "price": 379700,
+   "year": 2023,
+   "mileage_km": 44710,
+   "location": "Järfälla",
+   "first_seen": "2026-12-18T18:37:52+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/328be32d-8a35-4fd6-a88d-ae01234acec0"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "328be32d-8a35-4fd6-a88d-ae01234acec0",
+     "url": "https://www.wayke.se/objekt/328be32d-8a35-4fd6-a88d-ae01234acec0"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "GTX",
+   "battery_kwh": 77,
+   "has_heat_pump": true,
+   "has_all_wheel_drive": true,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 384187,
+   "discount_pct": 1.2,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 14,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 379700,
+   "distance_km": 512.6,
+   "history": [
+    {
+     "ts": "2026-12-18T18:37:52+00:00",
+     "price": 379700
+    }
+   ],
+   "analysis": null
+  },
+  {
    "source": "blocket",
    "source_id": "29290693",
    "url": "https://www.blocket.se/mobility/item/29290693",
@@ -3850,7 +3993,7 @@
    "mileage_km": 52000,
    "location": "Nyköping ∙ Bilia Nyköping Volkswagen (Företag)",
    "first_seen": "2026-12-30T22:47:10+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -3872,12 +4015,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 328405,
-   "discount_pct": 1.1,
-   "market_sample_size": 153,
+   "expected": 328594,
+   "discount_pct": 1.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 324800,
@@ -3900,7 +4043,7 @@
    "mileage_km": 52000,
    "location": "Nyköping",
    "first_seen": "2026-12-30T22:47:47+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -3922,12 +4065,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 328405,
-   "discount_pct": 1.1,
-   "market_sample_size": 153,
+   "expected": 328594,
+   "discount_pct": 1.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 1,
+   "days_listed": 2,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 324800,
@@ -3950,7 +4093,7 @@
    "mileage_km": 79560,
    "location": "Sigtuna",
    "first_seen": "2026-12-29T13:33:20+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -3979,12 +4122,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 363637,
-   "discount_pct": 1.1,
-   "market_sample_size": 153,
+   "expected": 363496,
+   "discount_pct": 1.0,
+   "market_sample_size": 152,
    "drop": 9100,
    "drop_pct": 2.5,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-29T13:33:20+00:00",
    "first_price": 368800,
@@ -4015,7 +4158,7 @@
    "mileage_km": 56730,
    "location": "Karlskrona",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4037,12 +4180,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 383776,
+   "expected": 383795,
    "discount_pct": 1.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379800,
@@ -4065,7 +4208,7 @@
    "mileage_km": 56850,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4087,12 +4230,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 383704,
+   "expected": 383722,
    "discount_pct": 1.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379800,
@@ -4115,7 +4258,7 @@
    "mileage_km": 64940,
    "location": "Lidköping ∙ BegBil (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -4137,12 +4280,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 341359,
+   "expected": 341330,
    "discount_pct": 1.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 500,
    "drop_pct": 0.1,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:20+00:00",
    "first_price": 338400,
@@ -4169,7 +4312,7 @@
    "mileage_km": 53990,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4191,12 +4334,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 348003,
+   "expected": 348015,
    "discount_pct": 0.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 15000,
    "drop_pct": 4.2,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-09T18:59:59+00:00",
    "first_price": 359900,
@@ -4223,7 +4366,7 @@
    "mileage_km": 53990,
    "location": "Jönköping ∙ Atteviks Bil AB - Jönköping - John Bauersgatan 1 (Företag)",
    "first_seen": "2026-12-29T22:43:39+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -4245,12 +4388,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 348003,
+   "expected": 348015,
    "discount_pct": 0.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 2,
+   "days_listed": 3,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 344900,
@@ -4273,7 +4416,7 @@
    "mileage_km": 46140,
    "location": "Sundsvall",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4295,12 +4438,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 352766,
-   "discount_pct": 0.8,
-   "market_sample_size": 153,
+   "expected": 352808,
+   "discount_pct": 0.9,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349800,
@@ -4323,7 +4466,7 @@
    "mileage_km": 78300,
    "location": "Varberg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4345,12 +4488,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 352310,
+   "expected": 352236,
    "discount_pct": 0.7,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349700,
@@ -4373,7 +4516,7 @@
    "mileage_km": 64630,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4395,12 +4538,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 341547,
-   "discount_pct": 0.5,
-   "market_sample_size": 153,
+   "expected": 341519,
+   "discount_pct": 0.4,
+   "market_sample_size": 152,
    "drop": 6000,
    "drop_pct": 1.7,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 2,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 345990,
@@ -4431,7 +4574,7 @@
    "mileage_km": 50220,
    "location": "Kista",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4453,12 +4596,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 381439,
+   "expected": 381408,
    "discount_pct": 0.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 10000,
    "drop_pct": 2.6,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-14T22:42:52+00:00",
    "first_price": 389900,
@@ -4485,7 +4628,7 @@
    "mileage_km": 66800,
    "location": "Växjö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4507,12 +4650,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 371379,
+   "expected": 371286,
    "discount_pct": 0.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369900,
@@ -4535,7 +4678,7 @@
    "mileage_km": 53680,
    "location": "Stockholm",
    "first_seen": "2026-12-28T14:19:46+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -4564,12 +4707,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 348191,
+   "expected": 348204,
    "discount_pct": 0.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 3,
+   "days_listed": 4,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 346990,
@@ -4596,7 +4739,7 @@
    "mileage_km": 67830,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4618,12 +4761,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 349949,
+   "expected": 350021,
    "discount_pct": 0.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 348900,
@@ -4646,7 +4789,7 @@
    "mileage_km": 69850,
    "location": "Östersund",
    "first_seen": "2026-12-21T13:00:35+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4668,9 +4811,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 369528,
+   "expected": 369424,
    "discount_pct": 0.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 11100,
    "drop_pct": 2.9,
    "days_listed": 11,
@@ -4700,7 +4843,7 @@
    "mileage_km": 68930,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4722,12 +4865,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 355207,
+   "expected": 355126,
    "discount_pct": 0.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 354800,
@@ -4750,7 +4893,7 @@
    "mileage_km": 70500,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4772,12 +4915,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 369134,
+   "expected": 369027,
    "discount_pct": 0.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 30200,
    "drop_pct": 7.6,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-29T22:44:15+00:00",
    "first_price": 399000,
@@ -4804,7 +4947,7 @@
    "mileage_km": 31240,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4826,12 +4969,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 399243,
+   "expected": 399357,
    "discount_pct": -0.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399800,
@@ -4854,7 +4997,7 @@
    "mileage_km": 12950,
    "location": "TÄBY",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4876,12 +5019,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 379191,
-   "discount_pct": -0.2,
-   "market_sample_size": 153,
+   "expected": 379431,
+   "discount_pct": -0.1,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -4904,7 +5047,7 @@
    "mileage_km": 70140,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4926,12 +5069,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 375278,
-   "discount_pct": -0.2,
-   "market_sample_size": 153,
+   "expected": 375023,
+   "discount_pct": -0.3,
+   "market_sample_size": 152,
    "drop": 20000,
    "drop_pct": 5.1,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 2,
    "last_price_change": "2026-12-21T13:00:35+00:00",
    "first_price": 395990,
@@ -4962,7 +5105,7 @@
    "mileage_km": 47980,
    "location": "Stockholm",
    "first_seen": "2026-12-11T22:00:02+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -4984,12 +5127,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 351649,
+   "expected": 351684,
    "discount_pct": -0.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 13000,
    "drop_pct": 3.6,
-   "days_listed": 20,
+   "days_listed": 21,
    "price_changes": 3,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 365990,
@@ -5024,7 +5167,7 @@
    "mileage_km": 77900,
    "location": "Jönköping",
    "first_seen": "2026-12-29T01:06:24+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5053,9 +5196,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 343477,
-   "discount_pct": -0.4,
-   "market_sample_size": 153,
+   "expected": 343289,
+   "discount_pct": -0.5,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -5085,7 +5228,7 @@
    "mileage_km": 59920,
    "location": "Västerås",
    "first_seen": "2026-12-09T02:39:05+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5114,9 +5257,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 396358,
-   "discount_pct": -0.9,
-   "market_sample_size": 153,
+   "expected": 396122,
+   "discount_pct": -1.0,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 23,
@@ -5138,60 +5281,6 @@
   },
   {
    "source": "wayke",
-   "source_id": "80488550-2fdc-44c6-b986-9274809238f6",
-   "url": "https://www.wayke.se/objekt/80488550-2fdc-44c6-b986-9274809238f6",
-   "title": "Volkswagen ID.4 GTX",
-   "price": 368800,
-   "year": 2023,
-   "mileage_km": 76220,
-   "location": "Sundsvall",
-   "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/80488550-2fdc-44c6-b986-9274809238f6"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "80488550-2fdc-44c6-b986-9274809238f6",
-     "url": "https://www.wayke.se/objekt/80488550-2fdc-44c6-b986-9274809238f6"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "GTX",
-   "battery_kwh": 77,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": true,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 365302,
-   "discount_pct": -1.0,
-   "market_sample_size": 153,
-   "drop": 30200,
-   "drop_pct": 7.6,
-   "days_listed": 25,
-   "price_changes": 1,
-   "last_price_change": "2026-12-29T22:44:15+00:00",
-   "first_price": 399000,
-   "distance_km": 793.3,
-   "history": [
-    {
-     "ts": "2026-12-06T19:19:48+00:00",
-     "price": 399000
-    },
-    {
-     "ts": "2026-12-29T22:44:15+00:00",
-     "price": 368800
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
    "source_id": "4ef7307d-56f2-4b10-ac40-1200dc9280dc",
    "url": "https://www.wayke.se/objekt/4ef7307d-56f2-4b10-ac40-1200dc9280dc",
    "title": "Volkswagen ID.4 GTX",
@@ -5200,7 +5289,7 @@
    "mileage_km": 75430,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5222,12 +5311,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 366143,
+   "expected": 366018,
    "discount_pct": -1.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369800,
@@ -5242,6 +5331,60 @@
   },
   {
    "source": "wayke",
+   "source_id": "80488550-2fdc-44c6-b986-9274809238f6",
+   "url": "https://www.wayke.se/objekt/80488550-2fdc-44c6-b986-9274809238f6",
+   "title": "Volkswagen ID.4 GTX",
+   "price": 368800,
+   "year": 2023,
+   "mileage_km": 76220,
+   "location": "Sundsvall",
+   "first_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/80488550-2fdc-44c6-b986-9274809238f6"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "80488550-2fdc-44c6-b986-9274809238f6",
+     "url": "https://www.wayke.se/objekt/80488550-2fdc-44c6-b986-9274809238f6"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "GTX",
+   "battery_kwh": 77,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": true,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 364950,
+   "discount_pct": -1.1,
+   "market_sample_size": 152,
+   "drop": 30200,
+   "drop_pct": 7.6,
+   "days_listed": 26,
+   "price_changes": 1,
+   "last_price_change": "2026-12-29T22:44:15+00:00",
+   "first_price": 399000,
+   "distance_km": 793.3,
+   "history": [
+    {
+     "ts": "2026-12-06T19:19:48+00:00",
+     "price": 399000
+    },
+    {
+     "ts": "2026-12-29T22:44:15+00:00",
+     "price": 368800
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "6b673b28-6639-46d2-85ca-d738838d7e70",
    "url": "https://www.wayke.se/objekt/6b673b28-6639-46d2-85ca-d738838d7e70",
    "title": "Volkswagen ID.4 Pro Performance 4M",
@@ -5250,7 +5393,7 @@
    "mileage_km": 65610,
    "location": "Täby",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5272,12 +5415,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 360009,
+   "expected": 359983,
    "discount_pct": -1.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 363900,
@@ -5300,7 +5443,7 @@
    "mileage_km": 69300,
    "location": "Arlandastad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5322,12 +5465,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 349057,
+   "expected": 349124,
    "discount_pct": -1.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 19000,
    "drop_pct": 5.1,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 3,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 372000,
@@ -5362,7 +5505,7 @@
    "mileage_km": 37900,
    "location": "Örebro",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5384,12 +5527,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 395202,
-   "discount_pct": -1.2,
-   "market_sample_size": 153,
+   "expected": 395291,
+   "discount_pct": -1.1,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399800,
@@ -5412,7 +5555,7 @@
    "mileage_km": 43040,
    "location": "Haninge",
    "first_seen": "2026-12-09T02:39:35+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5434,9 +5577,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 354647,
+   "expected": 354700,
    "discount_pct": -1.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 23,
@@ -5462,7 +5605,7 @@
    "mileage_km": 67070,
    "location": "Halmstad",
    "first_seen": "2026-12-27T11:50:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5484,9 +5627,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 350410,
-   "discount_pct": -1.3,
-   "market_sample_size": 153,
+   "expected": 350485,
+   "discount_pct": -1.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 5,
@@ -5512,7 +5655,7 @@
    "mileage_km": 57900,
    "location": "Åkersberga ∙ Aftén Bil VW Åkersberga Begagnat (Företag)",
    "first_seen": "2026-12-06T15:36:39+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -5534,12 +5677,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 345269,
-   "discount_pct": -1.3,
-   "market_sample_size": 153,
+   "expected": 345043,
+   "discount_pct": -1.4,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349900,
@@ -5562,7 +5705,7 @@
    "mileage_km": 40680,
    "location": "Sundsvall",
    "first_seen": "2026-12-22T12:43:44+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5584,9 +5727,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 314107,
-   "discount_pct": -1.6,
-   "market_sample_size": 153,
+   "expected": 314284,
+   "discount_pct": -1.5,
+   "market_sample_size": 152,
    "drop": -9100,
    "drop_pct": -2.9,
    "days_listed": 10,
@@ -5607,64 +5750,6 @@
    "analysis": null
   },
   {
-   "source": "wayke",
-   "source_id": "fe3800a9-087e-49e0-a107-f6f30821e0a7",
-   "url": "https://www.wayke.se/objekt/fe3800a9-087e-49e0-a107-f6f30821e0a7",
-   "title": "Volkswagen ID.4 Pro Performance",
-   "price": 339900,
-   "year": 2023,
-   "mileage_km": 76330,
-   "location": "Kista",
-   "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/fe3800a9-087e-49e0-a107-f6f30821e0a7"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "fe3800a9-087e-49e0-a107-f6f30821e0a7",
-     "url": "https://www.wayke.se/objekt/fe3800a9-087e-49e0-a107-f6f30821e0a7"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 334448,
-   "discount_pct": -1.6,
-   "market_sample_size": 153,
-   "drop": 10000,
-   "drop_pct": 2.9,
-   "days_listed": 25,
-   "price_changes": 2,
-   "last_price_change": "2026-12-14T22:42:52+00:00",
-   "first_price": 349900,
-   "distance_km": 514.9,
-   "history": [
-    {
-     "ts": "2026-12-06T19:17:12+00:00",
-     "price": 349900
-    },
-    {
-     "ts": "2026-12-09T02:39:35+00:00",
-     "price": 344900
-    },
-    {
-     "ts": "2026-12-14T22:42:52+00:00",
-     "price": 339900
-    }
-   ],
-   "analysis": null
-  },
-  {
    "source": "blocket",
    "source_id": "28831102",
    "url": "https://www.wayke.se/objekt/83332d8d-63df-4270-a56c-6f6494c7f259",
@@ -5674,7 +5759,7 @@
    "mileage_km": 74610,
    "location": "Sigtuna",
    "first_seen": "2026-12-07T17:01:21+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -5703,12 +5788,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 293882,
-   "discount_pct": -1.6,
-   "market_sample_size": 153,
+   "expected": 294155,
+   "discount_pct": -1.5,
+   "market_sample_size": 152,
    "drop": 1100,
    "drop_pct": 0.4,
-   "days_listed": 24,
+   "days_listed": 25,
    "price_changes": 1,
    "last_price_change": "2026-12-29T13:33:20+00:00",
    "first_price": 299800,
@@ -5735,6 +5820,64 @@
   },
   {
    "source": "wayke",
+   "source_id": "fe3800a9-087e-49e0-a107-f6f30821e0a7",
+   "url": "https://www.wayke.se/objekt/fe3800a9-087e-49e0-a107-f6f30821e0a7",
+   "title": "Volkswagen ID.4 Pro Performance",
+   "price": 339900,
+   "year": 2023,
+   "mileage_km": 76330,
+   "location": "Kista",
+   "first_seen": "2026-12-06T19:17:12+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/fe3800a9-087e-49e0-a107-f6f30821e0a7"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "fe3800a9-087e-49e0-a107-f6f30821e0a7",
+     "url": "https://www.wayke.se/objekt/fe3800a9-087e-49e0-a107-f6f30821e0a7"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": null,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": false,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 334376,
+   "discount_pct": -1.7,
+   "market_sample_size": 152,
+   "drop": 10000,
+   "drop_pct": 2.9,
+   "days_listed": 26,
+   "price_changes": 2,
+   "last_price_change": "2026-12-14T22:42:52+00:00",
+   "first_price": 349900,
+   "distance_km": 514.9,
+   "history": [
+    {
+     "ts": "2026-12-06T19:17:12+00:00",
+     "price": 349900
+    },
+    {
+     "ts": "2026-12-09T02:39:35+00:00",
+     "price": 344900
+    },
+    {
+     "ts": "2026-12-14T22:42:52+00:00",
+     "price": 339900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "01a20cdf-2002-72d6-8184-9df42582b158",
    "url": "https://www.wayke.se/objekt/01a20cdf-2002-72d6-8184-9df42582b158",
    "title": "Volkswagen ID.4 Pro Performance",
@@ -5743,7 +5886,7 @@
    "mileage_km": 76410,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5765,12 +5908,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 334399,
-   "discount_pct": -1.6,
-   "market_sample_size": 153,
+   "expected": 334328,
+   "discount_pct": -1.7,
+   "market_sample_size": 152,
    "drop": -900,
    "drop_pct": -0.3,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:52+00:00",
    "first_price": 339000,
@@ -5797,7 +5940,7 @@
    "mileage_km": 56820,
    "location": "Östersund",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5819,12 +5962,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 362555,
+   "expected": 362519,
    "discount_pct": -1.8,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 368900,
@@ -5847,7 +5990,7 @@
    "mileage_km": 78540,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5869,12 +6012,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 333107,
+   "expected": 333027,
    "discount_pct": -1.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 10400,
    "drop_pct": 3.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-23T21:57:22+00:00",
    "first_price": 349900,
@@ -5901,7 +6044,7 @@
    "mileage_km": 49200,
    "location": "Borlänge",
    "first_seen": "2026-12-09T18:59:59+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5923,12 +6066,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 382058,
+   "expected": 382031,
    "discount_pct": -2.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 22,
+   "days_listed": 23,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -5943,6 +6086,56 @@
   },
   {
    "source": "wayke",
+   "source_id": "b6370d5c-f86b-4274-9f8f-a1bf7e50ece1",
+   "url": "https://www.wayke.se/objekt/b6370d5c-f86b-4274-9f8f-a1bf7e50ece1",
+   "title": "Volkswagen ID.4 Pro Performance",
+   "price": 359900,
+   "year": 2023,
+   "mileage_km": 46920,
+   "location": "Trelleborg",
+   "first_seen": "2026-12-08T06:44:05+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/b6370d5c-f86b-4274-9f8f-a1bf7e50ece1"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "b6370d5c-f86b-4274-9f8f-a1bf7e50ece1",
+     "url": "https://www.wayke.se/objekt/b6370d5c-f86b-4274-9f8f-a1bf7e50ece1"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": null,
+   "has_heat_pump": true,
+   "has_all_wheel_drive": false,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 352331,
+   "discount_pct": -2.1,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 24,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 359900,
+   "distance_km": 27.0,
+   "history": [
+    {
+     "ts": "2026-12-08T06:44:05+00:00",
+     "price": 359900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "5cdd64d3-b04c-4daa-87e3-c1b89f1a9548",
    "url": "https://www.wayke.se/objekt/5cdd64d3-b04c-4daa-87e3-c1b89f1a9548",
    "title": "Volkswagen ID.4 Pro Performance",
@@ -5951,7 +6144,7 @@
    "mileage_km": 79090,
    "location": "TÄBY",
    "first_seen": "2026-12-11T22:00:02+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -5973,12 +6166,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 332773,
-   "discount_pct": -2.1,
-   "market_sample_size": 153,
+   "expected": 332691,
+   "discount_pct": -2.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 20,
+   "days_listed": 21,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 339900,
@@ -6001,7 +6194,7 @@
    "mileage_km": 65050,
    "location": "Växjö",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6023,12 +6216,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 362097,
+   "expected": 361899,
    "discount_pct": -2.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 369900,
@@ -6043,106 +6236,6 @@
   },
   {
    "source": "wayke",
-   "source_id": "b6370d5c-f86b-4274-9f8f-a1bf7e50ece1",
-   "url": "https://www.wayke.se/objekt/b6370d5c-f86b-4274-9f8f-a1bf7e50ece1",
-   "title": "Volkswagen ID.4 Pro Performance",
-   "price": 359900,
-   "year": 2023,
-   "mileage_km": 46920,
-   "location": "Trelleborg",
-   "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/b6370d5c-f86b-4274-9f8f-a1bf7e50ece1"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "b6370d5c-f86b-4274-9f8f-a1bf7e50ece1",
-     "url": "https://www.wayke.se/objekt/b6370d5c-f86b-4274-9f8f-a1bf7e50ece1"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": true,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 352293,
-   "discount_pct": -2.2,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 24,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 359900,
-   "distance_km": 27.0,
-   "history": [
-    {
-     "ts": "2026-12-08T06:44:05+00:00",
-     "price": 359900
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
-   "source_id": "313173d3-cd09-4fa8-8719-58b252c5ffe0",
-   "url": "https://www.wayke.se/objekt/313173d3-cd09-4fa8-8719-58b252c5ffe0",
-   "title": "Volkswagen ID.4 GTX",
-   "price": 399800,
-   "year": 2024,
-   "mileage_km": 68610,
-   "location": "Skogås",
-   "first_seen": "2026-12-21T23:36:20+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/313173d3-cd09-4fa8-8719-58b252c5ffe0"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "313173d3-cd09-4fa8-8719-58b252c5ffe0",
-     "url": "https://www.wayke.se/objekt/313173d3-cd09-4fa8-8719-58b252c5ffe0"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "GTX",
-   "battery_kwh": null,
-   "has_heat_pump": true,
-   "has_all_wheel_drive": true,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 391086,
-   "discount_pct": -2.2,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 10,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 399800,
-   "distance_km": 506.3,
-   "history": [
-    {
-     "ts": "2026-12-21T23:36:20+00:00",
-     "price": 399800
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
    "source_id": "d394bc32-39e0-4b79-ab1a-dc610c55391b",
    "url": "https://www.wayke.se/objekt/d394bc32-39e0-4b79-ab1a-dc610c55391b",
    "title": "Volkswagen ID.5 Pro Performance",
@@ -6151,7 +6244,7 @@
    "mileage_km": 66000,
    "location": "Kristianstad",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6173,12 +6266,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 347003,
+   "expected": 347044,
    "discount_pct": -2.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 354900,
@@ -6193,6 +6286,56 @@
   },
   {
    "source": "wayke",
+   "source_id": "313173d3-cd09-4fa8-8719-58b252c5ffe0",
+   "url": "https://www.wayke.se/objekt/313173d3-cd09-4fa8-8719-58b252c5ffe0",
+   "title": "Volkswagen ID.4 GTX",
+   "price": 399800,
+   "year": 2024,
+   "mileage_km": 68610,
+   "location": "Skogås",
+   "first_seen": "2026-12-21T23:36:20+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/313173d3-cd09-4fa8-8719-58b252c5ffe0"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "313173d3-cd09-4fa8-8719-58b252c5ffe0",
+     "url": "https://www.wayke.se/objekt/313173d3-cd09-4fa8-8719-58b252c5ffe0"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "GTX",
+   "battery_kwh": null,
+   "has_heat_pump": true,
+   "has_all_wheel_drive": true,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 390817,
+   "discount_pct": -2.3,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 10,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 399800,
+   "distance_km": 506.3,
+   "history": [
+    {
+     "ts": "2026-12-21T23:36:20+00:00",
+     "price": 399800
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "1057703b-3fcf-4a66-b11c-d41fbcc5732d",
    "url": "https://www.wayke.se/objekt/1057703b-3fcf-4a66-b11c-d41fbcc5732d",
    "title": "Volkswagen ID.4 GTX",
@@ -6201,7 +6344,7 @@
    "mileage_km": 51390,
    "location": "Göteborg",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6223,12 +6366,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 380729,
+   "expected": 380694,
    "discount_pct": -2.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -6251,7 +6394,7 @@
    "mileage_km": 67090,
    "location": "Segeltorp",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6273,12 +6416,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 370841,
-   "discount_pct": -2.4,
-   "market_sample_size": 153,
+   "expected": 370524,
+   "discount_pct": -2.5,
+   "market_sample_size": 152,
    "drop": 15000,
    "drop_pct": 3.8,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:52+00:00",
    "first_price": 394900,
@@ -6305,7 +6448,7 @@
    "mileage_km": 51500,
    "location": "Uppsala",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6327,12 +6470,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 380301,
-   "discount_pct": -2.5,
-   "market_sample_size": 153,
+   "expected": 380042,
+   "discount_pct": -2.6,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -6355,7 +6498,7 @@
    "mileage_km": 77260,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6377,12 +6520,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 350515,
+   "expected": 350626,
    "discount_pct": -2.6,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 5000,
    "drop_pct": 1.4,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:52+00:00",
    "first_price": 364800,
@@ -6400,60 +6543,6 @@
    "analysis": null
   },
   {
-   "source": "blocket",
-   "source_id": "27971698",
-   "url": "https://www.blocket.se/mobility/item/27971698",
-   "title": "Volkswagen ID.4 GTX",
-   "price": 399900,
-   "year": 2024,
-   "mileage_km": 70970,
-   "location": "Alvesta ∙ Bilförmedling i Kronoberg AB (Företag)",
-   "first_seen": "2026-12-07T17:01:21+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
-   "sources": [
-    "blocket"
-   ],
-   "listing_urls": [
-    "https://www.blocket.se/mobility/item/27971698"
-   ],
-   "source_records": [
-    {
-     "source": "blocket",
-     "source_id": "27971698",
-     "url": "https://www.blocket.se/mobility/item/27971698"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "GTX",
-   "battery_kwh": 77,
-   "has_heat_pump": true,
-   "has_all_wheel_drive": true,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 389292,
-   "discount_pct": -2.7,
-   "market_sample_size": 153,
-   "drop": -10000,
-   "drop_pct": -2.6,
-   "days_listed": 24,
-   "price_changes": 1,
-   "last_price_change": "2026-12-23T21:56:45+00:00",
-   "first_price": 389900,
-   "distance_km": 172.6,
-   "history": [
-    {
-     "ts": "2026-12-07T17:01:21+00:00",
-     "price": 389900
-    },
-    {
-     "ts": "2026-12-23T21:56:45+00:00",
-     "price": 399900
-    }
-   ],
-   "analysis": null
-  },
-  {
    "source": "wayke",
    "source_id": "b70a0826-4535-4ffc-a401-58291cf43446",
    "url": "https://www.wayke.se/objekt/b70a0826-4535-4ffc-a401-58291cf43446",
@@ -6463,7 +6552,7 @@
    "mileage_km": 62150,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6485,12 +6574,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 301442,
-   "discount_pct": -2.7,
-   "market_sample_size": 153,
+   "expected": 301762,
+   "discount_pct": -2.6,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 309700,
@@ -6513,7 +6602,7 @@
    "mileage_km": 78790,
    "location": "Strängnäs",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6535,12 +6624,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 349586,
+   "expected": 349692,
    "discount_pct": -2.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 359800,
@@ -6563,7 +6652,7 @@
    "mileage_km": 79770,
    "location": "Strängnäs",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6585,12 +6674,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 290751,
-   "discount_pct": -3.1,
-   "market_sample_size": 153,
+   "expected": 291005,
+   "discount_pct": -3.0,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 299700,
@@ -6613,7 +6702,7 @@
    "mileage_km": 49930,
    "location": "Stockholm",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6635,12 +6724,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 360448,
+   "expected": 360364,
    "discount_pct": -3.2,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 12000,
    "drop_pct": 3.1,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 2,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 383990,
@@ -6671,7 +6760,7 @@
    "mileage_km": 53210,
    "location": "Stockholm",
    "first_seen": "2026-12-22T23:01:40+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6693,9 +6782,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 348476,
+   "expected": 348491,
    "discount_pct": -3.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 9,
@@ -6721,7 +6810,7 @@
    "mileage_km": 69960,
    "location": "Värmdö",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6743,12 +6832,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 338313,
+   "expected": 338265,
    "discount_pct": -3.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349900,
@@ -6757,6 +6846,64 @@
     {
      "ts": "2026-12-06T19:17:12+00:00",
      "price": 349900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
+   "source_id": "8ba21ec2-f327-4076-9833-40ad89d63c6e",
+   "url": "https://www.wayke.se/objekt/8ba21ec2-f327-4076-9833-40ad89d63c6e",
+   "title": "Volkswagen ID.4 Pro Performance 4M",
+   "price": 370990,
+   "year": 2023,
+   "mileage_km": 68360,
+   "location": "Stockholm",
+   "first_seen": "2026-12-06T19:19:48+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/8ba21ec2-f327-4076-9833-40ad89d63c6e"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "8ba21ec2-f327-4076-9833-40ad89d63c6e",
+     "url": "https://www.wayke.se/objekt/8ba21ec2-f327-4076-9833-40ad89d63c6e"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": null,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": true,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 358305,
+   "discount_pct": -3.5,
+   "market_sample_size": 152,
+   "drop": 12000,
+   "drop_pct": 3.1,
+   "days_listed": 26,
+   "price_changes": 2,
+   "last_price_change": "2026-12-21T13:00:35+00:00",
+   "first_price": 382990,
+   "distance_km": 512.5,
+   "history": [
+    {
+     "ts": "2026-12-06T19:19:48+00:00",
+     "price": 382990
+    },
+    {
+     "ts": "2026-12-09T02:39:35+00:00",
+     "price": 376990
+    },
+    {
+     "ts": "2026-12-21T13:00:35+00:00",
+     "price": 370990
     }
    ],
    "analysis": null
@@ -6771,7 +6918,7 @@
    "mileage_km": 57090,
    "location": "Stockholm",
    "first_seen": "2026-12-28T14:19:46+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -6800,12 +6947,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 376909,
+   "expected": 376629,
    "discount_pct": -3.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 3,
+   "days_listed": 4,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389990,
@@ -6832,7 +6979,7 @@
    "mileage_km": 66140,
    "location": "Segeltorp",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6854,12 +7001,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 371780,
-   "discount_pct": -3.5,
-   "market_sample_size": 153,
+   "expected": 371689,
+   "discount_pct": -3.6,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 384900,
@@ -6874,64 +7021,6 @@
   },
   {
    "source": "wayke",
-   "source_id": "8ba21ec2-f327-4076-9833-40ad89d63c6e",
-   "url": "https://www.wayke.se/objekt/8ba21ec2-f327-4076-9833-40ad89d63c6e",
-   "title": "Volkswagen ID.4 Pro Performance 4M",
-   "price": 370990,
-   "year": 2023,
-   "mileage_km": 68360,
-   "location": "Stockholm",
-   "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/8ba21ec2-f327-4076-9833-40ad89d63c6e"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "8ba21ec2-f327-4076-9833-40ad89d63c6e",
-     "url": "https://www.wayke.se/objekt/8ba21ec2-f327-4076-9833-40ad89d63c6e"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": null,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": true,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 358341,
-   "discount_pct": -3.5,
-   "market_sample_size": 153,
-   "drop": 12000,
-   "drop_pct": 3.1,
-   "days_listed": 25,
-   "price_changes": 2,
-   "last_price_change": "2026-12-21T13:00:35+00:00",
-   "first_price": 382990,
-   "distance_km": 512.5,
-   "history": [
-    {
-     "ts": "2026-12-06T19:19:48+00:00",
-     "price": 382990
-    },
-    {
-     "ts": "2026-12-09T02:39:35+00:00",
-     "price": 376990
-    },
-    {
-     "ts": "2026-12-21T13:00:35+00:00",
-     "price": 370990
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
    "source_id": "9c16605d-9781-4617-a4af-c19a3c5d739b",
    "url": "https://www.wayke.se/objekt/9c16605d-9781-4617-a4af-c19a3c5d739b",
    "title": "Volkswagen ID.4 GTX",
@@ -6940,7 +7029,7 @@
    "mileage_km": 76850,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -6962,12 +7051,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 386086,
+   "expected": 385787,
    "discount_pct": -3.6,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399800,
@@ -6990,7 +7079,7 @@
    "mileage_km": 41840,
    "location": "Nässjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7012,12 +7101,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 376180,
-   "discount_pct": -3.6,
-   "market_sample_size": 153,
+   "expected": 376069,
+   "discount_pct": -3.7,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -7040,7 +7129,7 @@
    "mileage_km": 72450,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7062,12 +7151,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 336802,
+   "expected": 336745,
    "discount_pct": -3.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 349800,
@@ -7090,7 +7179,7 @@
    "mileage_km": 78050,
    "location": "Jönköping",
    "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7112,12 +7201,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 384996,
-   "discount_pct": -3.9,
-   "market_sample_size": 153,
+   "expected": 384469,
+   "discount_pct": -4.0,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 13,
+   "days_listed": 14,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399900,
@@ -7140,7 +7229,7 @@
    "mileage_km": 69300,
    "location": "Göteborg",
    "first_seen": "2026-12-28T14:19:46+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7169,12 +7258,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 369862,
-   "discount_pct": -4.0,
-   "market_sample_size": 153,
+   "expected": 369760,
+   "discount_pct": -4.1,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 3,
+   "days_listed": 4,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 384800,
@@ -7201,7 +7290,7 @@
    "mileage_km": 35700,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7223,12 +7312,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 365026,
+   "expected": 364957,
    "discount_pct": -4.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -7251,7 +7340,7 @@
    "mileage_km": 73010,
    "location": "Växjö",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7273,12 +7362,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 373898,
+   "expected": 373856,
    "discount_pct": -4.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": -900,
    "drop_pct": -0.2,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 1,
    "last_price_change": "2026-12-18T18:37:52+00:00",
    "first_price": 389000,
@@ -7305,7 +7394,7 @@
    "mileage_km": 49000,
    "location": "Linköping",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7327,12 +7416,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 382179,
+   "expected": 382153,
    "discount_pct": -4.4,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399000,
@@ -7355,7 +7444,7 @@
    "mileage_km": 56070,
    "location": "Segeltorp",
    "first_seen": "2026-12-11T22:00:02+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7377,12 +7466,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 377528,
-   "discount_pct": -4.6,
-   "market_sample_size": 153,
+   "expected": 377252,
+   "discount_pct": -4.7,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 20,
+   "days_listed": 21,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 394900,
@@ -7405,7 +7494,7 @@
    "mileage_km": 39500,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7427,12 +7516,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 362720,
-   "discount_pct": -4.7,
-   "market_sample_size": 153,
+   "expected": 362638,
+   "discount_pct": -4.8,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -7455,7 +7544,7 @@
    "mileage_km": 49750,
    "location": "Bromma ∙ Din Bil / Volkswagen Bromma - Begagnade bilar (Företag)",
    "first_seen": "2026-12-29T13:33:20+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -7477,9 +7566,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 350575,
+   "expected": 350604,
    "discount_pct": -5.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -7505,7 +7594,7 @@
    "mileage_km": 63530,
    "location": "Stockholm",
    "first_seen": "2026-12-09T18:59:59+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7527,12 +7616,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 373363,
+   "expected": 373283,
    "discount_pct": -5.8,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 22,
+   "days_listed": 23,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 394900,
@@ -7555,7 +7644,7 @@
    "mileage_km": 57000,
    "location": "Kista",
    "first_seen": "2026-12-29T01:06:24+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7584,9 +7673,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 377325,
+   "expected": 377269,
    "discount_pct": -6.0,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -7616,7 +7705,7 @@
    "mileage_km": 79590,
    "location": "Jönköping",
    "first_seen": "2026-12-06T19:19:27+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7645,12 +7734,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 353275,
-   "discount_pct": -6.1,
-   "market_sample_size": 153,
+   "expected": 353022,
+   "discount_pct": -6.2,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 374900,
@@ -7677,7 +7766,7 @@
    "mileage_km": 75280,
    "location": "Göteborg",
    "first_seen": "2026-12-23T21:57:22+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7699,12 +7788,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 355890,
-   "discount_pct": -6.7,
-   "market_sample_size": 153,
+   "expected": 355653,
+   "discount_pct": -6.8,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 8,
+   "days_listed": 9,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -7727,7 +7816,7 @@
    "mileage_km": 60740,
    "location": "Sala",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7749,9 +7838,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 364350,
-   "discount_pct": -6.8,
-   "market_sample_size": 153,
+   "expected": 363945,
+   "discount_pct": -6.9,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 24,
@@ -7777,7 +7866,7 @@
    "mileage_km": 63430,
    "location": "Trelleborg",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7799,9 +7888,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 373424,
+   "expected": 373344,
    "discount_pct": -7.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 24,
@@ -7827,7 +7916,7 @@
    "mileage_km": 64820,
    "location": "Kista",
    "first_seen": "2026-12-08T06:44:05+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7849,9 +7938,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 372580,
-   "discount_pct": -7.3,
-   "market_sample_size": 153,
+   "expected": 372495,
+   "discount_pct": -7.4,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 24,
@@ -7877,7 +7966,7 @@
    "mileage_km": 65680,
    "location": "Stockholm",
    "first_seen": "2026-12-29T13:33:20+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -7906,9 +7995,9 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 371697,
-   "discount_pct": -7.3,
-   "market_sample_size": 153,
+   "expected": 371385,
+   "discount_pct": -7.4,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
    "days_listed": 3,
@@ -7938,7 +8027,7 @@
    "mileage_km": 54600,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -7960,12 +8049,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 353558,
+   "expected": 353419,
    "discount_pct": -7.5,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -7980,56 +8069,6 @@
   },
   {
    "source": "wayke",
-   "source_id": "9e990437-2e6f-48c6-b572-6ba216025952",
-   "url": "https://www.wayke.se/objekt/9e990437-2e6f-48c6-b572-6ba216025952",
-   "title": "Volkswagen ID.4 Pro Performance",
-   "price": 394900,
-   "year": 2024,
-   "mileage_km": 57050,
-   "location": "Strängnäs",
-   "first_seen": "2026-12-18T18:37:52+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
-   "sources": [
-    "wayke"
-   ],
-   "listing_urls": [
-    "https://www.wayke.se/objekt/9e990437-2e6f-48c6-b572-6ba216025952"
-   ],
-   "source_records": [
-    {
-     "source": "wayke",
-     "source_id": "9e990437-2e6f-48c6-b572-6ba216025952",
-     "url": "https://www.wayke.se/objekt/9e990437-2e6f-48c6-b572-6ba216025952"
-    }
-   ],
-   "model_family": "ID.4",
-   "trim": "Pro Performance",
-   "battery_kwh": 77,
-   "has_heat_pump": null,
-   "has_all_wheel_drive": false,
-   "vin": null,
-   "registration": null,
-   "watch": null,
-   "expected": 366589,
-   "discount_pct": -7.7,
-   "market_sample_size": 153,
-   "drop": 0,
-   "drop_pct": 0.0,
-   "days_listed": 13,
-   "price_changes": 0,
-   "last_price_change": null,
-   "first_price": 394900,
-   "distance_km": 483.2,
-   "history": [
-    {
-     "ts": "2026-12-18T18:37:52+00:00",
-     "price": 394900
-    }
-   ],
-   "analysis": null
-  },
-  {
-   "source": "wayke",
    "source_id": "b27f7443-4850-497e-89df-d68fafdff719",
    "url": "https://www.wayke.se/objekt/b27f7443-4850-497e-89df-d68fafdff719",
    "title": "Volkswagen ID.4 GTX",
@@ -8038,7 +8077,7 @@
    "mileage_km": 62930,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8060,12 +8099,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 352560,
-   "discount_pct": -7.7,
-   "market_sample_size": 153,
+   "expected": 352428,
+   "discount_pct": -7.8,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379800,
@@ -8080,6 +8119,56 @@
   },
   {
    "source": "wayke",
+   "source_id": "9e990437-2e6f-48c6-b572-6ba216025952",
+   "url": "https://www.wayke.se/objekt/9e990437-2e6f-48c6-b572-6ba216025952",
+   "title": "Volkswagen ID.4 Pro Performance",
+   "price": 394900,
+   "year": 2024,
+   "mileage_km": 57050,
+   "location": "Strängnäs",
+   "first_seen": "2026-12-18T18:37:52+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
+   "sources": [
+    "wayke"
+   ],
+   "listing_urls": [
+    "https://www.wayke.se/objekt/9e990437-2e6f-48c6-b572-6ba216025952"
+   ],
+   "source_records": [
+    {
+     "source": "wayke",
+     "source_id": "9e990437-2e6f-48c6-b572-6ba216025952",
+     "url": "https://www.wayke.se/objekt/9e990437-2e6f-48c6-b572-6ba216025952"
+    }
+   ],
+   "model_family": "ID.4",
+   "trim": "Pro Performance",
+   "battery_kwh": 77,
+   "has_heat_pump": null,
+   "has_all_wheel_drive": false,
+   "vin": null,
+   "registration": null,
+   "watch": null,
+   "expected": 366198,
+   "discount_pct": -7.8,
+   "market_sample_size": 152,
+   "drop": 0,
+   "drop_pct": 0.0,
+   "days_listed": 14,
+   "price_changes": 0,
+   "last_price_change": null,
+   "first_price": 394900,
+   "distance_km": 483.2,
+   "history": [
+    {
+     "ts": "2026-12-18T18:37:52+00:00",
+     "price": 394900
+    }
+   ],
+   "analysis": null
+  },
+  {
+   "source": "wayke",
    "source_id": "6f2f48e7-c222-4b72-b10f-a0d0c2912e2e",
    "url": "https://www.wayke.se/objekt/6f2f48e7-c222-4b72-b10f-a0d0c2912e2e",
    "title": "Volkswagen ID.4 Pro Performance",
@@ -8088,7 +8177,7 @@
    "mileage_km": 79070,
    "location": "Kungsbacka",
    "first_seen": "2026-12-06T19:17:12+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8110,12 +8199,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 291176,
-   "discount_pct": -8.1,
-   "market_sample_size": 153,
+   "expected": 291432,
+   "discount_pct": -8.0,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 314800,
@@ -8138,7 +8227,7 @@
    "mileage_km": 61110,
    "location": "Stockholm",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8160,12 +8249,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 332860,
-   "discount_pct": -8.5,
-   "market_sample_size": 153,
+   "expected": 332903,
+   "discount_pct": -8.4,
+   "market_sample_size": 152,
    "drop": 6000,
    "drop_pct": 1.6,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 3,
    "last_price_change": "2026-12-28T14:20:24+00:00",
    "first_price": 366990,
@@ -8200,7 +8289,7 @@
    "mileage_km": 63580,
    "location": "Kungälv",
    "first_seen": "2026-12-14T22:42:22+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket",
     "wayke"
@@ -8229,12 +8318,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 358815,
-   "discount_pct": -8.7,
-   "market_sample_size": 153,
+   "expected": 358978,
+   "discount_pct": -8.6,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -8261,7 +8350,7 @@
    "mileage_km": 32710,
    "location": "Halmstad",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8283,12 +8372,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 366840,
+   "expected": 366783,
    "discount_pct": -8.8,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399000,
@@ -8311,7 +8400,7 @@
    "mileage_km": 78000,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8333,12 +8422,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 354240,
+   "expected": 353993,
    "discount_pct": -10.1,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 389900,
@@ -8361,7 +8450,7 @@
    "mileage_km": 76820,
    "location": "Uppsala",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8383,12 +8472,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 344494,
+   "expected": 344533,
    "discount_pct": -10.3,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 379900,
@@ -8411,7 +8500,7 @@
    "mileage_km": 76850,
    "location": null,
    "first_seen": "2026-12-13T19:57:23+00:00",
-   "last_seen": "2027-01-01T13:41:21+00:00",
+   "last_seen": "2027-01-01T22:45:54+00:00",
    "sources": [
     "blocket"
    ],
@@ -8433,12 +8522,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 354937,
-   "discount_pct": -12.6,
-   "market_sample_size": 153,
+   "expected": 354695,
+   "discount_pct": -12.7,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 18,
+   "days_listed": 19,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 399800,
@@ -8461,7 +8550,7 @@
    "mileage_km": 67200,
    "location": "Västerås",
    "first_seen": "2026-12-06T19:19:48+00:00",
-   "last_seen": "2027-01-01T13:41:56+00:00",
+   "last_seen": "2027-01-01T22:46:32+00:00",
    "sources": [
     "wayke"
    ],
@@ -8483,12 +8572,12 @@
    "vin": null,
    "registration": null,
    "watch": null,
-   "expected": 329165,
+   "expected": 329185,
    "discount_pct": -13.9,
-   "market_sample_size": 153,
+   "market_sample_size": 152,
    "drop": 0,
    "drop_pct": 0.0,
-   "days_listed": 25,
+   "days_listed": 26,
    "price_changes": 0,
    "last_price_change": null,
    "first_price": 374800,
